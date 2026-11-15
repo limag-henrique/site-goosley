@@ -9,9 +9,9 @@
     "start": "node server.mjs --production",
     "lint": "eslint",
     "generate:people": "node scripts/generate-people-data.mjs",
-    "prebuild": "npm run generate:people",
-    "prebuild:next": "npm run generate:people",
-    "pretest": "npm run generate:people",
+    "prebuild": "npm run generate:people && npm run generate:research",
+    "prebuild:next": "npm run generate:people && npm run generate:research",
+    "pretest": "npm run generate:people && npm run generate:research",
     "test": "tsx --test tests/*.test.ts",
     "typecheck": "tsc --noEmit",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
@@ -19,7 +19,9 @@
     "upload": "opennextjs-cloudflare build && wrangler deploy --no-autoconfig",
     "cf-typegen": "wrangler types --env-interface ResearchPortalEnv --include-runtime=false cloudflare-env.d.ts",
     "facial:worker:test": "npm --prefix criminalidadefacial-service/worker test",
-    "facial:worker:typecheck": "npm --prefix criminalidadefacial-service/worker run typecheck"
+    "facial:worker:typecheck": "npm --prefix criminalidadefacial-service/worker run typecheck",
+    "generate:research": "tsx scripts/generate-research-snapshot.ts",
+    "predev": "npm run generate:research"
   },
   "dependencies": {
     "@opennextjs/cloudflare": "^1.20.1",

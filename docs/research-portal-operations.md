@@ -1,3 +1,5 @@
+> Atualização de 15/11/2026: acesso e salvamento livres, sem chave. Oito participantes recebem 20 músicas novas comuns (10 máximas e 10 amenas no top 10 anual), além das atribuições anteriores protegidas. IA, novos pareceres compartilhados e downloads da rodada são liberados após todos encerrarem; o histórico anterior continua consultável. A seleção ativa é `research-validation-selection.json`. Consulte [fase atual](research-validation-phase.md), [método e limites](research-validation-method.md) e [correções verificadas](research-reliability.md). As instruções de chave e divulgação antecipada abaixo são históricas.
+
 > Atualização: o piloto de 12 gravações e a consulta opcional à IA são definidos em [research-pilot.md](research-pilot.md). O embargo global descrito abaixo é histórico e não se aplica à consulta opcional após salvar. Pareceres salvos são compartilhados antes do encerramento.
 
 # Operação do portal

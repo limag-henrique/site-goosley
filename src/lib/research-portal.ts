@@ -13,7 +13,7 @@ export function canonicalReviewerName(reviewer:Reviewer,name:string):string {
 export type ReviewStatus = 'scored' | 'missing-lyrics' | 'doubt' | 'abstain' | 'identity-error';
 export interface Recording { id:string; title:string; artist:string; documentId:string; lyricsHash:string; market:string; markets:string[]; years:number[]; genre:string|null; language:string|null; lyrics:string|null; lyricAvailable?:boolean; provenance:Record<string,unknown>; ai:Record<string,unknown> }
 export interface Dimension { code:string; label:string; definition:string }
-export interface PortalDataset { recordings:Recording[]; dimensions:Dimension[]; annual:unknown[]; context?:unknown[]; sources:unknown[]; methodology:Record<string,unknown> }
+export interface PortalDataset { recordings:Recording[]; dimensions:Dimension[]; annual:unknown[]; context?:unknown[]; sources:unknown[]; methodology:Record<string,unknown>; historicalCampaigns?:{fingerprint:string;recordingIds:string[]}[] }
 export interface PortalEvent { id:string; action:'save'|'close'|'reveal'|'reflect'|'preview'|'extend'; reviewer:Reviewer; evaluator:string; originalEvaluator?:string; at:string; rubricVersion:string; campaignFingerprint?:string; assignmentFingerprint?:string; assignedCount?:number; ownerKeyHash?:string; viewerKeyHash?:string; recordingId?:string; documentId?:string; lyricsHash?:string; status?:ReviewStatus; scores?:Record<string,number|null>; justification?:string; recordedLanguage?:string|null; identityVerdict?:'confirmed'|'uncertain'|'mismatch'|null; aiExposed?:boolean; reviewId?:string; reflection?:string }
 export interface EventStore { read():Promise<PortalEvent[]>; append(event:PortalEvent,expectedCount:number):Promise<void>; lyric?(documentId:string,hash:string):Promise<string|null> }
 export class PortalError extends Error { status:number; constructor(message:string,status=400){super(message);this.status=status;} }
@@ -26,23 +26,31 @@ function uniqueRecordings(recordings:Recording[]){return [...new Map(recordings.
 function publicEvent(event:PortalEvent){const visible={...event};delete visible.ownerKeyHash;delete visible.viewerKeyHash;return visible;}
 function latest(events:PortalEvent[],reviewer:Reviewer){const map=new Map<string,PortalEvent>();for(const e of events)if(e.action==='save'&&e.reviewer===reviewer&&e.recordingId)map.set(e.recordingId,e);return map;}
 
-function hasAiExposure(events:PortalEvent[],reviewer:Reviewer,recordingId:string,ownerKeyHash?:string){return events.some(e=>e.reviewer===reviewer&&e.recordingId===recordingId&&(e.action==='reveal'||(e.action==='preview'&&!!ownerKeyHash&&e.viewerKeyHash===ownerKeyHash)));}
+function hasAiExposure(events:PortalEvent[],reviewer:Reviewer,recordingId:string,ownerKeyHash?:string){return events.some(e=>e.reviewer===reviewer&&e.recordingId===recordingId&&(e.action==='reveal'||(e.action==='preview'&&(!ownerKeyHash||e.viewerKeyHash===ownerKeyHash))));}
 function reflectionFor(events:PortalEvent[],review:PortalEvent|undefined){if(!review)return null;const event=[...events].reverse().find(e=>e.action==='reflect'&&e.reviewer===review.reviewer&&e.recordingId===review.recordingId&&e.reviewId===review.id);return event?publicEvent(event):null;}
 
-export interface PilotSelection {version:string; ranking:string; selection:string; reviewers?:number[]; initialBatchSize?:number; previousSelectionFingerprints?:string[]; namedReviewers?:boolean; preservedSelectionFingerprints?:string[]; preservedReviewerIds?:Record<string,number[]>; recordings:{recordingId:string;market:string;rank:number;reviewer?:number;year?:number;annualChartRank?:number;streams?:number;chartDays?:number}[]}
+export interface PortalSnapshot {campaignFingerprint:string;assignmentFingerprint:string}
+
+export interface PilotSelection {version:string; ranking:string; selection:string; reviewers?:number[]; initialBatchSize?:number; initialAssignedCounts?:Record<string,number>; validation?:{version:string;recordingIds:string[];blindUntilClosed:boolean;[key:string]:unknown}; previousSelectionFingerprints?:string[]; namedReviewers?:boolean; preservedSelectionFingerprints?:string[]; preservedReviewerIds?:Record<string,number[]>; recordings:{recordingId:string;market:string;rank:number;reviewer?:number;year?:number;annualChartRank?:number;streams?:number;chartDays?:number}[]}
 
 /** Server-only service. Optional per-recording disclosure is recorded after a saved judgment. */
 export class PortalService {
   dataset:PortalDataset; store:EventStore; pilot?:PilotSelection; secureWrites:boolean;
-  constructor(dataset:PortalDataset,store:EventStore,pilot?:PilotSelection,secureWrites=false){this.dataset=dataset;this.store=store;this.pilot=pilot;this.secureWrites=secureWrites;
+  private recordingsById:Map<string,Recording>;
+  private pools=new Map<number,Recording[]>();
+  private selectionById:Map<string,PilotSelection['recordings'][number]>;
+  private prepared?:PortalSnapshot;
+  constructor(dataset:PortalDataset,store:EventStore,pilot?:PilotSelection,secureWrites=false,prepared?:PortalSnapshot){this.dataset=dataset;this.store=store;this.pilot=pilot;this.secureWrites=secureWrites;this.prepared=prepared;
+    this.recordingsById=new Map(dataset.recordings.map(r=>[r.id,r]));
+    this.selectionById=new Map();for(const item of pilot?.recordings??[])if(!this.selectionById.has(item.recordingId))this.selectionById.set(item.recordingId,item);
     if(pilot?.reviewers&&(![5,7,8].includes(pilot.reviewers.length)||new Set(pilot.reviewers).size!==pilot.reviewers.length||pilot.reviewers.some(r=>!REVIEWERS.includes(r as Reviewer))||!Number.isInteger(pilot.initialBatchSize)||pilot.initialBatchSize!==20||pilot.recordings.some(r=>!pilot.reviewers!.includes(r.reviewer!))||pilot.reviewers.some(reviewer=>pilot.recordings.filter(r=>r.reviewer===reviewer).length<20)))throw new PortalError('Configuração dos avaliadores inválida.',503);
-    if(pilot&&(new Set(pilot.recordings.map(r=>pilot.reviewers?`${r.reviewer}:${r.recordingId}`:r.recordingId)).size!==pilot.recordings.length||pilot.recordings.some(r=>!dataset.recordings.some(x=>x.id===r.recordingId&&x.markets.includes(r.market)))))throw new PortalError('Seleção piloto inválida.',503);
+    if(pilot&&(new Set(pilot.recordings.map(r=>pilot.reviewers?`${r.reviewer}:${r.recordingId}`:r.recordingId)).size!==pilot.recordings.length||pilot.recordings.some(r=>!this.recordingsById.get(r.recordingId)?.markets.includes(r.market))))throw new PortalError('Seleção piloto inválida.',503);
   }
   private async events(){
     const events=await this.store.read();
     for(const event of events){
       if(event.action!=='save')continue;
-      const recording=this.dataset.recordings.find(r=>r.id===event.recordingId);
+      const recording=this.recordingsById.get(event.recordingId!);
       if(!recording||recording.documentId!==event.documentId||recording.lyricsHash!==event.lyricsHash)throw new PortalError('O corpus mudou desde o início: o vínculo entre parecer, gravação e letra está inconsistente. Solicite conferência à coordenação.',409);
     }
     if(!this.pilot?.namedReviewers)return events;
@@ -53,6 +61,18 @@ export class PortalService {
       if(evaluator!==REVIEWER_NAMES[event.reviewer])throw new PortalError('Autoria histórica não reconhecida. A coordenação deve conferir os vínculos antes de continuar.',409);
       return {...event,evaluator,...(evaluator!==event.evaluator?{originalEvaluator:event.evaluator}:{})};
     });
+  }
+  private async append(event:PortalEvent,events:PortalEvent[]){
+    let count=events.length;
+    for(let attempt=0;;attempt++){
+      try{return await this.store.append(event,count);}catch(error){
+        if(!(error instanceof PortalError)||error.status!==409||attempt>=3)throw error;
+        const current=await this.events();
+        if(current.length<events.length||events.some((e,i)=>current[i]?.id!==e.id)||current.slice(events.length).some(e=>e.reviewer===event.reviewer))throw error;
+        await this.fingerprint(current);await this.assignmentFingerprint(current);
+        count=current.length;
+      }
+    }
   }
   private participation(events:PortalEvent[]):Participation[]{
     const rows=this.reviewers().map(reviewer=>({
@@ -66,11 +86,15 @@ export class PortalService {
   }
   private reviewers():readonly Reviewer[]{return this.pilot?.reviewers as Reviewer[]??[1,2];}
   private reviewer(value:unknown){const reviewer=reviewerOf(value);if(!this.reviewers().includes(reviewer))throw new PortalError('Avaliador não disponível nesta seleção.');return reviewer;}
-  private pool(reviewer?:Reviewer){return this.pilot?uniqueRecordings(this.pilot.recordings.filter(item=>!this.pilot?.reviewers||!reviewer||item.reviewer===reviewer).map(item=>this.dataset.recordings.find(r=>r.id===item.recordingId)!)):this.dataset.recordings;}
+  private pool(reviewer?:Reviewer){
+    const key=reviewer??0;
+    if(!this.pools.has(key))this.pools.set(key,this.pilot?uniqueRecordings(this.pilot.recordings.filter(item=>!this.pilot?.reviewers||!reviewer||item.reviewer===reviewer).map(item=>this.recordingsById.get(item.recordingId)!)):this.dataset.recordings);
+    return this.pools.get(key)!;
+  }
   private assigned(reviewer?:Reviewer,events:PortalEvent[]=[]):Recording[]{
     if(!this.pilot?.reviewers)return this.pool();
     if(!reviewer)return uniqueRecordings(this.reviewers().flatMap(r=>this.assigned(r,events)));
-    const count=events.filter(e=>e.reviewer===reviewer&&e.action==='extend'&&(!this.pilot?.previousSelectionFingerprints?.includes(e.assignmentFingerprint??'')||!!this.pilot?.preservedSelectionFingerprints?.includes(e.assignmentFingerprint??''))).reduce((n,e)=>Math.max(n,e.assignedCount??0),this.pilot.initialBatchSize??20);
+    const count=events.filter(e=>e.reviewer===reviewer&&e.action==='extend'&&(!this.pilot?.previousSelectionFingerprints?.includes(e.assignmentFingerprint??'')||!!this.pilot?.preservedSelectionFingerprints?.includes(e.assignmentFingerprint??''))).reduce((n,e)=>Math.max(n,e.assignedCount??0),this.pilot.initialAssignedCounts?.[reviewer]??this.pilot.initialBatchSize??20);
     return this.pool(reviewer).slice(0,count);
   }
   private completed(events:PortalEvent[],reviewer:Reviewer){const own=latest(events,reviewer);return this.assigned(reviewer,events).filter(r=>own.has(r.id)).length;}
@@ -78,29 +102,35 @@ export class PortalService {
   private async lyric(recording:Recording){return this.store.lyric?this.store.lyric(recording.documentId,recording.lyricsHash):recording.lyrics;}
   private rubricVersion(){return typeof this.dataset.methodology.rubricVersion==='string'?this.dataset.methodology.rubricVersion:RUBRIC_VERSION;}
   private async digest(value:string){const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value));return Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('');}
-  private async assignmentFingerprint(events:PortalEvent[]){const hash=await this.digest(JSON.stringify(this.pilot??null));if(events.some(e=>e.assignmentFingerprint&&e.assignmentFingerprint!==hash&&!this.pilot?.previousSelectionFingerprints?.includes(e.assignmentFingerprint)))throw new PortalError('A seleção piloto mudou desde o primeiro registro. Preserve a seleção congelada.',409);return hash;}
-  private async fingerprint(events:PortalEvent[]){const content=JSON.stringify({rubric:this.rubricVersion(),dimensions:this.dataset.dimensions,methodology:this.dataset.methodology,assignments:this.dataset.recordings.map(r=>({id:r.id,documentId:r.documentId,lyricsHash:r.lyricsHash,ai:r.ai,provenance:r.provenance}))});const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(content));const hash=Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('');if(events.some(e=>e.campaignFingerprint!==hash))throw new PortalError('O corpus, a rubrica ou a referência da IA mudou desde o início da campanha. Preserve a versão congelada.',409);return hash;}
+  private async assignmentFingerprint(events:PortalEvent[]){const hash=this.prepared?.assignmentFingerprint??await this.digest(JSON.stringify(this.pilot??null));if(events.some(e=>e.assignmentFingerprint&&e.assignmentFingerprint!==hash&&!this.pilot?.previousSelectionFingerprints?.includes(e.assignmentFingerprint)))throw new PortalError('A seleção piloto mudou desde o primeiro registro. Preserve a seleção congelada.',409);return hash;}
+  private async fingerprint(events:PortalEvent[]){
+    const hash=this.prepared?.campaignFingerprint??await this.digest(JSON.stringify({rubric:this.rubricVersion(),dimensions:this.dataset.dimensions,methodology:this.dataset.methodology,assignments:this.dataset.recordings.map(r=>({id:r.id,documentId:r.documentId,lyricsHash:r.lyricsHash,ai:r.ai,provenance:r.provenance}))}));
+    if(events.some(e=>e.campaignFingerprint!==hash&&!this.dataset.historicalCampaigns?.some(previous=>previous.fingerprint===e.campaignFingerprint&&(!e.recordingId||previous.recordingIds.includes(e.recordingId)))))throw new PortalError('O corpus, a rubrica ou a referência da IA mudou desde o início da campanha. Preserve a versão congelada.',409);
+    return hash;
+  }
+  async snapshot():Promise<PortalSnapshot>{return {campaignFingerprint:await this.fingerprint([]),assignmentFingerprint:await this.assignmentFingerprint([])};}
   private state(events:PortalEvent[],reviewer?:Reviewer){
-    const closed=this.reviewers().filter(r=>events.some(e=>e.action==='close'&&e.reviewer===r&&(!this.pilot?.reviewers||(!!e.assignmentFingerprint&&(!this.pilot.previousSelectionFingerprints?.includes(e.assignmentFingerprint)||!!this.pilot.preservedSelectionFingerprints?.includes(e.assignmentFingerprint))))));
+    const closed=this.reviewers().filter(r=>events.some(e=>e.action==='close'&&e.reviewer===r&&(!this.pilot?.reviewers||(!!e.assignmentFingerprint&&(!this.pilot.previousSelectionFingerprints?.includes(e.assignmentFingerprint)||(!this.pilot.validation&&!!this.pilot.preservedSelectionFingerprints?.includes(e.assignmentFingerprint)))))));
     const assigned=this.assigned(reviewer,events).length;
-    return {closedReviewers:closed,closed:closed.length===this.reviewers().length,reviewers:this.reviewers(),assigned,available:this.pool(reviewer).length,canLoadMore:!!reviewer&&!closed.includes(reviewer)&&assigned<this.pool(reviewer).length,pilot:this.pilot?.reviewers?{version:this.pilot.version,ranking:this.pilot.ranking,selection:this.pilot.selection}:this.pilot??null,rubricVersion:this.rubricVersion()};
+    return {closedReviewers:closed,closed:closed.length===this.reviewers().length,validationBlind:!!this.pilot?.validation?.blindUntilClosed&&closed.length!==this.reviewers().length,reviewers:this.reviewers(),assigned,available:this.pool(reviewer).length,canLoadMore:!!reviewer&&!closed.includes(reviewer)&&assigned<this.pool(reviewer).length,pilot:this.pilot?.reviewers?{version:this.pilot.version,ranking:this.pilot.ranking,selection:this.pilot.selection}:this.pilot??null,rubricVersion:this.rubricVersion()};
   }
   async read(params:URLSearchParams):Promise<Record<string,unknown>> {
     const events=await this.events();const campaignFingerprint=await this.fingerprint(events);await this.assignmentFingerprint(events);const state=this.state(events,params.has('reviewer')?this.reviewer(params.get('reviewer')):undefined);const mode=params.get('mode')||'exploration';
     if(!['blind','exploration','compare','export','review-export','community','comparison-export'].includes(mode))throw new PortalError('Percurso inválido.');
+    if(state.validationBlind&&['comparison-export','review-export','export','compare'].includes(mode))throw new PortalError('Os downloads desta rodada serão liberados após todos os participantes encerrarem suas avaliações independentes. Os registros anteriores continuam preservados.',409);
     if(mode==='comparison-export'){
       const reviewer=params.has('reviewer')?this.reviewer(params.get('reviewer')):null;
       const reviewers=reviewer?[reviewer]:this.reviewers();
       const evaluations=reviewers.flatMap(reviewer=>[...latest(events,reviewer).values()].map(review=>{
-        const recording=this.dataset.recordings.find(r=>r.id===review.recordingId)!;
-        return {recording:{id:recording.id,title:recording.title,artist:recording.artist,market:this.pilot?.recordings.find(r=>r.recordingId===recording.id)?.market??recording.market,documentId:recording.documentId,lyricsHash:recording.lyricsHash},review:publicEvent(review),reflection:reflectionFor(events,review),comparison:this.comparison(recording,review)};
+        const recording=this.recordingsById.get(review.recordingId!)!;
+        return {recording:{id:recording.id,title:recording.title,artist:recording.artist,market:this.selectionById.get(recording.id)?.market??recording.market,documentId:recording.documentId,lyricsHash:recording.lyricsHash},review:publicEvent(review),reflection:reflectionFor(events,review),comparison:this.comparison(recording,review)};
       }));
       return {exportVersion:'research-comparison-export-v1',exportedAt:new Date().toISOString(),campaignFingerprint,selectionVersion:this.pilot?.version??null,comparisonRule:'Último parecer salvo por avaliadora e música. Diferença = escore humano menos IA; ausência não é zero.',dimensions:this.dataset.dimensions,evaluations,history:events.filter(e=>(e.action==='save'||e.action==='reflect')&&(!reviewer||e.reviewer===reviewer)).map(publicEvent)} satisfies ComparisonExport;
     }
     if(mode==='community'){
       const id=params.get('id');
-      const reviews=this.reviewers().flatMap(reviewer=>[...latest(events,reviewer).values()]).filter(e=>!id||e.recordingId===id).map(e=>({...e,ownerKeyHash:undefined,reflectionEvent:reflectionFor(events,e),aiExposed:!!e.aiExposed||events.some(x=>x.action==='reveal'&&x.reviewer===e.reviewer&&x.recordingId===e.recordingId&&x.at<=e.at)}));
-      return {state,ranking:this.participation(events),dimensions:this.dataset.dimensions,reviews,recordings:this.dataset.recordings.filter(r=>reviews.some(e=>e.recordingId===r.id)).map(r=>({...blindRecording(r),lyrics:undefined})),notice:'Pareceres compartilhados após salvar. Nomes declarados, justificativas e escores são visíveis a quem acessar esta página.'};
+      const reviews=this.reviewers().flatMap(reviewer=>[...latest(events,reviewer).values()]).filter(e=>(!id||e.recordingId===id)&&(!state.validationBlind||!this.pilot?.validation?.recordingIds.includes(e.recordingId!))).map(e=>({...e,ownerKeyHash:undefined,reflectionEvent:reflectionFor(events,e),aiExposed:!!e.aiExposed||events.some(x=>x.action==='reveal'&&x.reviewer===e.reviewer&&x.recordingId===e.recordingId&&x.at<=e.at)}));
+      return {state,ranking:state.validationBlind?[]:this.participation(events),dimensions:this.dataset.dimensions,reviews,recordings:this.dataset.recordings.filter(r=>reviews.some(e=>e.recordingId===r.id)).map(r=>({...blindRecording(r),lyrics:undefined})),notice:'Pareceres compartilhados após salvar. Nomes declarados, justificativas e escores são visíveis a quem acessar esta página.'};
     }
     if(mode==='review-export'){
       const reviewer=this.reviewer(params.get('reviewer'));
@@ -115,7 +145,7 @@ export class PortalService {
     if(mode==='compare'||mode==='export'){
       if(!state.closed)throw new PortalError('Comparação e divergências disponíveis somente após todos os percursos independentes encerrarem.',403);
       const reviews=events.filter(e=>e.action==='save').map(publicEvent);
-      if(this.pilot?.reviewers)return {state,reviews,comparisons:this.reviewers().flatMap(reviewer=>[...latest(events,reviewer).values()].map(review=>({reviewer,recordingId:review.recordingId,...this.comparison(this.dataset.recordings.find(r=>r.id===review.recordingId)!,review)}))),comparisonStatus:new Set(this.pilot.recordings.map(r=>r.recordingId)).size<this.pilot.recordings.length?'shared-recordings-no-inter-rater-agreement':'exclusive-recordings-no-inter-rater-agreement'};
+      if(this.pilot?.reviewers)return {state,reviews,comparisons:this.reviewers().flatMap(reviewer=>[...latest(events,reviewer).values()].map(review=>({reviewer,recordingId:review.recordingId,...this.comparison(this.recordingsById.get(review.recordingId!)!,review)}))),comparisonStatus:new Set(this.pilot.recordings.map(r=>r.recordingId)).size<this.pilot.recordings.length?'shared-recordings-no-inter-rater-agreement':'exclusive-recordings-no-inter-rater-agreement'};
       const a=latest(events,1),b=latest(events,2);
       const divergences=this.assigned().flatMap(r=>this.dataset.dimensions.flatMap(d=>{
         const first=a.get(r.id),second=b.get(r.id);const human1=first?.scores?.[d.code]??null,human2=second?.scores?.[d.code]??null;
@@ -129,9 +159,10 @@ export class PortalService {
     const annual=this.dataset.annual.filter(row=>!!row&&typeof row==='object'&&Number((row as Record<string,unknown>).classified_tracks)>=300);
     const common={state,dimensions:this.dataset.dimensions,methodology:this.dataset.methodology,...(reviewer?{reviewer,completed:this.completed(events,reviewer)}:{sources:this.dataset.sources,annual,context:this.dataset.context??[],predictionsEmbargoed:!state.closed})};
     const id=params.get('id');
-    if(id){const r=this.dataset.recordings.find(item=>item.id===id);if(!r)throw new PortalError('Gravação não encontrada.',404);if(reviewer&&!this.assigned(reviewer,events).some(item=>item.id===id)&&!own.has(id))throw new PortalError('Gravação não atribuída.',404);
+    if(id){const r=this.recordingsById.get(id);if(!r)throw new PortalError('Gravação não encontrada.',404);if(reviewer&&!this.assigned(reviewer,events).some(item=>item.id===id)&&!own.has(id))throw new PortalError('Gravação não atribuída.',404);
       const recording={...blindRecording(r),lyrics:await this.lyric(r)};
-      return {...common,recording:mode==='blind'?recording:{...recording,provenance:r.provenance,...(state.closed?{ai:r.ai}:{})},...(reviewer?{review:own.has(id)?publicEvent(own.get(id)!):null,reflection:reflectionFor(events,own.get(id)),aiRevealed:hasAiExposure(events,reviewer,id,own.get(id)?.ownerKeyHash),...(own.has(id)&&hasAiExposure(events,reviewer,id,own.get(id)?.ownerKeyHash)?{comparison:this.comparison(r,own.get(id)!)}:{})}:{})};}
+      const comparisonBlocked=state.validationBlind&&!!this.pilot?.validation?.recordingIds.includes(id);
+      return {...common,comparisonBlocked,recording:mode==='blind'?recording:{...recording,provenance:r.provenance,...(state.closed?{ai:r.ai}:{})},...(reviewer?{review:own.has(id)?publicEvent(own.get(id)!):null,reflection:reflectionFor(events,own.get(id)),aiRevealed:hasAiExposure(events,reviewer,id,own.get(id)?.ownerKeyHash),...(!comparisonBlocked&&own.has(id)&&hasAiExposure(events,reviewer,id,own.get(id)?.ownerKeyHash)?{comparison:this.comparison(r,own.get(id)!)}:{})}:{})};}
     let rows=this.assigned(reviewer??undefined,events);const search=(params.get('search')||'').toLocaleLowerCase();
     if(search)rows=rows.filter(r=>`${r.title} ${r.artist}`.toLocaleLowerCase().includes(search));
     for(const field of ['market','language','genre'] as const){const value=params.get(field);if(value)rows=rows.filter(r=>field==='market'?(this.pilot?this.pilot.recordings.some(item=>item.recordingId===r.id&&item.market===value):r.markets.includes(value)):r[field]===value);}
@@ -143,17 +174,18 @@ export class PortalService {
     if(sort!=='sample')rows=[...rows].sort((a,b)=>(sort==='market'?displayMarket(a).localeCompare(displayMarket(b),'pt-BR'):0)||a.title.localeCompare(b.title,'pt-BR')||a.id.localeCompare(b.id));
     const size=Number(params.get('pageSize'));const pageSize=Number.isFinite(size)&&size>0?Math.min(100,Math.max(1,Math.floor(size))):20;
     const requested=Number(params.get('page'));const page=Math.min(Math.max(1,Math.ceil(rows.length/pageSize)),Number.isFinite(requested)&&requested>0?Math.floor(requested):1);
-    return {...common,total:rows.length,page,pageSize,recordings:rows.slice((page-1)*pageSize,page*pageSize).map(r=>({...blindRecording(r),displayMarket:this.pilot?.recordings.find(item=>item.recordingId===r.id)?.market??displayMarket(r),selectionRank:this.pilot?.recordings.find(item=>item.recordingId===r.id)?.rank,...(this.pilot?.reviewers?{selectionEvidence:(()=>{const item=this.pilot!.recordings.find(item=>item.recordingId===r.id)!;return {year:item.year,annualChartRank:item.annualChartRank,streams:item.streams,chartDays:item.chartDays};})()}:{}),lyrics:undefined,...(reviewer?{reviewStatus:own.get(r.id)?.status??null}:{})})),filters:{markets:[...new Set(this.pilot?this.pilot.recordings.map(r=>r.market):this.dataset.recordings.flatMap(r=>r.markets))].sort(),years:[...new Set(this.assigned(reviewer??undefined,events).flatMap(r=>r.years))].sort(),languages:[...new Set(this.assigned(reviewer??undefined,events).map(r=>r.language).filter(Boolean))].sort(),genres:[...new Set(this.assigned(reviewer??undefined,events).map(r=>r.genre).filter(Boolean))].sort()}};
+    return {...common,total:rows.length,page,pageSize,recordings:rows.slice((page-1)*pageSize,page*pageSize).map(r=>({...blindRecording(r),displayMarket:this.selectionById.get(r.id)?.market??displayMarket(r),selectionRank:this.selectionById.get(r.id)?.rank,...(this.pilot?.reviewers?{selectionEvidence:(()=>{const item=this.selectionById.get(r.id)!;return {year:item.year,annualChartRank:item.annualChartRank,streams:item.streams,chartDays:item.chartDays};})()}:{}),lyrics:undefined,...(reviewer?{reviewStatus:own.get(r.id)?.status??null}:{})})),filters:{markets:[...new Set(this.pilot?this.pilot.recordings.map(r=>r.market):this.dataset.recordings.flatMap(r=>r.markets))].sort(),years:[...new Set(this.assigned(reviewer??undefined,events).flatMap(r=>r.years))].sort(),languages:[...new Set(this.assigned(reviewer??undefined,events).map(r=>r.language).filter(Boolean))].sort(),genres:[...new Set(this.assigned(reviewer??undefined,events).map(r=>r.genre).filter(Boolean))].sort()}};
   }
   async write(input:unknown):Promise<Record<string,unknown>> {
     if(!input||typeof input!=='object'||Array.isArray(input))throw new PortalError('Requisição inválida.');
     const body=input as Record<string,unknown>;const reviewer=this.reviewer(body.reviewer);
     const events=await this.events();const campaignFingerprint=await this.fingerprint(events);await this.assignmentFingerprint(events);const state=this.state(events,reviewer);
+    if(state.validationBlind&&this.pilot?.validation?.recordingIds.includes(String(body.recordingId))&&['reveal','reflect'].includes(String(body.action)))throw new PortalError('A análise da IA e as ponderações desta rodada serão liberadas depois que todos os participantes encerrarem seus pareceres independentes.',409);
     if(body.action==='preview')throw new PortalError('Salve seu parecer antes de consultar a classificação da IA. Use a consulta após salvar.',409);
     const declared=nonempty(body.evaluator,'Identificação da avaliadora',160);
     const evaluator=this.pilot?.namedReviewers?canonicalReviewerName(reviewer,declared):declared;
     if(this.pilot?.namedReviewers&&evaluator!==REVIEWER_NAMES[reviewer])throw new PortalError('Selecione seu nome no percurso de avaliação.',403);
-    if(!['reveal','reflect'].includes(String(body.action))&&state.closedReviewers.includes(reviewer))throw new PortalError('A avaliação desta avaliadora foi encerrada e está bloqueada.',409);
+    if(!['access','reveal','reflect'].includes(String(body.action))&&state.closedReviewers.includes(reviewer))throw new PortalError('A avaliação desta avaliadora foi encerrada e está bloqueada.',409);
     const owner=events.find(e=>e.reviewer===reviewer&&e.action!=='preview')?.evaluator;if(owner&&owner!==evaluator)throw new PortalError('Este percurso pertence a outra identificação de avaliadora.',403);
     let ownerKeyHash:string|undefined;
     if(this.secureWrites){
@@ -162,9 +194,10 @@ export class PortalService {
       ownerKeyHash=await this.digest(accessKey);
       const owned=events.filter(e=>e.reviewer===reviewer&&e.action!=='preview');
       const bound=owned.find(e=>e.ownerKeyHash)?.ownerKeyHash;
-      if(bound&&bound!==ownerKeyHash)throw new PortalError('Chave privada incorreta para este percurso.',403);
+      if(bound&&bound!==ownerKeyHash)throw new PortalError('Chave privada incorreta para este percurso. Importe a chave do navegador ou outro dispositivo em que você já conseguiu salvar.',403);
       if(owned.length&&!bound)throw new PortalError('Este percurso contém registros anteriores sem chave privada. A coordenação deve vincular uma chave antes de novas alterações; os pareceres permanecem preservados e disponíveis para leitura.',409);
     }
+    if(body.action==='access')return {ok:true};
     const assignmentFingerprint=await this.assignmentFingerprint(events);
     const base={id:crypto.randomUUID(),reviewer,evaluator,at:new Date().toISOString(),rubricVersion:this.rubricVersion(),campaignFingerprint,assignmentFingerprint:this.pilot?assignmentFingerprint:undefined,...(ownerKeyHash?{ownerKeyHash}:{})};
     if(body.action==='extend'){
@@ -174,13 +207,13 @@ export class PortalService {
       const assignedCount=Math.min(count+(this.pilot.initialBatchSize??20),this.pool(reviewer).length);
       if(assignedCount===count)throw new PortalError('Todas as músicas disponíveis já foram carregadas.',409);
       const event:PortalEvent={...base,action:'extend',assignedCount};
-      await this.store.append(event,events.length);return {ok:true,state:this.state([...events,event],reviewer)};
+      await this.append(event,events);return {ok:true,state:this.state([...events,event],reviewer)};
     }
     if(body.action==='reveal'){
       const recordingId=nonempty(body.recordingId,'Gravação',200);const review=latest(events,reviewer).get(recordingId);
       if(!review)throw new PortalError('Salve seu parecer antes de consultar a classificação da IA.',409);
-      const recording=this.dataset.recordings.find(r=>r.id===recordingId);if(!recording)throw new PortalError('Gravação não encontrada.',404);
-      if(!events.some(e=>e.action==='reveal'&&e.reviewer===reviewer&&e.recordingId===recordingId))await this.store.append({...base,action:'reveal',recordingId},events.length);
+      const recording=this.recordingsById.get(recordingId);if(!recording)throw new PortalError('Gravação não encontrada.',404);
+      if(!events.some(e=>e.action==='reveal'&&e.reviewer===reviewer&&e.recordingId===recordingId))await this.append({...base,action:'reveal',recordingId},events);
       return {ok:true,aiRevealed:true,...this.comparison(recording,review)};
     }
     if(body.action==='reflect'){
@@ -190,14 +223,15 @@ export class PortalService {
       if(body.reviewId!==review.id)throw new PortalError('Seu parecer mudou desde que esta comparação foi aberta. Reabra a música antes de ponderar.',409);
       const reflection=nonempty(body.reflection,'Ponderação');
       const event:PortalEvent={...base,action:'reflect',recordingId,reviewId:review.id,documentId:review.documentId,lyricsHash:review.lyricsHash,reflection,aiExposed:true};
-      await this.store.append(event,events.length);return {ok:true,reflection:publicEvent(event)};
+      await this.append(event,events);return {ok:true,reflection:publicEvent(event)};
     }
     if(body.action==='close'){
       if(this.completed(events,reviewer)!==this.assigned(reviewer,events).length||!this.assigned(reviewer,events).length)throw new PortalError('Registre um parecer para cada gravação atribuída antes de encerrar.',409);
-      await this.store.append({...base,action:'close'},events.length);return {ok:true,state:this.state([...events,{...base,action:'close'}],reviewer)};
+      await this.append({...base,action:'close'},events);return {ok:true,state:this.state([...events,{...base,action:'close'}],reviewer)};
     }
     if(body.action!=='save')throw new PortalError('Ação inválida.');
     const recordingId=nonempty(body.recordingId,'Gravação',200);const r=this.assigned(reviewer,events).find(x=>x.id===recordingId);if(!r)throw new PortalError('Gravação não atribuída.',404);
+    if('expectedReviewId' in body&&body.expectedReviewId!==(latest(events,reviewer).get(recordingId)?.id??null))throw new PortalError('Este parecer foi alterado em outro dispositivo ou aba. Seu rascunho foi preservado; reabra a música e confira a versão salva antes de enviar.',409);
     const status=body.status as ReviewStatus;if(!statuses.includes(status))throw new PortalError('Situação de avaliação inválida.');
     const justification=nonempty(body.justification,'Justificativa');const scores:Record<string,number|null>={};
     const raw=body.scores;if(raw!==undefined&&(!raw||typeof raw!=='object'||Array.isArray(raw)))throw new PortalError('Escores inválidos.');
@@ -207,6 +241,6 @@ export class PortalService {
     for(const d of this.dataset.dimensions){const value=values[d.code];if(status==='scored'){if(typeof value!=='number'||!Number.isInteger(value)||value<0||value>3)throw new PortalError('Informe todos os escores de 0 a 3.');scores[d.code]=value;}else{if(value!==undefined&&value!==null)throw new PortalError('Ausência, dúvida, abstenção e erro de identidade não recebem escores.');scores[d.code]=null;}}
     const recordedLanguage=body.recordedLanguage===undefined||body.recordedLanguage===null||body.recordedLanguage===''?null:nonempty(body.recordedLanguage,'Idioma observado',100);
     const identityVerdict=body.identityVerdict??null;if(identityVerdict!==null&&!['confirmed','uncertain','mismatch'].includes(String(identityVerdict)))throw new PortalError('Parecer de identidade inválido.');
-    const event:PortalEvent={...base,action:'save',aiExposed:hasAiExposure(events,reviewer,recordingId,ownerKeyHash),recordingId,documentId:r.documentId,lyricsHash:r.lyricsHash,status,scores,justification,recordedLanguage,identityVerdict:identityVerdict as PortalEvent['identityVerdict']};await this.store.append(event,events.length);return {ok:true,review:publicEvent(event)};
+    const event:PortalEvent={...base,action:'save',aiExposed:hasAiExposure(events,reviewer,recordingId,ownerKeyHash),recordingId,documentId:r.documentId,lyricsHash:r.lyricsHash,status,scores,justification,recordedLanguage,identityVerdict:identityVerdict as PortalEvent['identityVerdict']};await this.append(event,events);return {ok:true,review:publicEvent(event),...(event.aiExposed&&!(state.validationBlind&&this.pilot?.validation?.recordingIds.includes(recordingId))?{comparison:this.comparison(r,event)}:{})};
   }
 }

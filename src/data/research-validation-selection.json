@@ -1,0 +1,6899 @@
+{
+  "version": "research-shared-top10-validation-v1",
+  "ranking": "Atlas de explicitude sexual, 2017–13/03/2022; posição temática por país, não nota de qualidade",
+  "selection": "Fase comum de calibração: vinte músicas top 10 anuais, com controles pareados por país/ano e ranking. Pareceres e atribuições já avaliadas permanecem preservados. Amostra intencional; não representa desempenho populacional.",
+  "reviewers": [
+    2,
+    3,
+    1,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "initialBatchSize": 20,
+  "previousSelectionFingerprints": [
+    "2526e1f86c9ae6e701ae74b9b2b66eef9950925eaea35bcbe330fbe407f8ea1f",
+    "a73dcb36fad92733f072cf6cb3afc48582cd1604caa2f07c7ae62dbf422fdc67",
+    "a059736616dc28dca8996b833dcd3d11d1a9c4ac1098ccd0ea46258da0a6ffa9",
+    "78394c64b77573dba2c6e03d04c61af87dba811a90756e76b9eff8746409d963"
+  ],
+  "period": {
+    "from": "2017-01-01",
+    "through": "2022-03-13",
+    "partialYear": 2022
+  },
+  "sources": [
+    {
+      "path": "data/normalized/mgd_observations.parquet",
+      "sha256": "7079bda3f8b7ad6d3736f1cb33e3708db7dd8446154dd49f9d580bb149b60d33",
+      "provider": "MGD",
+      "chart": "Spotify regional Top 200",
+      "metric": "streams observados nos dias de presença no chart, não streams de todas as plataformas",
+      "url": "https://sol.sbc.org.br/index.php/dsw/article/download/25503/25323/"
+    },
+    {
+      "path": "research/article/international-atlas.csv",
+      "sha256": "40708c16721ad0a84a4169f660fe0cfebcc059bef78165f74b0fe0985dad536b"
+    },
+    {
+      "path": "src/data/research-portal.json",
+      "sha256": "c157bb97b4c8caf62b64f78e0b43c3aa43640c1b9712370015c9a65a912b9275"
+    },
+    {
+      "path": "src/data/research-pilot.json",
+      "sha256": "da5de22f138037d5b20263f2f7d6f6830ec70bba2820e58c1bbda31103b32995"
+    }
+  ],
+  "coverage": [
+    {
+      "country_code": "BR",
+      "year": 2017,
+      "observedDays": 362,
+      "firstDate": "2017-01-01",
+      "lastDate": "2017-12-31"
+    },
+    {
+      "country_code": "BR",
+      "year": 2018,
+      "observedDays": 365,
+      "firstDate": "2018-01-01",
+      "lastDate": "2018-12-31"
+    },
+    {
+      "country_code": "BR",
+      "year": 2019,
+      "observedDays": 365,
+      "firstDate": "2019-01-01",
+      "lastDate": "2019-12-31"
+    },
+    {
+      "country_code": "BR",
+      "year": 2020,
+      "observedDays": 366,
+      "firstDate": "2020-01-01",
+      "lastDate": "2020-12-31"
+    },
+    {
+      "country_code": "BR",
+      "year": 2021,
+      "observedDays": 365,
+      "firstDate": "2021-01-01",
+      "lastDate": "2021-12-31"
+    },
+    {
+      "country_code": "BR",
+      "year": 2022,
+      "observedDays": 72,
+      "firstDate": "2022-01-01",
+      "lastDate": "2022-03-13"
+    },
+    {
+      "country_code": "CL",
+      "year": 2017,
+      "observedDays": 362,
+      "firstDate": "2017-01-01",
+      "lastDate": "2017-12-31"
+    },
+    {
+      "country_code": "CL",
+      "year": 2018,
+      "observedDays": 365,
+      "firstDate": "2018-01-01",
+      "lastDate": "2018-12-31"
+    },
+    {
+      "country_code": "CL",
+      "year": 2019,
+      "observedDays": 365,
+      "firstDate": "2019-01-01",
+      "lastDate": "2019-12-31"
+    },
+    {
+      "country_code": "CL",
+      "year": 2020,
+      "observedDays": 366,
+      "firstDate": "2020-01-01",
+      "lastDate": "2020-12-31"
+    },
+    {
+      "country_code": "CL",
+      "year": 2021,
+      "observedDays": 362,
+      "firstDate": "2021-01-01",
+      "lastDate": "2021-12-31"
+    },
+    {
+      "country_code": "CL",
+      "year": 2022,
+      "observedDays": 72,
+      "firstDate": "2022-01-01",
+      "lastDate": "2022-03-13"
+    },
+    {
+      "country_code": "DO",
+      "year": 2017,
+      "observedDays": 361,
+      "firstDate": "2017-01-01",
+      "lastDate": "2017-12-31"
+    },
+    {
+      "country_code": "DO",
+      "year": 2018,
+      "observedDays": 365,
+      "firstDate": "2018-01-01",
+      "lastDate": "2018-12-31"
+    },
+    {
+      "country_code": "DO",
+      "year": 2019,
+      "observedDays": 365,
+      "firstDate": "2019-01-01",
+      "lastDate": "2019-12-31"
+    },
+    {
+      "country_code": "DO",
+      "year": 2020,
+      "observedDays": 366,
+      "firstDate": "2020-01-01",
+      "lastDate": "2020-12-31"
+    },
+    {
+      "country_code": "DO",
+      "year": 2021,
+      "observedDays": 362,
+      "firstDate": "2021-01-01",
+      "lastDate": "2021-12-31"
+    },
+    {
+      "country_code": "DO",
+      "year": 2022,
+      "observedDays": 72,
+      "firstDate": "2022-01-01",
+      "lastDate": "2022-03-13"
+    },
+    {
+      "country_code": "ID",
+      "year": 2017,
+      "observedDays": 361,
+      "firstDate": "2017-01-01",
+      "lastDate": "2017-12-31"
+    },
+    {
+      "country_code": "ID",
+      "year": 2018,
+      "observedDays": 365,
+      "firstDate": "2018-01-01",
+      "lastDate": "2018-12-31"
+    },
+    {
+      "country_code": "ID",
+      "year": 2019,
+      "observedDays": 365,
+      "firstDate": "2019-01-01",
+      "lastDate": "2019-12-31"
+    },
+    {
+      "country_code": "ID",
+      "year": 2020,
+      "observedDays": 366,
+      "firstDate": "2020-01-01",
+      "lastDate": "2020-12-31"
+    },
+    {
+      "country_code": "ID",
+      "year": 2021,
+      "observedDays": 360,
+      "firstDate": "2021-01-01",
+      "lastDate": "2021-12-31"
+    },
+    {
+      "country_code": "ID",
+      "year": 2022,
+      "observedDays": 72,
+      "firstDate": "2022-01-01",
+      "lastDate": "2022-03-13"
+    },
+    {
+      "country_code": "JP",
+      "year": 2017,
+      "observedDays": 362,
+      "firstDate": "2017-01-01",
+      "lastDate": "2017-12-31"
+    },
+    {
+      "country_code": "JP",
+      "year": 2018,
+      "observedDays": 365,
+      "firstDate": "2018-01-01",
+      "lastDate": "2018-12-31"
+    },
+    {
+      "country_code": "JP",
+      "year": 2019,
+      "observedDays": 364,
+      "firstDate": "2019-01-01",
+      "lastDate": "2019-12-31"
+    },
+    {
+      "country_code": "JP",
+      "year": 2020,
+      "observedDays": 366,
+      "firstDate": "2020-01-01",
+      "lastDate": "2020-12-31"
+    },
+    {
+      "country_code": "JP",
+      "year": 2021,
+      "observedDays": 365,
+      "firstDate": "2021-01-01",
+      "lastDate": "2021-12-31"
+    },
+    {
+      "country_code": "JP",
+      "year": 2022,
+      "observedDays": 72,
+      "firstDate": "2022-01-01",
+      "lastDate": "2022-03-13"
+    },
+    {
+      "country_code": "PA",
+      "year": 2017,
+      "observedDays": 362,
+      "firstDate": "2017-01-01",
+      "lastDate": "2017-12-31"
+    },
+    {
+      "country_code": "PA",
+      "year": 2018,
+      "observedDays": 365,
+      "firstDate": "2018-01-01",
+      "lastDate": "2018-12-31"
+    },
+    {
+      "country_code": "PA",
+      "year": 2019,
+      "observedDays": 365,
+      "firstDate": "2019-01-01",
+      "lastDate": "2019-12-31"
+    },
+    {
+      "country_code": "PA",
+      "year": 2020,
+      "observedDays": 366,
+      "firstDate": "2020-01-01",
+      "lastDate": "2020-12-31"
+    },
+    {
+      "country_code": "PA",
+      "year": 2021,
+      "observedDays": 363,
+      "firstDate": "2021-01-01",
+      "lastDate": "2021-12-31"
+    },
+    {
+      "country_code": "PA",
+      "year": 2022,
+      "observedDays": 72,
+      "firstDate": "2022-01-01",
+      "lastDate": "2022-03-13"
+    },
+    {
+      "country_code": "TW",
+      "year": 2017,
+      "observedDays": 362,
+      "firstDate": "2017-01-01",
+      "lastDate": "2017-12-31"
+    },
+    {
+      "country_code": "TW",
+      "year": 2018,
+      "observedDays": 364,
+      "firstDate": "2018-01-01",
+      "lastDate": "2018-12-31"
+    },
+    {
+      "country_code": "TW",
+      "year": 2019,
+      "observedDays": 365,
+      "firstDate": "2019-01-01",
+      "lastDate": "2019-12-31"
+    },
+    {
+      "country_code": "TW",
+      "year": 2020,
+      "observedDays": 366,
+      "firstDate": "2020-01-01",
+      "lastDate": "2020-12-31"
+    },
+    {
+      "country_code": "TW",
+      "year": 2021,
+      "observedDays": 364,
+      "firstDate": "2021-01-01",
+      "lastDate": "2021-12-31"
+    },
+    {
+      "country_code": "TW",
+      "year": 2022,
+      "observedDays": 72,
+      "firstDate": "2022-01-01",
+      "lastDate": "2022-03-13"
+    }
+  ],
+  "excludedLegacyRecordingIds": [
+    "0M1A9wInEHilyWkh4I8tWo",
+    "0PgYPBGqF6Wm5KFHQ81nq5",
+    "152U4ecGSiYeKm2gnFc4wA",
+    "2aMVyJSuDFFL1sTjJnvk7X",
+    "2dmGj5Nf01FcR6N4HPzAbL",
+    "3ru7MVVWr45jAKmjoB7OBx",
+    "4eVkn18rN4GguUWOsR6Use",
+    "4nxTe3aVTD3tpxjfxdITkv",
+    "5Lbsc65org0b85kNsPkluY",
+    "5UGKVzE5Vhd9EVC38xIIYX",
+    "62aP9fBQKYKxi7PDXwcUAS",
+    "6IgOD7rsZrsBIwOdVLfMHS"
+  ],
+  "recordings": [
+    {
+      "recordingId": "2DEZmgHKAvm41k4J3R2E9Y",
+      "title": "Safaera",
+      "artist": "Bad Bunny, Jowell & Randy, Ñengo Flow",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 9,
+      "streams": 2244618,
+      "chartDays": 306,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 6,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 45564653,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 2997015,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 9,
+          "streams": 2244618,
+          "chartDays": 306,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4R8BJggjosTswLxtkw8V7P",
+      "title": "No Me Conoce - Remix",
+      "artist": "Jhay Cortez, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 2,
+      "streams": 52235321,
+      "chartDays": 222,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 52235321,
+          "chartDays": 222,
+          "peakRank": 2
+        },
+        {
+          "country_code": "DO",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 3108819,
+          "chartDays": 222,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 10,
+          "streams": 2559944,
+          "chartDays": 222,
+          "peakRank": 5
+        }
+      ],
+      "rank": 3,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6lX6l7OuA3qrnIRfdsr0dw",
+      "title": "Medallo",
+      "artist": "Blessd, Justin Quiles, Lenny Tavárez",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 8,
+      "streams": 11558174,
+      "chartDays": 72,
+      "peakRank": 5,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 11558174,
+          "chartDays": 72,
+          "peakRank": 5
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 608438,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 3,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7anSoGdgtmJTAPZBzcPhO6",
+      "title": "Cuaderno",
+      "artist": "Dalex, Nicky Jam, Justin Quiles, Sech, Lenny Tavárez, Feid, Rafa Pabön",
+      "market": "PA",
+      "year": 2019,
+      "annualChartRank": 9,
+      "streams": 2695762,
+      "chartDays": 236,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 9,
+          "streams": 2695762,
+          "chartDays": 236,
+          "peakRank": 2
+        }
+      ],
+      "rank": 2,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1O2pcBJGej0pmH2Y9XZMs6",
+      "title": "Una Noche en Medellín",
+      "artist": "Cris Mj",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 5,
+      "streams": 15654079,
+      "chartDays": 52,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 5,
+          "streams": 15654079,
+          "chartDays": 52,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1xK1Gg9SxG8fy2Ya373oqb",
+      "title": "Bandido",
+      "artist": "Myke Towers, Juhn",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 4,
+      "streams": 4126585,
+      "chartDays": 362,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 58068485,
+          "chartDays": 362,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 4254517,
+          "chartDays": 363,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 4,
+          "streams": 4126585,
+          "chartDays": 362,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2BEcap3xJtmiPaHKyfQi4e",
+      "title": "Nostálgico",
+      "artist": "Rvssian, Rauw Alejandro, Chris Brown",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 729901,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 729901,
+          "chartDays": 72,
+          "peakRank": 7
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 581205,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 1,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "124RKptoEHiglKOeXdcPAc",
+      "title": "Morena Cachetona",
+      "artist": "JOSEPE EL DEMENTE, Sayian Jimmy",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 10219494,
+      "chartDays": 71,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 10219494,
+          "chartDays": 71,
+          "peakRank": 7
+        }
+      ],
+      "rank": 3,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1yoMvmasuxZfqHEipJhRbp",
+      "title": "Hawái",
+      "artist": "Maluma",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 7,
+      "streams": 2527197,
+      "chartDays": 133,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 6,
+          "streams": 43177890,
+          "chartDays": 133,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 7,
+          "streams": 2527197,
+          "chartDays": 133,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2rCbl9naJYhaxjLsfx88uM",
+      "title": "Pareja Del Año",
+      "artist": "Sebastian Yatra, Myke Towers",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 6,
+      "streams": 41336997,
+      "chartDays": 257,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 6,
+          "streams": 41336997,
+          "chartDays": 257,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 2685024,
+          "chartDays": 258,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4HYDUMY0xSpeBr0AMY9cUz",
+      "title": "La Curiosidad",
+      "artist": "Jay Wheeler, DJ Nelson, Myke Towers",
+      "market": "CL",
+      "year": 2020,
+      "annualChartRank": 4,
+      "streams": 44115157,
+      "chartDays": 203,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 3,
+          "streams": 2890104,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 4,
+          "streams": 44115157,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 5,
+          "streams": 2890606,
+          "chartDays": 203,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1AnJQd8TfkhK6M3VgZDVv1",
+      "title": "Los Malvekes",
+      "artist": "Cris Mj, Marcianeke, Simon la Letra, Stars Music Chile",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 4,
+      "streams": 16197696,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 7,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 4,
+          "streams": 16197696,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "0VKkyBKCXyR99navhVRqcP",
+      "title": "La player (Bandolera)",
+      "artist": "Zion & Lennox",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 2,
+      "streams": 2244558,
+      "chartDays": 311,
+      "peakRank": 3,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2018,
+          "annualChartRank": 1,
+          "streams": 43634649,
+          "chartDays": 312,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 2,
+          "streams": 2244558,
+          "chartDays": 311,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 1832752,
+          "chartDays": 310,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6J8lLpZoRCmB5pTrnB5jpV",
+      "title": "Mi Gata",
+      "artist": "Standly, El Barto",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 3,
+      "streams": 16762517,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 3,
+          "streams": 16762517,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "05bfbizlM5AX6Mf1RRyMho",
+      "title": "AM Remix",
+      "artist": "Nio Garcia, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 9,
+      "streams": 36758402,
+      "chartDays": 187,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 3,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 7,
+          "streams": 2775206,
+          "chartDays": 187,
+          "peakRank": 2
+        },
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 36758402,
+          "chartDays": 187,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "5w9c2J52mkdntKOmRLeM2m",
+      "title": "Con Calma",
+      "artist": "Daddy Yankee, Snow",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 6,
+      "streams": 46312139,
+      "chartDays": 342,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 6,
+          "streams": 46312139,
+          "chartDays": 342,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1Sym1HsTqsa2pYKhYL1j15",
+      "title": "Me Gustas Natural",
+      "artist": "Eladio Carrion, Rels B",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 7,
+      "streams": 765735,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 7,
+          "streams": 765735,
+          "chartDays": 72,
+          "peakRank": 7
+        }
+      ],
+      "rank": 1,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "380HmhwTE2NJgawn1NwkXi",
+      "title": "Rojo",
+      "artist": "J Balvin",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 8,
+      "streams": 2461114,
+      "chartDays": 287,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 8,
+          "streams": 2461114,
+          "chartDays": 287,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2L95U6syP0bV3fkYYOzmiW",
+      "title": "La Mamá de la Mamá",
+      "artist": "El Alfa, Chael Produciendo, CJ, El Cherry Scom",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 10,
+      "streams": 2585903,
+      "chartDays": 265,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 10,
+          "streams": 2585903,
+          "chartDays": 265,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7rwX0O3RlxqqIjQM8evm5E",
+      "title": "Solita",
+      "artist": "Ozuna, Mambo Kingz, DJ Luian, Bad Bunny, Wisin, Almighty",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 3,
+      "streams": 2232015,
+      "chartDays": 347,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 2232015,
+          "chartDays": 347,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 2,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1IJH7QjV5V99eJBtKXqGXE",
+      "market": "BR",
+      "rank": 22,
+      "year": 2018,
+      "streams": 89330429,
+      "chartDays": 228,
+      "peakRank": 1,
+      "annualChartRank": 4,
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "title": "Largado Às Traças - Ao Vivo",
+      "artist": "Zé Neto & Cristiano",
+      "reviewer": 3,
+      "batch": 1,
+      "requestedProfile": "high",
+      "supplement": false
+    },
+    {
+      "recordingId": "20on25jryn53hWghthWWW3",
+      "market": "PA",
+      "rank": 2,
+      "year": 2022,
+      "streams": 97705,
+      "chartDays": 48,
+      "peakRank": 124,
+      "annualChartRank": 177,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "Do It To It",
+      "artist": "ACRAZE, Cherish",
+      "reviewer": 3,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": false
+    },
+    {
+      "recordingId": "60wF0XnX7A0jVpDNA5v8vi",
+      "market": "BR",
+      "rank": 22,
+      "year": 2020,
+      "streams": 83004088,
+      "chartDays": 289,
+      "peakRank": 3,
+      "annualChartRank": 20,
+      "allZero": false,
+      "centralDimensions": 6,
+      "maxIntensity": 3,
+      "title": "Tudo no Sigilo (Vytinho NG e Bianca)",
+      "artist": "Vytinho NG",
+      "reviewer": 3,
+      "batch": 1,
+      "requestedProfile": "multi-central",
+      "supplement": false
+    },
+    {
+      "recordingId": "124RKptoEHiglKOeXdcPAc",
+      "title": "Morena Cachetona",
+      "artist": "JOSEPE EL DEMENTE, Sayian Jimmy",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 10219494,
+      "chartDays": 71,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 10219494,
+          "chartDays": 71,
+          "peakRank": 7
+        }
+      ],
+      "rank": 3,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "0VKkyBKCXyR99navhVRqcP",
+      "title": "La player (Bandolera)",
+      "artist": "Zion & Lennox",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 2,
+      "streams": 2244558,
+      "chartDays": 311,
+      "peakRank": 3,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2018,
+          "annualChartRank": 1,
+          "streams": 43634649,
+          "chartDays": 312,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 2,
+          "streams": 2244558,
+          "chartDays": 311,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 1832752,
+          "chartDays": 310,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7rwX0O3RlxqqIjQM8evm5E",
+      "title": "Solita",
+      "artist": "Ozuna, Mambo Kingz, DJ Luian, Bad Bunny, Wisin, Almighty",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 3,
+      "streams": 2232015,
+      "chartDays": 347,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 2232015,
+          "chartDays": 347,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4HYDUMY0xSpeBr0AMY9cUz",
+      "title": "La Curiosidad",
+      "artist": "Jay Wheeler, DJ Nelson, Myke Towers",
+      "market": "CL",
+      "year": 2020,
+      "annualChartRank": 4,
+      "streams": 44115157,
+      "chartDays": 203,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 3,
+          "streams": 2890104,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 4,
+          "streams": 44115157,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 5,
+          "streams": 2890606,
+          "chartDays": 203,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2DEZmgHKAvm41k4J3R2E9Y",
+      "title": "Safaera",
+      "artist": "Bad Bunny, Jowell & Randy, Ñengo Flow",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 9,
+      "streams": 2244618,
+      "chartDays": 306,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 6,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 45564653,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 2997015,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 9,
+          "streams": 2244618,
+          "chartDays": 306,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2L95U6syP0bV3fkYYOzmiW",
+      "title": "La Mamá de la Mamá",
+      "artist": "El Alfa, Chael Produciendo, CJ, El Cherry Scom",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 10,
+      "streams": 2585903,
+      "chartDays": 265,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 10,
+          "streams": 2585903,
+          "chartDays": 265,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "05bfbizlM5AX6Mf1RRyMho",
+      "title": "AM Remix",
+      "artist": "Nio Garcia, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 9,
+      "streams": 36758402,
+      "chartDays": 187,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 3,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 7,
+          "streams": 2775206,
+          "chartDays": 187,
+          "peakRank": 2
+        },
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 36758402,
+          "chartDays": 187,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "5w9c2J52mkdntKOmRLeM2m",
+      "title": "Con Calma",
+      "artist": "Daddy Yankee, Snow",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 6,
+      "streams": 46312139,
+      "chartDays": 342,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 6,
+          "streams": 46312139,
+          "chartDays": 342,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1O2pcBJGej0pmH2Y9XZMs6",
+      "title": "Una Noche en Medellín",
+      "artist": "Cris Mj",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 5,
+      "streams": 15654079,
+      "chartDays": 52,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 5,
+          "streams": 15654079,
+          "chartDays": 52,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2BEcap3xJtmiPaHKyfQi4e",
+      "title": "Nostálgico",
+      "artist": "Rvssian, Rauw Alejandro, Chris Brown",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 729901,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 729901,
+          "chartDays": 72,
+          "peakRank": 7
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 581205,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 1,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6lX6l7OuA3qrnIRfdsr0dw",
+      "title": "Medallo",
+      "artist": "Blessd, Justin Quiles, Lenny Tavárez",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 8,
+      "streams": 11558174,
+      "chartDays": 72,
+      "peakRank": 5,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 11558174,
+          "chartDays": 72,
+          "peakRank": 5
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 608438,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 3,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1yoMvmasuxZfqHEipJhRbp",
+      "title": "Hawái",
+      "artist": "Maluma",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 7,
+      "streams": 2527197,
+      "chartDays": 133,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 6,
+          "streams": 43177890,
+          "chartDays": 133,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 7,
+          "streams": 2527197,
+          "chartDays": 133,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2rCbl9naJYhaxjLsfx88uM",
+      "title": "Pareja Del Año",
+      "artist": "Sebastian Yatra, Myke Towers",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 6,
+      "streams": 41336997,
+      "chartDays": 257,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 6,
+          "streams": 41336997,
+          "chartDays": 257,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 2685024,
+          "chartDays": 258,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7anSoGdgtmJTAPZBzcPhO6",
+      "title": "Cuaderno",
+      "artist": "Dalex, Nicky Jam, Justin Quiles, Sech, Lenny Tavárez, Feid, Rafa Pabön",
+      "market": "PA",
+      "year": 2019,
+      "annualChartRank": 9,
+      "streams": 2695762,
+      "chartDays": 236,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 9,
+          "streams": 2695762,
+          "chartDays": 236,
+          "peakRank": 2
+        }
+      ],
+      "rank": 2,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "380HmhwTE2NJgawn1NwkXi",
+      "title": "Rojo",
+      "artist": "J Balvin",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 8,
+      "streams": 2461114,
+      "chartDays": 287,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 8,
+          "streams": 2461114,
+          "chartDays": 287,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1xK1Gg9SxG8fy2Ya373oqb",
+      "title": "Bandido",
+      "artist": "Myke Towers, Juhn",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 4,
+      "streams": 4126585,
+      "chartDays": 362,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 58068485,
+          "chartDays": 362,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 4254517,
+          "chartDays": 363,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 4,
+          "streams": 4126585,
+          "chartDays": 362,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4R8BJggjosTswLxtkw8V7P",
+      "title": "No Me Conoce - Remix",
+      "artist": "Jhay Cortez, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 2,
+      "streams": 52235321,
+      "chartDays": 222,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 52235321,
+          "chartDays": 222,
+          "peakRank": 2
+        },
+        {
+          "country_code": "DO",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 3108819,
+          "chartDays": 222,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 10,
+          "streams": 2559944,
+          "chartDays": 222,
+          "peakRank": 5
+        }
+      ],
+      "rank": 3,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1AnJQd8TfkhK6M3VgZDVv1",
+      "title": "Los Malvekes",
+      "artist": "Cris Mj, Marcianeke, Simon la Letra, Stars Music Chile",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 4,
+      "streams": 16197696,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 7,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 4,
+          "streams": 16197696,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1Sym1HsTqsa2pYKhYL1j15",
+      "title": "Me Gustas Natural",
+      "artist": "Eladio Carrion, Rels B",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 7,
+      "streams": 765735,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 7,
+          "streams": 765735,
+          "chartDays": 72,
+          "peakRank": 7
+        }
+      ],
+      "rank": 1,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6J8lLpZoRCmB5pTrnB5jpV",
+      "title": "Mi Gata",
+      "artist": "Standly, El Barto",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 3,
+      "streams": 16762517,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 3,
+          "streams": 16762517,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 3,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1a5Yu5L18qNxVhXx38njON",
+      "market": "BR",
+      "rank": 22,
+      "year": 2017,
+      "streams": 80890131,
+      "chartDays": 362,
+      "peakRank": 1,
+      "annualChartRank": 2,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "Hear Me Now",
+      "artist": "Alok, Bruno Martini, Zeeba",
+      "reviewer": 1,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": false
+    },
+    {
+      "recordingId": "1v1oIWf2Xgh54kIWuKsDf6",
+      "market": "DO",
+      "rank": 1,
+      "year": 2021,
+      "streams": 262596,
+      "chartDays": 91,
+      "peakRank": 48,
+      "annualChartRank": 291,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "Runaway",
+      "artist": "Aurora",
+      "reviewer": 1,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": true
+    },
+    {
+      "recordingId": "0LThjFY2iTtNdd4wviwVV2",
+      "market": "PA",
+      "rank": 2,
+      "year": 2021,
+      "streams": 110971,
+      "chartDays": 14,
+      "peakRank": 15,
+      "annualChartRank": 436,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "Permission to Dance",
+      "artist": "BTS",
+      "reviewer": 1,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": true
+    },
+    {
+      "recordingId": "1yoMvmasuxZfqHEipJhRbp",
+      "title": "Hawái",
+      "artist": "Maluma",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 7,
+      "streams": 2527197,
+      "chartDays": 133,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 6,
+          "streams": 43177890,
+          "chartDays": 133,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 7,
+          "streams": 2527197,
+          "chartDays": 133,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "0VKkyBKCXyR99navhVRqcP",
+      "title": "La player (Bandolera)",
+      "artist": "Zion & Lennox",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 2,
+      "streams": 2244558,
+      "chartDays": 311,
+      "peakRank": 3,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2018,
+          "annualChartRank": 1,
+          "streams": 43634649,
+          "chartDays": 312,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 2,
+          "streams": 2244558,
+          "chartDays": 311,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 1832752,
+          "chartDays": 310,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2rCbl9naJYhaxjLsfx88uM",
+      "title": "Pareja Del Año",
+      "artist": "Sebastian Yatra, Myke Towers",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 6,
+      "streams": 41336997,
+      "chartDays": 257,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 6,
+          "streams": 41336997,
+          "chartDays": 257,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 2685024,
+          "chartDays": 258,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1xK1Gg9SxG8fy2Ya373oqb",
+      "title": "Bandido",
+      "artist": "Myke Towers, Juhn",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 4,
+      "streams": 4126585,
+      "chartDays": 362,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 58068485,
+          "chartDays": 362,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 4254517,
+          "chartDays": 363,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 4,
+          "streams": 4126585,
+          "chartDays": 362,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2L95U6syP0bV3fkYYOzmiW",
+      "title": "La Mamá de la Mamá",
+      "artist": "El Alfa, Chael Produciendo, CJ, El Cherry Scom",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 10,
+      "streams": 2585903,
+      "chartDays": 265,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 10,
+          "streams": 2585903,
+          "chartDays": 265,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "380HmhwTE2NJgawn1NwkXi",
+      "title": "Rojo",
+      "artist": "J Balvin",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 8,
+      "streams": 2461114,
+      "chartDays": 287,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 8,
+          "streams": 2461114,
+          "chartDays": 287,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "05bfbizlM5AX6Mf1RRyMho",
+      "title": "AM Remix",
+      "artist": "Nio Garcia, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 9,
+      "streams": 36758402,
+      "chartDays": 187,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 3,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 7,
+          "streams": 2775206,
+          "chartDays": 187,
+          "peakRank": 2
+        },
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 36758402,
+          "chartDays": 187,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6lX6l7OuA3qrnIRfdsr0dw",
+      "title": "Medallo",
+      "artist": "Blessd, Justin Quiles, Lenny Tavárez",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 8,
+      "streams": 11558174,
+      "chartDays": 72,
+      "peakRank": 5,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 11558174,
+          "chartDays": 72,
+          "peakRank": 5
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 608438,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 3,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4HYDUMY0xSpeBr0AMY9cUz",
+      "title": "La Curiosidad",
+      "artist": "Jay Wheeler, DJ Nelson, Myke Towers",
+      "market": "CL",
+      "year": 2020,
+      "annualChartRank": 4,
+      "streams": 44115157,
+      "chartDays": 203,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 3,
+          "streams": 2890104,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 4,
+          "streams": 44115157,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 5,
+          "streams": 2890606,
+          "chartDays": 203,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2DEZmgHKAvm41k4J3R2E9Y",
+      "title": "Safaera",
+      "artist": "Bad Bunny, Jowell & Randy, Ñengo Flow",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 9,
+      "streams": 2244618,
+      "chartDays": 306,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 6,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 45564653,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 2997015,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 9,
+          "streams": 2244618,
+          "chartDays": 306,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "5w9c2J52mkdntKOmRLeM2m",
+      "title": "Con Calma",
+      "artist": "Daddy Yankee, Snow",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 6,
+      "streams": 46312139,
+      "chartDays": 342,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 6,
+          "streams": 46312139,
+          "chartDays": 342,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "124RKptoEHiglKOeXdcPAc",
+      "title": "Morena Cachetona",
+      "artist": "JOSEPE EL DEMENTE, Sayian Jimmy",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 10219494,
+      "chartDays": 71,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 10219494,
+          "chartDays": 71,
+          "peakRank": 7
+        }
+      ],
+      "rank": 3,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1O2pcBJGej0pmH2Y9XZMs6",
+      "title": "Una Noche en Medellín",
+      "artist": "Cris Mj",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 5,
+      "streams": 15654079,
+      "chartDays": 52,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 5,
+          "streams": 15654079,
+          "chartDays": 52,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1Sym1HsTqsa2pYKhYL1j15",
+      "title": "Me Gustas Natural",
+      "artist": "Eladio Carrion, Rels B",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 7,
+      "streams": 765735,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 7,
+          "streams": 765735,
+          "chartDays": 72,
+          "peakRank": 7
+        }
+      ],
+      "rank": 1,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1AnJQd8TfkhK6M3VgZDVv1",
+      "title": "Los Malvekes",
+      "artist": "Cris Mj, Marcianeke, Simon la Letra, Stars Music Chile",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 4,
+      "streams": 16197696,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 7,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 4,
+          "streams": 16197696,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7anSoGdgtmJTAPZBzcPhO6",
+      "title": "Cuaderno",
+      "artist": "Dalex, Nicky Jam, Justin Quiles, Sech, Lenny Tavárez, Feid, Rafa Pabön",
+      "market": "PA",
+      "year": 2019,
+      "annualChartRank": 9,
+      "streams": 2695762,
+      "chartDays": 236,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 9,
+          "streams": 2695762,
+          "chartDays": 236,
+          "peakRank": 2
+        }
+      ],
+      "rank": 2,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6J8lLpZoRCmB5pTrnB5jpV",
+      "title": "Mi Gata",
+      "artist": "Standly, El Barto",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 3,
+      "streams": 16762517,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 3,
+          "streams": 16762517,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2BEcap3xJtmiPaHKyfQi4e",
+      "title": "Nostálgico",
+      "artist": "Rvssian, Rauw Alejandro, Chris Brown",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 729901,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 729901,
+          "chartDays": 72,
+          "peakRank": 7
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 581205,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 1,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7rwX0O3RlxqqIjQM8evm5E",
+      "title": "Solita",
+      "artist": "Ozuna, Mambo Kingz, DJ Luian, Bad Bunny, Wisin, Almighty",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 3,
+      "streams": 2232015,
+      "chartDays": 347,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 2232015,
+          "chartDays": 347,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4R8BJggjosTswLxtkw8V7P",
+      "title": "No Me Conoce - Remix",
+      "artist": "Jhay Cortez, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 2,
+      "streams": 52235321,
+      "chartDays": 222,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 52235321,
+          "chartDays": 222,
+          "peakRank": 2
+        },
+        {
+          "country_code": "DO",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 3108819,
+          "chartDays": 222,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 10,
+          "streams": 2559944,
+          "chartDays": 222,
+          "peakRank": 5
+        }
+      ],
+      "rank": 3,
+      "reviewer": 1,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "0tKcYR2II1VCQWT79i5NrW",
+      "market": "DO",
+      "rank": 1,
+      "year": 2017,
+      "streams": 286992,
+      "chartDays": 206,
+      "peakRank": 69,
+      "annualChartRank": 152,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "Thunder",
+      "artist": "Imagine Dragons",
+      "reviewer": 4,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": false
+    },
+    {
+      "recordingId": "6bLopGnirdrilrpdVB6Um1",
+      "market": "CL",
+      "rank": 3,
+      "year": 2017,
+      "streams": 600384,
+      "chartDays": 41,
+      "peakRank": 51,
+      "annualChartRank": 424,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "The Greatest",
+      "artist": "Sia",
+      "reviewer": 4,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": true
+    },
+    {
+      "recordingId": "3ao5U0ksMLvgSoJqOpsgmv",
+      "market": "BR",
+      "rank": 22,
+      "year": 2017,
+      "streams": 17852584,
+      "chartDays": 201,
+      "peakRank": 55,
+      "annualChartRank": 125,
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "title": "Oh Nanana",
+      "artist": "Bonde R300",
+      "reviewer": 4,
+      "batch": 1,
+      "requestedProfile": "multi-central",
+      "supplement": true
+    },
+    {
+      "recordingId": "6J8lLpZoRCmB5pTrnB5jpV",
+      "title": "Mi Gata",
+      "artist": "Standly, El Barto",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 3,
+      "streams": 16762517,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 3,
+          "streams": 16762517,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "05bfbizlM5AX6Mf1RRyMho",
+      "title": "AM Remix",
+      "artist": "Nio Garcia, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 9,
+      "streams": 36758402,
+      "chartDays": 187,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 3,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 7,
+          "streams": 2775206,
+          "chartDays": 187,
+          "peakRank": 2
+        },
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 36758402,
+          "chartDays": 187,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2BEcap3xJtmiPaHKyfQi4e",
+      "title": "Nostálgico",
+      "artist": "Rvssian, Rauw Alejandro, Chris Brown",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 729901,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 729901,
+          "chartDays": 72,
+          "peakRank": 7
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 581205,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 1,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4R8BJggjosTswLxtkw8V7P",
+      "title": "No Me Conoce - Remix",
+      "artist": "Jhay Cortez, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 2,
+      "streams": 52235321,
+      "chartDays": 222,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 52235321,
+          "chartDays": 222,
+          "peakRank": 2
+        },
+        {
+          "country_code": "DO",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 3108819,
+          "chartDays": 222,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 10,
+          "streams": 2559944,
+          "chartDays": 222,
+          "peakRank": 5
+        }
+      ],
+      "rank": 3,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1yoMvmasuxZfqHEipJhRbp",
+      "title": "Hawái",
+      "artist": "Maluma",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 7,
+      "streams": 2527197,
+      "chartDays": 133,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 6,
+          "streams": 43177890,
+          "chartDays": 133,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 7,
+          "streams": 2527197,
+          "chartDays": 133,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "124RKptoEHiglKOeXdcPAc",
+      "title": "Morena Cachetona",
+      "artist": "JOSEPE EL DEMENTE, Sayian Jimmy",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 10219494,
+      "chartDays": 71,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 10219494,
+          "chartDays": 71,
+          "peakRank": 7
+        }
+      ],
+      "rank": 3,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "380HmhwTE2NJgawn1NwkXi",
+      "title": "Rojo",
+      "artist": "J Balvin",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 8,
+      "streams": 2461114,
+      "chartDays": 287,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 8,
+          "streams": 2461114,
+          "chartDays": 287,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1O2pcBJGej0pmH2Y9XZMs6",
+      "title": "Una Noche en Medellín",
+      "artist": "Cris Mj",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 5,
+      "streams": 15654079,
+      "chartDays": 52,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 5,
+          "streams": 15654079,
+          "chartDays": 52,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6lX6l7OuA3qrnIRfdsr0dw",
+      "title": "Medallo",
+      "artist": "Blessd, Justin Quiles, Lenny Tavárez",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 8,
+      "streams": 11558174,
+      "chartDays": 72,
+      "peakRank": 5,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 11558174,
+          "chartDays": 72,
+          "peakRank": 5
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 608438,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 3,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7anSoGdgtmJTAPZBzcPhO6",
+      "title": "Cuaderno",
+      "artist": "Dalex, Nicky Jam, Justin Quiles, Sech, Lenny Tavárez, Feid, Rafa Pabön",
+      "market": "PA",
+      "year": 2019,
+      "annualChartRank": 9,
+      "streams": 2695762,
+      "chartDays": 236,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 9,
+          "streams": 2695762,
+          "chartDays": 236,
+          "peakRank": 2
+        }
+      ],
+      "rank": 2,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7rwX0O3RlxqqIjQM8evm5E",
+      "title": "Solita",
+      "artist": "Ozuna, Mambo Kingz, DJ Luian, Bad Bunny, Wisin, Almighty",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 3,
+      "streams": 2232015,
+      "chartDays": 347,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 2232015,
+          "chartDays": 347,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4HYDUMY0xSpeBr0AMY9cUz",
+      "title": "La Curiosidad",
+      "artist": "Jay Wheeler, DJ Nelson, Myke Towers",
+      "market": "CL",
+      "year": 2020,
+      "annualChartRank": 4,
+      "streams": 44115157,
+      "chartDays": 203,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 3,
+          "streams": 2890104,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 4,
+          "streams": 44115157,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 5,
+          "streams": 2890606,
+          "chartDays": 203,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1AnJQd8TfkhK6M3VgZDVv1",
+      "title": "Los Malvekes",
+      "artist": "Cris Mj, Marcianeke, Simon la Letra, Stars Music Chile",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 4,
+      "streams": 16197696,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 7,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 4,
+          "streams": 16197696,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "0VKkyBKCXyR99navhVRqcP",
+      "title": "La player (Bandolera)",
+      "artist": "Zion & Lennox",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 2,
+      "streams": 2244558,
+      "chartDays": 311,
+      "peakRank": 3,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2018,
+          "annualChartRank": 1,
+          "streams": 43634649,
+          "chartDays": 312,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 2,
+          "streams": 2244558,
+          "chartDays": 311,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 1832752,
+          "chartDays": 310,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2DEZmgHKAvm41k4J3R2E9Y",
+      "title": "Safaera",
+      "artist": "Bad Bunny, Jowell & Randy, Ñengo Flow",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 9,
+      "streams": 2244618,
+      "chartDays": 306,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 6,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 45564653,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 2997015,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 9,
+          "streams": 2244618,
+          "chartDays": 306,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2rCbl9naJYhaxjLsfx88uM",
+      "title": "Pareja Del Año",
+      "artist": "Sebastian Yatra, Myke Towers",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 6,
+      "streams": 41336997,
+      "chartDays": 257,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 6,
+          "streams": 41336997,
+          "chartDays": 257,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 2685024,
+          "chartDays": 258,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2L95U6syP0bV3fkYYOzmiW",
+      "title": "La Mamá de la Mamá",
+      "artist": "El Alfa, Chael Produciendo, CJ, El Cherry Scom",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 10,
+      "streams": 2585903,
+      "chartDays": 265,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 10,
+          "streams": 2585903,
+          "chartDays": 265,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1Sym1HsTqsa2pYKhYL1j15",
+      "title": "Me Gustas Natural",
+      "artist": "Eladio Carrion, Rels B",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 7,
+      "streams": 765735,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 7,
+          "streams": 765735,
+          "chartDays": 72,
+          "peakRank": 7
+        }
+      ],
+      "rank": 1,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1xK1Gg9SxG8fy2Ya373oqb",
+      "title": "Bandido",
+      "artist": "Myke Towers, Juhn",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 4,
+      "streams": 4126585,
+      "chartDays": 362,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 58068485,
+          "chartDays": 362,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 4254517,
+          "chartDays": 363,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 4,
+          "streams": 4126585,
+          "chartDays": 362,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "5w9c2J52mkdntKOmRLeM2m",
+      "title": "Con Calma",
+      "artist": "Daddy Yankee, Snow",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 6,
+      "streams": 46312139,
+      "chartDays": 342,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 6,
+          "streams": 46312139,
+          "chartDays": 342,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 4,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2WL6GQzPuK9Nrpy9XwNEbz",
+      "market": "PA",
+      "rank": 2,
+      "year": 2022,
+      "streams": 7795,
+      "chartDays": 4,
+      "peakRank": 145,
+      "annualChartRank": 318,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "Something In The Way - Remastered",
+      "artist": "Nirvana",
+      "reviewer": 5,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": true
+    },
+    {
+      "recordingId": "29fRTIKsJhLUJoldM89GZS",
+      "market": "ID",
+      "rank": 66,
+      "year": 2019,
+      "streams": 5395198,
+      "chartDays": 70,
+      "peakRank": 23,
+      "annualChartRank": 214,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "You Need To Calm Down",
+      "artist": "Taylor Swift",
+      "reviewer": 5,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": true
+    },
+    {
+      "recordingId": "3i4XQx4K1g6Z0yFOzFk2Tu",
+      "market": "BR",
+      "rank": 22,
+      "year": 2022,
+      "streams": 182372,
+      "chartDays": 1,
+      "peakRank": 109,
+      "annualChartRank": 409,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "140503 at Dawn",
+      "artist": "Agust D",
+      "reviewer": 5,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": true
+    },
+    {
+      "recordingId": "2pn8dNVSpYnAtlKFC8Q0DJ",
+      "market": "TW",
+      "rank": 68,
+      "year": 2021,
+      "streams": 3865598,
+      "chartDays": 242,
+      "peakRank": 1,
+      "annualChartRank": 54,
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "title": "On The Ground",
+      "artist": "ROSÉ",
+      "reviewer": 5,
+      "batch": 1,
+      "requestedProfile": "high",
+      "supplement": false
+    },
+    {
+      "recordingId": "2JTir3y1VuJQmexiTCMcTP",
+      "market": "BR",
+      "rank": 22,
+      "year": 2021,
+      "streams": 84110154,
+      "chartDays": 293,
+      "peakRank": 1,
+      "annualChartRank": 27,
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "title": "Recairei - Ao Vivo",
+      "artist": "Os Barões Da Pisadinha",
+      "reviewer": 5,
+      "batch": 1,
+      "requestedProfile": "high",
+      "supplement": false
+    },
+    {
+      "recordingId": "4R8BJggjosTswLxtkw8V7P",
+      "title": "No Me Conoce - Remix",
+      "artist": "Jhay Cortez, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 2,
+      "streams": 52235321,
+      "chartDays": 222,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 52235321,
+          "chartDays": 222,
+          "peakRank": 2
+        },
+        {
+          "country_code": "DO",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 3108819,
+          "chartDays": 222,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 10,
+          "streams": 2559944,
+          "chartDays": 222,
+          "peakRank": 5
+        }
+      ],
+      "rank": 3,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2L95U6syP0bV3fkYYOzmiW",
+      "title": "La Mamá de la Mamá",
+      "artist": "El Alfa, Chael Produciendo, CJ, El Cherry Scom",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 10,
+      "streams": 2585903,
+      "chartDays": 265,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 10,
+          "streams": 2585903,
+          "chartDays": 265,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7rwX0O3RlxqqIjQM8evm5E",
+      "title": "Solita",
+      "artist": "Ozuna, Mambo Kingz, DJ Luian, Bad Bunny, Wisin, Almighty",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 3,
+      "streams": 2232015,
+      "chartDays": 347,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 2232015,
+          "chartDays": 347,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2DEZmgHKAvm41k4J3R2E9Y",
+      "title": "Safaera",
+      "artist": "Bad Bunny, Jowell & Randy, Ñengo Flow",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 9,
+      "streams": 2244618,
+      "chartDays": 306,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 6,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 45564653,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 2997015,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 9,
+          "streams": 2244618,
+          "chartDays": 306,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "0VKkyBKCXyR99navhVRqcP",
+      "title": "La player (Bandolera)",
+      "artist": "Zion & Lennox",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 2,
+      "streams": 2244558,
+      "chartDays": 311,
+      "peakRank": 3,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2018,
+          "annualChartRank": 1,
+          "streams": 43634649,
+          "chartDays": 312,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 2,
+          "streams": 2244558,
+          "chartDays": 311,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 1832752,
+          "chartDays": 310,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1O2pcBJGej0pmH2Y9XZMs6",
+      "title": "Una Noche en Medellín",
+      "artist": "Cris Mj",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 5,
+      "streams": 15654079,
+      "chartDays": 52,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 5,
+          "streams": 15654079,
+          "chartDays": 52,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1yoMvmasuxZfqHEipJhRbp",
+      "title": "Hawái",
+      "artist": "Maluma",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 7,
+      "streams": 2527197,
+      "chartDays": 133,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 6,
+          "streams": 43177890,
+          "chartDays": 133,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 7,
+          "streams": 2527197,
+          "chartDays": 133,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2BEcap3xJtmiPaHKyfQi4e",
+      "title": "Nostálgico",
+      "artist": "Rvssian, Rauw Alejandro, Chris Brown",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 729901,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 729901,
+          "chartDays": 72,
+          "peakRank": 7
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 581205,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 1,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "05bfbizlM5AX6Mf1RRyMho",
+      "title": "AM Remix",
+      "artist": "Nio Garcia, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 9,
+      "streams": 36758402,
+      "chartDays": 187,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 3,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 7,
+          "streams": 2775206,
+          "chartDays": 187,
+          "peakRank": 2
+        },
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 36758402,
+          "chartDays": 187,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6lX6l7OuA3qrnIRfdsr0dw",
+      "title": "Medallo",
+      "artist": "Blessd, Justin Quiles, Lenny Tavárez",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 8,
+      "streams": 11558174,
+      "chartDays": 72,
+      "peakRank": 5,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 11558174,
+          "chartDays": 72,
+          "peakRank": 5
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 608438,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 3,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1xK1Gg9SxG8fy2Ya373oqb",
+      "title": "Bandido",
+      "artist": "Myke Towers, Juhn",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 4,
+      "streams": 4126585,
+      "chartDays": 362,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 58068485,
+          "chartDays": 362,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 4254517,
+          "chartDays": 363,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 4,
+          "streams": 4126585,
+          "chartDays": 362,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "124RKptoEHiglKOeXdcPAc",
+      "title": "Morena Cachetona",
+      "artist": "JOSEPE EL DEMENTE, Sayian Jimmy",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 10219494,
+      "chartDays": 71,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 10219494,
+          "chartDays": 71,
+          "peakRank": 7
+        }
+      ],
+      "rank": 3,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4HYDUMY0xSpeBr0AMY9cUz",
+      "title": "La Curiosidad",
+      "artist": "Jay Wheeler, DJ Nelson, Myke Towers",
+      "market": "CL",
+      "year": 2020,
+      "annualChartRank": 4,
+      "streams": 44115157,
+      "chartDays": 203,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 3,
+          "streams": 2890104,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 4,
+          "streams": 44115157,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 5,
+          "streams": 2890606,
+          "chartDays": 203,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1Sym1HsTqsa2pYKhYL1j15",
+      "title": "Me Gustas Natural",
+      "artist": "Eladio Carrion, Rels B",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 7,
+      "streams": 765735,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 7,
+          "streams": 765735,
+          "chartDays": 72,
+          "peakRank": 7
+        }
+      ],
+      "rank": 1,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "380HmhwTE2NJgawn1NwkXi",
+      "title": "Rojo",
+      "artist": "J Balvin",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 8,
+      "streams": 2461114,
+      "chartDays": 287,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 8,
+          "streams": 2461114,
+          "chartDays": 287,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "5w9c2J52mkdntKOmRLeM2m",
+      "title": "Con Calma",
+      "artist": "Daddy Yankee, Snow",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 6,
+      "streams": 46312139,
+      "chartDays": 342,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 6,
+          "streams": 46312139,
+          "chartDays": 342,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6J8lLpZoRCmB5pTrnB5jpV",
+      "title": "Mi Gata",
+      "artist": "Standly, El Barto",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 3,
+      "streams": 16762517,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 3,
+          "streams": 16762517,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1AnJQd8TfkhK6M3VgZDVv1",
+      "title": "Los Malvekes",
+      "artist": "Cris Mj, Marcianeke, Simon la Letra, Stars Music Chile",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 4,
+      "streams": 16197696,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 7,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 4,
+          "streams": 16197696,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7anSoGdgtmJTAPZBzcPhO6",
+      "title": "Cuaderno",
+      "artist": "Dalex, Nicky Jam, Justin Quiles, Sech, Lenny Tavárez, Feid, Rafa Pabön",
+      "market": "PA",
+      "year": 2019,
+      "annualChartRank": 9,
+      "streams": 2695762,
+      "chartDays": 236,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 9,
+          "streams": 2695762,
+          "chartDays": 236,
+          "peakRank": 2
+        }
+      ],
+      "rank": 2,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2rCbl9naJYhaxjLsfx88uM",
+      "title": "Pareja Del Año",
+      "artist": "Sebastian Yatra, Myke Towers",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 6,
+      "streams": 41336997,
+      "chartDays": 257,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 6,
+          "streams": 41336997,
+          "chartDays": 257,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 2685024,
+          "chartDays": 258,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 5,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "380HmhwTE2NJgawn1NwkXi",
+      "title": "Rojo",
+      "artist": "J Balvin",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 8,
+      "streams": 2461114,
+      "chartDays": 287,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 8,
+          "streams": 2461114,
+          "chartDays": 287,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1AnJQd8TfkhK6M3VgZDVv1",
+      "title": "Los Malvekes",
+      "artist": "Cris Mj, Marcianeke, Simon la Letra, Stars Music Chile",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 4,
+      "streams": 16197696,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 7,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 4,
+          "streams": 16197696,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6lX6l7OuA3qrnIRfdsr0dw",
+      "title": "Medallo",
+      "artist": "Blessd, Justin Quiles, Lenny Tavárez",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 8,
+      "streams": 11558174,
+      "chartDays": 72,
+      "peakRank": 5,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 11558174,
+          "chartDays": 72,
+          "peakRank": 5
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 608438,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 3,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7rwX0O3RlxqqIjQM8evm5E",
+      "title": "Solita",
+      "artist": "Ozuna, Mambo Kingz, DJ Luian, Bad Bunny, Wisin, Almighty",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 3,
+      "streams": 2232015,
+      "chartDays": 347,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 2232015,
+          "chartDays": 347,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2DEZmgHKAvm41k4J3R2E9Y",
+      "title": "Safaera",
+      "artist": "Bad Bunny, Jowell & Randy, Ñengo Flow",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 9,
+      "streams": 2244618,
+      "chartDays": 306,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 6,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 45564653,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 2997015,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 9,
+          "streams": 2244618,
+          "chartDays": 306,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2rCbl9naJYhaxjLsfx88uM",
+      "title": "Pareja Del Año",
+      "artist": "Sebastian Yatra, Myke Towers",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 6,
+      "streams": 41336997,
+      "chartDays": 257,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 6,
+          "streams": 41336997,
+          "chartDays": 257,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 2685024,
+          "chartDays": 258,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "5w9c2J52mkdntKOmRLeM2m",
+      "title": "Con Calma",
+      "artist": "Daddy Yankee, Snow",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 6,
+      "streams": 46312139,
+      "chartDays": 342,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 6,
+          "streams": 46312139,
+          "chartDays": 342,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7anSoGdgtmJTAPZBzcPhO6",
+      "title": "Cuaderno",
+      "artist": "Dalex, Nicky Jam, Justin Quiles, Sech, Lenny Tavárez, Feid, Rafa Pabön",
+      "market": "PA",
+      "year": 2019,
+      "annualChartRank": 9,
+      "streams": 2695762,
+      "chartDays": 236,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 9,
+          "streams": 2695762,
+          "chartDays": 236,
+          "peakRank": 2
+        }
+      ],
+      "rank": 2,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1yoMvmasuxZfqHEipJhRbp",
+      "title": "Hawái",
+      "artist": "Maluma",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 7,
+      "streams": 2527197,
+      "chartDays": 133,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 6,
+          "streams": 43177890,
+          "chartDays": 133,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 7,
+          "streams": 2527197,
+          "chartDays": 133,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6J8lLpZoRCmB5pTrnB5jpV",
+      "title": "Mi Gata",
+      "artist": "Standly, El Barto",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 3,
+      "streams": 16762517,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 3,
+          "streams": 16762517,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4HYDUMY0xSpeBr0AMY9cUz",
+      "title": "La Curiosidad",
+      "artist": "Jay Wheeler, DJ Nelson, Myke Towers",
+      "market": "CL",
+      "year": 2020,
+      "annualChartRank": 4,
+      "streams": 44115157,
+      "chartDays": 203,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 3,
+          "streams": 2890104,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 4,
+          "streams": 44115157,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 5,
+          "streams": 2890606,
+          "chartDays": 203,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2L95U6syP0bV3fkYYOzmiW",
+      "title": "La Mamá de la Mamá",
+      "artist": "El Alfa, Chael Produciendo, CJ, El Cherry Scom",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 10,
+      "streams": 2585903,
+      "chartDays": 265,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 10,
+          "streams": 2585903,
+          "chartDays": 265,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1xK1Gg9SxG8fy2Ya373oqb",
+      "title": "Bandido",
+      "artist": "Myke Towers, Juhn",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 4,
+      "streams": 4126585,
+      "chartDays": 362,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 58068485,
+          "chartDays": 362,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 4254517,
+          "chartDays": 363,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 4,
+          "streams": 4126585,
+          "chartDays": 362,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "05bfbizlM5AX6Mf1RRyMho",
+      "title": "AM Remix",
+      "artist": "Nio Garcia, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 9,
+      "streams": 36758402,
+      "chartDays": 187,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 3,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 7,
+          "streams": 2775206,
+          "chartDays": 187,
+          "peakRank": 2
+        },
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 36758402,
+          "chartDays": 187,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "124RKptoEHiglKOeXdcPAc",
+      "title": "Morena Cachetona",
+      "artist": "JOSEPE EL DEMENTE, Sayian Jimmy",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 10219494,
+      "chartDays": 71,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 10219494,
+          "chartDays": 71,
+          "peakRank": 7
+        }
+      ],
+      "rank": 3,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2BEcap3xJtmiPaHKyfQi4e",
+      "title": "Nostálgico",
+      "artist": "Rvssian, Rauw Alejandro, Chris Brown",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 729901,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 729901,
+          "chartDays": 72,
+          "peakRank": 7
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 581205,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 1,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4R8BJggjosTswLxtkw8V7P",
+      "title": "No Me Conoce - Remix",
+      "artist": "Jhay Cortez, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 2,
+      "streams": 52235321,
+      "chartDays": 222,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 52235321,
+          "chartDays": 222,
+          "peakRank": 2
+        },
+        {
+          "country_code": "DO",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 3108819,
+          "chartDays": 222,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 10,
+          "streams": 2559944,
+          "chartDays": 222,
+          "peakRank": 5
+        }
+      ],
+      "rank": 3,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1O2pcBJGej0pmH2Y9XZMs6",
+      "title": "Una Noche en Medellín",
+      "artist": "Cris Mj",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 5,
+      "streams": 15654079,
+      "chartDays": 52,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 5,
+          "streams": 15654079,
+          "chartDays": 52,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "0VKkyBKCXyR99navhVRqcP",
+      "title": "La player (Bandolera)",
+      "artist": "Zion & Lennox",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 2,
+      "streams": 2244558,
+      "chartDays": 311,
+      "peakRank": 3,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2018,
+          "annualChartRank": 1,
+          "streams": 43634649,
+          "chartDays": 312,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 2,
+          "streams": 2244558,
+          "chartDays": 311,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 1832752,
+          "chartDays": 310,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1Sym1HsTqsa2pYKhYL1j15",
+      "title": "Me Gustas Natural",
+      "artist": "Eladio Carrion, Rels B",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 7,
+      "streams": 765735,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 7,
+          "streams": 765735,
+          "chartDays": 72,
+          "peakRank": 7
+        }
+      ],
+      "rank": 1,
+      "reviewer": 6,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1Cv1YLb4q0RzL6pybtaMLo",
+      "market": "ID",
+      "rank": 66,
+      "year": 2020,
+      "streams": 43208443,
+      "chartDays": 313,
+      "peakRank": 1,
+      "annualChartRank": 5,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "Sunday Best",
+      "artist": "Surfaces",
+      "reviewer": 7,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": false
+    },
+    {
+      "recordingId": "2JzZzZUQj3Qff7wapcbKjc",
+      "market": "JP",
+      "rank": 67,
+      "year": 2018,
+      "streams": 1391870,
+      "chartDays": 259,
+      "peakRank": 101,
+      "annualChartRank": 126,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "See You Again (feat. Charlie Puth)",
+      "artist": "Wiz Khalifa",
+      "reviewer": 7,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": false
+    },
+    {
+      "recordingId": "4kIpBfvK44bxqX7zo8K1oP",
+      "market": "TW",
+      "rank": 68,
+      "year": 2020,
+      "streams": 1977364,
+      "chartDays": 136,
+      "peakRank": 4,
+      "annualChartRank": 141,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "시작",
+      "artist": "Gaho",
+      "reviewer": 7,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": false
+    },
+    {
+      "recordingId": "1rgnBhdG2JDFTbYkYRZAku",
+      "market": "BR",
+      "rank": 22,
+      "year": 2020,
+      "streams": 93678194,
+      "chartDays": 366,
+      "peakRank": 5,
+      "annualChartRank": 12,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "Dance Monkey",
+      "artist": "Tones And I",
+      "reviewer": 7,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": false
+    },
+    {
+      "recordingId": "4OafepJy2teCjYJbvFE60J",
+      "market": "DO",
+      "rank": 1,
+      "year": 2018,
+      "streams": 138176,
+      "chartDays": 82,
+      "peakRank": 37,
+      "annualChartRank": 326,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "breathin",
+      "artist": "Ariana Grande",
+      "reviewer": 7,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": true
+    },
+    {
+      "recordingId": "5w9c2J52mkdntKOmRLeM2m",
+      "title": "Con Calma",
+      "artist": "Daddy Yankee, Snow",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 6,
+      "streams": 46312139,
+      "chartDays": 342,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 6,
+          "streams": 46312139,
+          "chartDays": 342,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7anSoGdgtmJTAPZBzcPhO6",
+      "title": "Cuaderno",
+      "artist": "Dalex, Nicky Jam, Justin Quiles, Sech, Lenny Tavárez, Feid, Rafa Pabön",
+      "market": "PA",
+      "year": 2019,
+      "annualChartRank": 9,
+      "streams": 2695762,
+      "chartDays": 236,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 9,
+          "streams": 2695762,
+          "chartDays": 236,
+          "peakRank": 2
+        }
+      ],
+      "rank": 2,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1Sym1HsTqsa2pYKhYL1j15",
+      "title": "Me Gustas Natural",
+      "artist": "Eladio Carrion, Rels B",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 7,
+      "streams": 765735,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 7,
+          "streams": 765735,
+          "chartDays": 72,
+          "peakRank": 7
+        }
+      ],
+      "rank": 1,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "05bfbizlM5AX6Mf1RRyMho",
+      "title": "AM Remix",
+      "artist": "Nio Garcia, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 9,
+      "streams": 36758402,
+      "chartDays": 187,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 3,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 7,
+          "streams": 2775206,
+          "chartDays": 187,
+          "peakRank": 2
+        },
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 36758402,
+          "chartDays": 187,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "124RKptoEHiglKOeXdcPAc",
+      "title": "Morena Cachetona",
+      "artist": "JOSEPE EL DEMENTE, Sayian Jimmy",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 10219494,
+      "chartDays": 71,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 10219494,
+          "chartDays": 71,
+          "peakRank": 7
+        }
+      ],
+      "rank": 3,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7rwX0O3RlxqqIjQM8evm5E",
+      "title": "Solita",
+      "artist": "Ozuna, Mambo Kingz, DJ Luian, Bad Bunny, Wisin, Almighty",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 3,
+      "streams": 2232015,
+      "chartDays": 347,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 2232015,
+          "chartDays": 347,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1yoMvmasuxZfqHEipJhRbp",
+      "title": "Hawái",
+      "artist": "Maluma",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 7,
+      "streams": 2527197,
+      "chartDays": 133,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 6,
+          "streams": 43177890,
+          "chartDays": 133,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 7,
+          "streams": 2527197,
+          "chartDays": 133,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2rCbl9naJYhaxjLsfx88uM",
+      "title": "Pareja Del Año",
+      "artist": "Sebastian Yatra, Myke Towers",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 6,
+      "streams": 41336997,
+      "chartDays": 257,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 6,
+          "streams": 41336997,
+          "chartDays": 257,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 2685024,
+          "chartDays": 258,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "380HmhwTE2NJgawn1NwkXi",
+      "title": "Rojo",
+      "artist": "J Balvin",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 8,
+      "streams": 2461114,
+      "chartDays": 287,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 8,
+          "streams": 2461114,
+          "chartDays": 287,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1O2pcBJGej0pmH2Y9XZMs6",
+      "title": "Una Noche en Medellín",
+      "artist": "Cris Mj",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 5,
+      "streams": 15654079,
+      "chartDays": 52,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 5,
+          "streams": 15654079,
+          "chartDays": 52,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4R8BJggjosTswLxtkw8V7P",
+      "title": "No Me Conoce - Remix",
+      "artist": "Jhay Cortez, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 2,
+      "streams": 52235321,
+      "chartDays": 222,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 52235321,
+          "chartDays": 222,
+          "peakRank": 2
+        },
+        {
+          "country_code": "DO",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 3108819,
+          "chartDays": 222,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 10,
+          "streams": 2559944,
+          "chartDays": 222,
+          "peakRank": 5
+        }
+      ],
+      "rank": 3,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "0VKkyBKCXyR99navhVRqcP",
+      "title": "La player (Bandolera)",
+      "artist": "Zion & Lennox",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 2,
+      "streams": 2244558,
+      "chartDays": 311,
+      "peakRank": 3,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2018,
+          "annualChartRank": 1,
+          "streams": 43634649,
+          "chartDays": 312,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 2,
+          "streams": 2244558,
+          "chartDays": 311,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 1832752,
+          "chartDays": 310,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2L95U6syP0bV3fkYYOzmiW",
+      "title": "La Mamá de la Mamá",
+      "artist": "El Alfa, Chael Produciendo, CJ, El Cherry Scom",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 10,
+      "streams": 2585903,
+      "chartDays": 265,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 10,
+          "streams": 2585903,
+          "chartDays": 265,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6J8lLpZoRCmB5pTrnB5jpV",
+      "title": "Mi Gata",
+      "artist": "Standly, El Barto",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 3,
+      "streams": 16762517,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 3,
+          "streams": 16762517,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2BEcap3xJtmiPaHKyfQi4e",
+      "title": "Nostálgico",
+      "artist": "Rvssian, Rauw Alejandro, Chris Brown",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 729901,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 729901,
+          "chartDays": 72,
+          "peakRank": 7
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 581205,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 1,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4HYDUMY0xSpeBr0AMY9cUz",
+      "title": "La Curiosidad",
+      "artist": "Jay Wheeler, DJ Nelson, Myke Towers",
+      "market": "CL",
+      "year": 2020,
+      "annualChartRank": 4,
+      "streams": 44115157,
+      "chartDays": 203,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 3,
+          "streams": 2890104,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 4,
+          "streams": 44115157,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 5,
+          "streams": 2890606,
+          "chartDays": 203,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6lX6l7OuA3qrnIRfdsr0dw",
+      "title": "Medallo",
+      "artist": "Blessd, Justin Quiles, Lenny Tavárez",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 8,
+      "streams": 11558174,
+      "chartDays": 72,
+      "peakRank": 5,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 11558174,
+          "chartDays": 72,
+          "peakRank": 5
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 608438,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 3,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2DEZmgHKAvm41k4J3R2E9Y",
+      "title": "Safaera",
+      "artist": "Bad Bunny, Jowell & Randy, Ñengo Flow",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 9,
+      "streams": 2244618,
+      "chartDays": 306,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 6,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 45564653,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 2997015,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 9,
+          "streams": 2244618,
+          "chartDays": 306,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1AnJQd8TfkhK6M3VgZDVv1",
+      "title": "Los Malvekes",
+      "artist": "Cris Mj, Marcianeke, Simon la Letra, Stars Music Chile",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 4,
+      "streams": 16197696,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 7,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 4,
+          "streams": 16197696,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1xK1Gg9SxG8fy2Ya373oqb",
+      "title": "Bandido",
+      "artist": "Myke Towers, Juhn",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 4,
+      "streams": 4126585,
+      "chartDays": 362,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 58068485,
+          "chartDays": 362,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 4254517,
+          "chartDays": 363,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 4,
+          "streams": 4126585,
+          "chartDays": 362,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 7,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1a5Yu5L18qNxVhXx38njON",
+      "market": "BR",
+      "rank": 22,
+      "year": 2017,
+      "streams": 80890131,
+      "chartDays": 362,
+      "peakRank": 1,
+      "annualChartRank": 2,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "Hear Me Now",
+      "artist": "Alok, Bruno Martini, Zeeba",
+      "reviewer": 8,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": false
+    },
+    {
+      "recordingId": "1v1oIWf2Xgh54kIWuKsDf6",
+      "market": "DO",
+      "rank": 1,
+      "year": 2021,
+      "streams": 262596,
+      "chartDays": 91,
+      "peakRank": 48,
+      "annualChartRank": 291,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "Runaway",
+      "artist": "Aurora",
+      "reviewer": 8,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": true
+    },
+    {
+      "recordingId": "0LThjFY2iTtNdd4wviwVV2",
+      "market": "PA",
+      "rank": 2,
+      "year": 2021,
+      "streams": 110971,
+      "chartDays": 14,
+      "peakRank": 15,
+      "annualChartRank": 436,
+      "allZero": true,
+      "centralDimensions": 0,
+      "maxIntensity": 0,
+      "title": "Permission to Dance",
+      "artist": "BTS",
+      "reviewer": 8,
+      "batch": 1,
+      "requestedProfile": "zero",
+      "supplement": true
+    },
+    {
+      "recordingId": "380HmhwTE2NJgawn1NwkXi",
+      "title": "Rojo",
+      "artist": "J Balvin",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 8,
+      "streams": 2461114,
+      "chartDays": 287,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 8,
+          "streams": 2461114,
+          "chartDays": 287,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2BEcap3xJtmiPaHKyfQi4e",
+      "title": "Nostálgico",
+      "artist": "Rvssian, Rauw Alejandro, Chris Brown",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 729901,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 729901,
+          "chartDays": 72,
+          "peakRank": 7
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 581205,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 1,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "5w9c2J52mkdntKOmRLeM2m",
+      "title": "Con Calma",
+      "artist": "Daddy Yankee, Snow",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 6,
+      "streams": 46312139,
+      "chartDays": 342,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 6,
+          "streams": 46312139,
+          "chartDays": 342,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4HYDUMY0xSpeBr0AMY9cUz",
+      "title": "La Curiosidad",
+      "artist": "Jay Wheeler, DJ Nelson, Myke Towers",
+      "market": "CL",
+      "year": 2020,
+      "annualChartRank": 4,
+      "streams": 44115157,
+      "chartDays": 203,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 3,
+          "streams": 2890104,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 4,
+          "streams": 44115157,
+          "chartDays": 203,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 5,
+          "streams": 2890606,
+          "chartDays": 203,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7rwX0O3RlxqqIjQM8evm5E",
+      "title": "Solita",
+      "artist": "Ozuna, Mambo Kingz, DJ Luian, Bad Bunny, Wisin, Almighty",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 3,
+      "streams": 2232015,
+      "chartDays": 347,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 2232015,
+          "chartDays": 347,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "7anSoGdgtmJTAPZBzcPhO6",
+      "title": "Cuaderno",
+      "artist": "Dalex, Nicky Jam, Justin Quiles, Sech, Lenny Tavárez, Feid, Rafa Pabön",
+      "market": "PA",
+      "year": 2019,
+      "annualChartRank": 9,
+      "streams": 2695762,
+      "chartDays": 236,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 9,
+          "streams": 2695762,
+          "chartDays": 236,
+          "peakRank": 2
+        }
+      ],
+      "rank": 2,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "05bfbizlM5AX6Mf1RRyMho",
+      "title": "AM Remix",
+      "artist": "Nio Garcia, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 9,
+      "streams": 36758402,
+      "chartDays": 187,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 3,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 7,
+          "streams": 2775206,
+          "chartDays": 187,
+          "peakRank": 2
+        },
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 36758402,
+          "chartDays": 187,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1xK1Gg9SxG8fy2Ya373oqb",
+      "title": "Bandido",
+      "artist": "Myke Towers, Juhn",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 4,
+      "streams": 4126585,
+      "chartDays": 362,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 58068485,
+          "chartDays": 362,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 3,
+          "streams": 4254517,
+          "chartDays": 363,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 4,
+          "streams": 4126585,
+          "chartDays": 362,
+          "peakRank": 1
+        }
+      ],
+      "rank": 1,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2L95U6syP0bV3fkYYOzmiW",
+      "title": "La Mamá de la Mamá",
+      "artist": "El Alfa, Chael Produciendo, CJ, El Cherry Scom",
+      "market": "DO",
+      "year": 2021,
+      "annualChartRank": 10,
+      "streams": 2585903,
+      "chartDays": 265,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2021,
+          "annualChartRank": 10,
+          "streams": 2585903,
+          "chartDays": 265,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6lX6l7OuA3qrnIRfdsr0dw",
+      "title": "Medallo",
+      "artist": "Blessd, Justin Quiles, Lenny Tavárez",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 8,
+      "streams": 11558174,
+      "chartDays": 72,
+      "peakRank": 5,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 11558174,
+          "chartDays": 72,
+          "peakRank": 5
+        },
+        {
+          "country_code": "PA",
+          "year": 2022,
+          "annualChartRank": 8,
+          "streams": 608438,
+          "chartDays": 72,
+          "peakRank": 6
+        }
+      ],
+      "rank": 3,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1AnJQd8TfkhK6M3VgZDVv1",
+      "title": "Los Malvekes",
+      "artist": "Cris Mj, Marcianeke, Simon la Letra, Stars Music Chile",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 4,
+      "streams": 16197696,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 7,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 4,
+          "streams": 16197696,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2rCbl9naJYhaxjLsfx88uM",
+      "title": "Pareja Del Año",
+      "artist": "Sebastian Yatra, Myke Towers",
+      "market": "CL",
+      "year": 2021,
+      "annualChartRank": 6,
+      "streams": 41336997,
+      "chartDays": 257,
+      "peakRank": 1,
+      "explicitness": 0,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2021,
+          "annualChartRank": 6,
+          "streams": 41336997,
+          "chartDays": 257,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2021,
+          "annualChartRank": 9,
+          "streams": 2685024,
+          "chartDays": 258,
+          "peakRank": 2
+        }
+      ],
+      "rank": 3,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "4R8BJggjosTswLxtkw8V7P",
+      "title": "No Me Conoce - Remix",
+      "artist": "Jhay Cortez, J Balvin, Bad Bunny",
+      "market": "CL",
+      "year": 2019,
+      "annualChartRank": 2,
+      "streams": 52235321,
+      "chartDays": 222,
+      "peakRank": 2,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 4,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 52235321,
+          "chartDays": 222,
+          "peakRank": 2
+        },
+        {
+          "country_code": "DO",
+          "year": 2019,
+          "annualChartRank": 2,
+          "streams": 3108819,
+          "chartDays": 222,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2019,
+          "annualChartRank": 10,
+          "streams": 2559944,
+          "chartDays": 222,
+          "peakRank": 5
+        }
+      ],
+      "rank": 3,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1yoMvmasuxZfqHEipJhRbp",
+      "title": "Hawái",
+      "artist": "Maluma",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 7,
+      "streams": 2527197,
+      "chartDays": 133,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 1,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 6,
+          "streams": 43177890,
+          "chartDays": 133,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 7,
+          "streams": 2527197,
+          "chartDays": 133,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "0VKkyBKCXyR99navhVRqcP",
+      "title": "La player (Bandolera)",
+      "artist": "Zion & Lennox",
+      "market": "DO",
+      "year": 2018,
+      "annualChartRank": 2,
+      "streams": 2244558,
+      "chartDays": 311,
+      "peakRank": 3,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2018,
+          "annualChartRank": 1,
+          "streams": 43634649,
+          "chartDays": 312,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2018,
+          "annualChartRank": 2,
+          "streams": 2244558,
+          "chartDays": 311,
+          "peakRank": 3
+        },
+        {
+          "country_code": "PA",
+          "year": 2018,
+          "annualChartRank": 3,
+          "streams": 1832752,
+          "chartDays": 310,
+          "peakRank": 2
+        }
+      ],
+      "rank": 1,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "2DEZmgHKAvm41k4J3R2E9Y",
+      "title": "Safaera",
+      "artist": "Bad Bunny, Jowell & Randy, Ñengo Flow",
+      "market": "PA",
+      "year": 2020,
+      "annualChartRank": 9,
+      "streams": 2244618,
+      "chartDays": 306,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 6,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 45564653,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "DO",
+          "year": 2020,
+          "annualChartRank": 2,
+          "streams": 2997015,
+          "chartDays": 306,
+          "peakRank": 1
+        },
+        {
+          "country_code": "PA",
+          "year": 2020,
+          "annualChartRank": 9,
+          "streams": 2244618,
+          "chartDays": 306,
+          "peakRank": 1
+        }
+      ],
+      "rank": 2,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1O2pcBJGej0pmH2Y9XZMs6",
+      "title": "Una Noche en Medellín",
+      "artist": "Cris Mj",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 5,
+      "streams": 15654079,
+      "chartDays": 52,
+      "peakRank": 1,
+      "explicitness": 1,
+      "requestedProfile": "mild-explicitness",
+      "allZero": false,
+      "centralDimensions": 0,
+      "maxIntensity": 2,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 5,
+          "streams": 15654079,
+          "chartDays": 52,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "6J8lLpZoRCmB5pTrnB5jpV",
+      "title": "Mi Gata",
+      "artist": "Standly, El Barto",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 3,
+      "streams": 16762517,
+      "chartDays": 72,
+      "peakRank": 1,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 5,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 3,
+          "streams": 16762517,
+          "chartDays": 72,
+          "peakRank": 1
+        }
+      ],
+      "rank": 3,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "124RKptoEHiglKOeXdcPAc",
+      "title": "Morena Cachetona",
+      "artist": "JOSEPE EL DEMENTE, Sayian Jimmy",
+      "market": "CL",
+      "year": 2022,
+      "annualChartRank": 10,
+      "streams": 10219494,
+      "chartDays": 71,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "CL",
+          "year": 2022,
+          "annualChartRank": 10,
+          "streams": 10219494,
+          "chartDays": 71,
+          "peakRank": 7
+        }
+      ],
+      "rank": 3,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    },
+    {
+      "recordingId": "1Sym1HsTqsa2pYKhYL1j15",
+      "title": "Me Gustas Natural",
+      "artist": "Eladio Carrion, Rels B",
+      "market": "DO",
+      "year": 2022,
+      "annualChartRank": 7,
+      "streams": 765735,
+      "chartDays": 72,
+      "peakRank": 7,
+      "explicitness": 3,
+      "requestedProfile": "maximum-explicitness",
+      "allZero": false,
+      "centralDimensions": 2,
+      "maxIntensity": 3,
+      "supplement": false,
+      "top10Evidence": [
+        {
+          "country_code": "DO",
+          "year": 2022,
+          "annualChartRank": 7,
+          "streams": 765735,
+          "chartDays": 72,
+          "peakRank": 7
+        }
+      ],
+      "rank": 1,
+      "reviewer": 8,
+      "batch": 1,
+      "validationPhase": "research-shared-top10-validation-v1"
+    }
+  ],
+  "namedReviewers": true,
+  "preservedSelectionFingerprints": [
+    "a73dcb36fad92733f072cf6cb3afc48582cd1604caa2f07c7ae62dbf422fdc67",
+    "a059736616dc28dca8996b833dcd3d11d1a9c4ac1098ccd0ea46258da0a6ffa9",
+    "78394c64b77573dba2c6e03d04c61af87dba811a90756e76b9eff8746409d963"
+  ],
+  "preservedReviewerIds": {
+    "a059736616dc28dca8996b833dcd3d11d1a9c4ac1098ccd0ea46258da0a6ffa9": [
+      2,
+      3,
+      1,
+      4,
+      5,
+      6,
+      7
+    ],
+    "78394c64b77573dba2c6e03d04c61af87dba811a90756e76b9eff8746409d963": [
+      2,
+      3,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "initialAssignedCounts": {
+    "2": 20,
+    "3": 23,
+    "1": 23,
+    "4": 23,
+    "5": 25,
+    "6": 20,
+    "7": 25,
+    "8": 23
+  },
+  "validation": {
+    "version": "shared-top10-extremes-v1",
+    "recordingIds": [
+      "05bfbizlM5AX6Mf1RRyMho",
+      "2rCbl9naJYhaxjLsfx88uM",
+      "124RKptoEHiglKOeXdcPAc",
+      "6lX6l7OuA3qrnIRfdsr0dw",
+      "1AnJQd8TfkhK6M3VgZDVv1",
+      "1O2pcBJGej0pmH2Y9XZMs6",
+      "1Sym1HsTqsa2pYKhYL1j15",
+      "2BEcap3xJtmiPaHKyfQi4e",
+      "2DEZmgHKAvm41k4J3R2E9Y",
+      "380HmhwTE2NJgawn1NwkXi",
+      "2L95U6syP0bV3fkYYOzmiW",
+      "1xK1Gg9SxG8fy2Ya373oqb",
+      "4R8BJggjosTswLxtkw8V7P",
+      "5w9c2J52mkdntKOmRLeM2m",
+      "6J8lLpZoRCmB5pTrnB5jpV",
+      "4HYDUMY0xSpeBr0AMY9cUz",
+      "7anSoGdgtmJTAPZBzcPhO6",
+      "1yoMvmasuxZfqHEipJhRbp",
+      "7rwX0O3RlxqqIjQM8evm5E",
+      "0VKkyBKCXyR99navhVRqcP"
+    ],
+    "blindUntilClosed": true,
+    "pairs": [
+      {
+        "maximumRecordingId": "05bfbizlM5AX6Mf1RRyMho",
+        "mildRecordingId": "2rCbl9naJYhaxjLsfx88uM",
+        "maximumMarket": "CL",
+        "mildMarket": "CL",
+        "maximumYear": 2021,
+        "mildYear": 2021,
+        "sameCountry": true,
+        "sameYear": true,
+        "yearDistance": 0,
+        "rankDistance": 3
+      },
+      {
+        "maximumRecordingId": "124RKptoEHiglKOeXdcPAc",
+        "mildRecordingId": "6lX6l7OuA3qrnIRfdsr0dw",
+        "maximumMarket": "CL",
+        "mildMarket": "CL",
+        "maximumYear": 2022,
+        "mildYear": 2022,
+        "sameCountry": true,
+        "sameYear": true,
+        "yearDistance": 0,
+        "rankDistance": 2
+      },
+      {
+        "maximumRecordingId": "1AnJQd8TfkhK6M3VgZDVv1",
+        "mildRecordingId": "1O2pcBJGej0pmH2Y9XZMs6",
+        "maximumMarket": "CL",
+        "mildMarket": "CL",
+        "maximumYear": 2022,
+        "mildYear": 2022,
+        "sameCountry": true,
+        "sameYear": true,
+        "yearDistance": 0,
+        "rankDistance": 1
+      },
+      {
+        "maximumRecordingId": "1Sym1HsTqsa2pYKhYL1j15",
+        "mildRecordingId": "2BEcap3xJtmiPaHKyfQi4e",
+        "maximumMarket": "DO",
+        "mildMarket": "DO",
+        "maximumYear": 2022,
+        "mildYear": 2022,
+        "sameCountry": true,
+        "sameYear": true,
+        "yearDistance": 0,
+        "rankDistance": 3
+      },
+      {
+        "maximumRecordingId": "2DEZmgHKAvm41k4J3R2E9Y",
+        "mildRecordingId": "380HmhwTE2NJgawn1NwkXi",
+        "maximumMarket": "PA",
+        "mildMarket": "PA",
+        "maximumYear": 2020,
+        "mildYear": 2020,
+        "sameCountry": true,
+        "sameYear": true,
+        "yearDistance": 0,
+        "rankDistance": 1
+      },
+      {
+        "maximumRecordingId": "2L95U6syP0bV3fkYYOzmiW",
+        "mildRecordingId": "1xK1Gg9SxG8fy2Ya373oqb",
+        "maximumMarket": "DO",
+        "mildMarket": "DO",
+        "maximumYear": 2021,
+        "mildYear": 2021,
+        "sameCountry": true,
+        "sameYear": true,
+        "yearDistance": 0,
+        "rankDistance": 6
+      },
+      {
+        "maximumRecordingId": "4R8BJggjosTswLxtkw8V7P",
+        "mildRecordingId": "5w9c2J52mkdntKOmRLeM2m",
+        "maximumMarket": "CL",
+        "mildMarket": "CL",
+        "maximumYear": 2019,
+        "mildYear": 2019,
+        "sameCountry": true,
+        "sameYear": true,
+        "yearDistance": 0,
+        "rankDistance": 4
+      },
+      {
+        "maximumRecordingId": "6J8lLpZoRCmB5pTrnB5jpV",
+        "mildRecordingId": "4HYDUMY0xSpeBr0AMY9cUz",
+        "maximumMarket": "CL",
+        "mildMarket": "CL",
+        "maximumYear": 2022,
+        "mildYear": 2020,
+        "sameCountry": true,
+        "sameYear": false,
+        "yearDistance": 2,
+        "rankDistance": 1
+      },
+      {
+        "maximumRecordingId": "7anSoGdgtmJTAPZBzcPhO6",
+        "mildRecordingId": "1yoMvmasuxZfqHEipJhRbp",
+        "maximumMarket": "PA",
+        "mildMarket": "PA",
+        "maximumYear": 2019,
+        "mildYear": 2020,
+        "sameCountry": true,
+        "sameYear": false,
+        "yearDistance": 1,
+        "rankDistance": 2
+      },
+      {
+        "maximumRecordingId": "7rwX0O3RlxqqIjQM8evm5E",
+        "mildRecordingId": "0VKkyBKCXyR99navhVRqcP",
+        "maximumMarket": "DO",
+        "mildMarket": "DO",
+        "maximumYear": 2018,
+        "mildYear": 2018,
+        "sameCountry": true,
+        "sameYear": true,
+        "yearDistance": 0,
+        "rankDistance": 1
+      }
+    ],
+    "historicalExposure": [],
+    "design": "Amostra intencional compartilhada para calibração, com pareamento por país/ano e proximidade de ranking. Não estima acurácia ou prevalência populacional.",
+    "independenceRule": "Uma exposição histórica à IA ou a parecer humano impede tratar a avaliação posterior como cega independente. A exposição é preservada para exclusão da análise principal.",
+    "orderRule": "Ordem determinística diferente por participante, baseada em SHA-256 de versão/avaliador/ID; não ordenada por intensidade.",
+    "protectedOriginalCounts": {
+      "2": 0,
+      "3": 3,
+      "1": 3,
+      "4": 3,
+      "5": 5,
+      "6": 0,
+      "7": 5,
+      "8": 3
+    },
+    "eventsBackupSha256": "166d58f587b8310363ef15a2795a8834833b1233c6a49018a3a7fa08a8f973c4"
+  }
+}
