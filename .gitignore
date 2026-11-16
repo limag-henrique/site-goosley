@@ -54,6 +54,8 @@ next-env.d.ts
 /criminalidadefacial-service/worker/.wrangler/
 
 graphify-out/
+graphify-out
+docs
 
 # Pareceres locais das pesquisadoras
 .research-portal-local/

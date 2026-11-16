@@ -1,3 +1,5 @@
+> Atualização de 16/11/2026: Hugo (ID 9) integra a rodada; o manifesto ativo é `research-validation-nine.json`. O ranking por quantidade de músicas avaliadas está disponível em Pareceres salvos, inclusive durante o embargo das respostas. Os oito percursos anteriores e seus encerramentos foram preservados. Consulte [inclusão de Hugo](research-nine-reviewers.md).
+
 # Fase comum de calibração — 15/11/2026
 
 Por solicitação do responsável, a nova fase usa vinte músicas em comum para os oito participantes: dez com explicitude sexual máxima histórica e dez amenas. Todas ocupam top 10 anual observado de pelo menos um país e não tinham parecer salvo de qualquer participante no backup de preparação. O acesso continua livre; nomes selecionados são autodeclarados e não comprovam identidade institucional.

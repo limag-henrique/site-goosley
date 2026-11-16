@@ -12,7 +12,7 @@
   "10": "devDependencies",
   "11": "portal.tsx",
   "12": "Faixas comerciais do simulador",
-  "13": "Piloto de avaliação musical — 12 gravações",
+  "13": "Operação do portal",
   "14": "worker/package.json",
   "15": "CriminalidadeFacialExperience.tsx",
   "16": "CostEstimator.tsx",
@@ -77,8 +77,17 @@
   "75": "extend-research-selection-eight.py",
   "76": "research-eight-reviewers.md",
   "77": "verify-research-availability.mjs",
-  "78": "research-reliability.md",
+  "78": "research-portal-api.md",
   "79": "select-research-validation.py",
   "80": "Método da rodada comum de validação — 15/11/2026",
-  "81": "MatchingContract"
+  "81": "MatchingContract",
+  "82": "PortalService",
+  "83": "research-api.ts",
+  "84": "server/research-portal.ts",
+  "85": "Piloto de avaliação musical — 12 gravações",
+  "86": "API de leitura e avaliação",
+  "87": "Portal de pesquisa musical",
+  "88": "Fase comum de calibração — 15/11/2026",
+  "89": "research-reliability.test.ts",
+  "90": "research-nine-reviewers.md"
 }
