@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { PortalService, type PortalDataset, type PortalEvent, type PilotSelection } from '../src/lib/research-portal';
+import { PortalService, type Participation, type PortalDataset, type PortalEvent, type PilotSelection } from '../src/lib/research-portal';
 
 test('a new independent round withholds AI, shared judgments and exports until every participant closes',async()=>{
  const recordings=Array.from({length:20},(_,i)=>({id:`song-${i}`,title:`Música ${i}`,artist:'Artista',documentId:`doc-${i}`,lyricsHash:`hash-${i}`,market:'BR',markets:['BR'],years:[2021],genre:null,language:'pt',lyrics:'Texto autorizado',provenance:{},ai:{explicitness:3}}));
@@ -12,12 +12,14 @@ test('a new independent round withholds AI, shared judgments and exports until e
   if(reviewer===1){
    const own=await service.read(new URLSearchParams('mode=blind&reviewer=1&id=song-0'));assert.equal((own.review as PortalEvent).justification,'Fundamento independente');assert.equal('comparison' in own,false);
    const shared=await service.read(new URLSearchParams('mode=community'));assert.equal((shared.reviews as PortalEvent[]).length,0);
+   assert.ok((shared.ranking as Participation[]).every(row=>row.count===0));
    await assert.rejects(()=>service.write({action:'reveal',reviewer:1,evaluator:'Pessoa 1',recordingId:'song-0'}),/rodada/);
    for(const mode of ['comparison-export','review-export'])await assert.rejects(()=>service.read(new URLSearchParams(`mode=${mode}&reviewer=1`)),/rodada/);
   }
   await service.write({action:'close',reviewer,evaluator:`Pessoa ${reviewer}`});
  }
  const shared=await service.read(new URLSearchParams('mode=community'));assert.equal((shared.reviews as PortalEvent[]).length,100);
+ assert.ok((shared.ranking as Participation[]).every(row=>row.count===20&&row.position===1));
  const result=await service.write({action:'reveal',reviewer:1,evaluator:'Pessoa 1',recordingId:'song-0'});assert.deepEqual(result.ai,{explicitness:3});
 });
 

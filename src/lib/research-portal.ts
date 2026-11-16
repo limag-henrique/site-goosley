@@ -14,7 +14,7 @@ export type ReviewStatus = 'scored' | 'missing-lyrics' | 'doubt' | 'abstain' | '
 export interface Recording { id:string; title:string; artist:string; documentId:string; lyricsHash:string; market:string; markets:string[]; years:number[]; genre:string|null; language:string|null; lyrics:string|null; lyricAvailable?:boolean; provenance:Record<string,unknown>; ai:Record<string,unknown> }
 export interface Dimension { code:string; label:string; definition:string }
 export interface PortalDataset { recordings:Recording[]; dimensions:Dimension[]; annual:unknown[]; context?:unknown[]; sources:unknown[]; methodology:Record<string,unknown>; historicalCampaigns?:{fingerprint:string;recordingIds:string[]}[] }
-export interface PortalEvent { id:string; action:'save'|'close'|'reveal'|'reflect'|'preview'|'extend'; reviewer:Reviewer; evaluator:string; originalEvaluator?:string; at:string; rubricVersion:string; campaignFingerprint?:string; assignmentFingerprint?:string; assignedCount?:number; ownerKeyHash?:string; viewerKeyHash?:string; recordingId?:string; documentId?:string; lyricsHash?:string; status?:ReviewStatus; scores?:Record<string,number|null>; justification?:string; recordedLanguage?:string|null; identityVerdict?:'confirmed'|'uncertain'|'mismatch'|null; aiExposed?:boolean; reviewId?:string; reflection?:string }
+export interface PortalEvent { id:string; action:'save'|'close'|'reveal'|'reflect'|'preview'|'extend'|'reassign'; reviewer:Reviewer; evaluator:string; originalReviewer?:Reviewer; originalEvaluator?:string; reassignment?:{fromReviewer:Reviewer;eventIds:string[];reason:string}; at:string; rubricVersion:string; campaignFingerprint?:string; assignmentFingerprint?:string; assignedCount?:number; ownerKeyHash?:string; viewerKeyHash?:string; recordingId?:string; documentId?:string; lyricsHash?:string; status?:ReviewStatus; scores?:Record<string,number|null>; justification?:string; recordedLanguage?:string|null; identityVerdict?:'confirmed'|'uncertain'|'mismatch'|null; aiExposed?:boolean; reviewId?:string; reflection?:string }
 export interface EventStore { read():Promise<PortalEvent[]>; append(event:PortalEvent,expectedCount:number):Promise<void>; lyric?(documentId:string,hash:string):Promise<string|null> }
 export class PortalError extends Error { status:number; constructor(message:string,status=400){super(message);this.status=status;} }
 export const RUBRIC_VERSION='human-lyrics-review-v1';
@@ -24,12 +24,29 @@ function nonempty(value:unknown,label:string,max=6000):string {if(typeof value!=
 function blindRecording(r:Recording){return {id:r.id,title:r.title,artist:r.artist,documentId:r.documentId,lyricsHash:r.lyricsHash,market:r.market,markets:r.markets,years:r.years,genre:r.genre,language:r.language,lyrics:r.lyrics};}
 function uniqueRecordings(recordings:Recording[]){return [...new Map(recordings.map(r=>[r.id,r])).values()];}
 function publicEvent(event:PortalEvent){const visible={...event};delete visible.ownerKeyHash;delete visible.viewerKeyHash;return visible;}
+function correctedAuthors(events:PortalEvent[]):PortalEvent[]{
+ const corrected:PortalEvent[]=[];const positions=new Map<string,number>();
+ for(const event of events){
+  if(event.action==='reassign'){
+   const change=event.reassignment;
+   if(!change||!REVIEWERS.includes(change.fromReviewer)||!REVIEWERS.includes(event.reviewer)||change.fromReviewer===event.reviewer||!change.reason?.trim()||!Array.isArray(change.eventIds)||!change.eventIds.length||new Set(change.eventIds).size!==change.eventIds.length)throw new PortalError('Correção de autoria inválida. Solicite conferência à coordenação.',409);
+   for(const id of change.eventIds){
+    const position=positions.get(id);const original=position===undefined?undefined:corrected[position];
+    if(!original||original.action==='reassign'||original.reviewer!==change.fromReviewer)throw new PortalError('A correção de autoria não corresponde aos registros originais. Solicite conferência à coordenação.',409);
+    corrected[position!]={...original,reviewer:event.reviewer,evaluator:event.evaluator,originalReviewer:original.originalReviewer??original.reviewer,originalEvaluator:original.originalEvaluator??original.evaluator};
+   }
+  }
+  positions.set(event.id,corrected.length);corrected.push(event);
+ }
+ return corrected;
+}
 function latest(events:PortalEvent[],reviewer:Reviewer){const map=new Map<string,PortalEvent>();for(const e of events)if(e.action==='save'&&e.reviewer===reviewer&&e.recordingId)map.set(e.recordingId,e);return map;}
 
 function hasAiExposure(events:PortalEvent[],reviewer:Reviewer,recordingId:string,ownerKeyHash?:string){return events.some(e=>e.reviewer===reviewer&&e.recordingId===recordingId&&(e.action==='reveal'||(e.action==='preview'&&(!ownerKeyHash||e.viewerKeyHash===ownerKeyHash))));}
 function reflectionFor(events:PortalEvent[],review:PortalEvent|undefined){if(!review)return null;const event=[...events].reverse().find(e=>e.action==='reflect'&&e.reviewer===review.reviewer&&e.recordingId===review.recordingId&&e.reviewId===review.id);return event?publicEvent(event):null;}
 
 export interface PortalSnapshot {campaignFingerprint:string;assignmentFingerprint:string}
+export interface PortalOptions {releaseSavedReviews?:boolean}
 
 export interface PilotSelection {version:string; ranking:string; selection:string; reviewers?:number[]; initialBatchSize?:number; initialAssignedCounts?:Record<string,number>; validation?:{version:string;recordingIds:string[];blindUntilClosed:boolean;preservedSelectionFingerprints?:string[];[key:string]:unknown}; previousSelectionFingerprints?:string[]; namedReviewers?:boolean; preservedSelectionFingerprints?:string[]; preservedReviewerIds?:Record<string,number[]>; recordings:{recordingId:string;market:string;rank:number;reviewer?:number;year?:number;annualChartRank?:number;streams?:number;chartDays?:number}[]}
 
@@ -40,14 +57,15 @@ export class PortalService {
   private pools=new Map<number,Recording[]>();
   private selectionById:Map<string,PilotSelection['recordings'][number]>;
   private prepared?:PortalSnapshot;
-  constructor(dataset:PortalDataset,store:EventStore,pilot?:PilotSelection,secureWrites=false,prepared?:PortalSnapshot){this.dataset=dataset;this.store=store;this.pilot=pilot;this.secureWrites=secureWrites;this.prepared=prepared;
+  private options:PortalOptions;
+  constructor(dataset:PortalDataset,store:EventStore,pilot?:PilotSelection,secureWrites=false,prepared?:PortalSnapshot,options:PortalOptions={}){this.dataset=dataset;this.store=store;this.pilot=pilot;this.secureWrites=secureWrites;this.prepared=prepared;this.options=options;
     this.recordingsById=new Map(dataset.recordings.map(r=>[r.id,r]));
     this.selectionById=new Map();for(const item of pilot?.recordings??[])if(!this.selectionById.has(item.recordingId))this.selectionById.set(item.recordingId,item);
     if(pilot?.reviewers&&(![5,7,8,9].includes(pilot.reviewers.length)||new Set(pilot.reviewers).size!==pilot.reviewers.length||pilot.reviewers.some(r=>!REVIEWERS.includes(r as Reviewer))||!Number.isInteger(pilot.initialBatchSize)||pilot.initialBatchSize!==20||pilot.recordings.some(r=>!pilot.reviewers!.includes(r.reviewer!))||pilot.reviewers.some(reviewer=>pilot.recordings.filter(r=>r.reviewer===reviewer).length<20)))throw new PortalError('Configuração dos avaliadores inválida.',503);
     if(pilot&&(new Set(pilot.recordings.map(r=>pilot.reviewers?`${r.reviewer}:${r.recordingId}`:r.recordingId)).size!==pilot.recordings.length||pilot.recordings.some(r=>!this.recordingsById.get(r.recordingId)?.markets.includes(r.market))))throw new PortalError('Seleção piloto inválida.',503);
   }
   private async events(){
-    const events=await this.store.read();
+    const events=correctedAuthors(await this.store.read());
     for(const event of events){
       if(event.action!=='save')continue;
       const recording=this.recordingsById.get(event.recordingId!);
@@ -56,7 +74,7 @@ export class PortalService {
     if(!this.pilot?.namedReviewers)return events;
     return events.map(event=>{
       if(event.action==='preview')return event;
-      if(event.assignmentFingerprint&&this.pilot?.previousSelectionFingerprints?.includes(event.assignmentFingerprint)&&!(this.pilot.preservedReviewerIds?.[event.assignmentFingerprint]??[2,3]).includes(event.reviewer))throw new PortalError('Percurso antigo contém autoria inesperada. A coordenação deve conferir o histórico.',409);
+      if(event.assignmentFingerprint&&this.pilot?.previousSelectionFingerprints?.includes(event.assignmentFingerprint)&&!(this.pilot.preservedReviewerIds?.[event.assignmentFingerprint]??[2,3]).includes(event.originalReviewer??event.reviewer))throw new PortalError('Percurso antigo contém autoria inesperada. A coordenação deve conferir o histórico.',409);
       const evaluator=canonicalReviewerName(event.reviewer,event.evaluator);
       if(evaluator!==REVIEWER_NAMES[event.reviewer])throw new PortalError('Autoria histórica não reconhecida. A coordenação deve conferir os vínculos antes de continuar.',409);
       return {...event,evaluator,...(evaluator!==event.evaluator?{originalEvaluator:event.evaluator}:{})};
@@ -112,7 +130,7 @@ export class PortalService {
   private state(events:PortalEvent[],reviewer?:Reviewer){
     const closed=this.reviewers().filter(r=>events.some(e=>e.action==='close'&&e.reviewer===r&&(!this.pilot?.reviewers||(!!e.assignmentFingerprint&&(!this.pilot.previousSelectionFingerprints?.includes(e.assignmentFingerprint)||((!this.pilot.validation&&!!this.pilot.preservedSelectionFingerprints?.includes(e.assignmentFingerprint))||!!this.pilot.validation?.preservedSelectionFingerprints?.includes(e.assignmentFingerprint)))))));
     const assigned=this.assigned(reviewer,events).length;
-    return {closedReviewers:closed,closed:closed.length===this.reviewers().length,validationBlind:!!this.pilot?.validation?.blindUntilClosed&&closed.length!==this.reviewers().length,reviewers:this.reviewers(),assigned,available:this.pool(reviewer).length,canLoadMore:!!reviewer&&!closed.includes(reviewer)&&assigned<this.pool(reviewer).length,pilot:this.pilot?.reviewers?{version:this.pilot.version,ranking:this.pilot.ranking,selection:this.pilot.selection}:this.pilot??null,rubricVersion:this.rubricVersion()};
+    return {closedReviewers:closed,closed:closed.length===this.reviewers().length,validationBlind:!this.options.releaseSavedReviews&&!!this.pilot?.validation?.blindUntilClosed&&closed.length!==this.reviewers().length,reviewers:this.reviewers(),assigned,available:this.pool(reviewer).length,canLoadMore:!!reviewer&&!closed.includes(reviewer)&&assigned<this.pool(reviewer).length,pilot:this.pilot?.reviewers?{version:this.pilot.version,ranking:this.pilot.ranking,selection:this.pilot.selection}:this.pilot??null,rubricVersion:this.rubricVersion()};
   }
   async read(params:URLSearchParams):Promise<Record<string,unknown>> {
     const events=await this.events();const campaignFingerprint=await this.fingerprint(events);await this.assignmentFingerprint(events);const state=this.state(events,params.has('reviewer')?this.reviewer(params.get('reviewer')):undefined);const mode=params.get('mode')||'exploration';
@@ -125,12 +143,13 @@ export class PortalService {
         const recording=this.recordingsById.get(review.recordingId!)!;
         return {recording:{id:recording.id,title:recording.title,artist:recording.artist,market:this.selectionById.get(recording.id)?.market??recording.market,documentId:recording.documentId,lyricsHash:recording.lyricsHash},review:publicEvent(review),reflection:reflectionFor(events,review),comparison:this.comparison(recording,review)};
       }));
-      return {exportVersion:'research-comparison-export-v1',exportedAt:new Date().toISOString(),campaignFingerprint,selectionVersion:this.pilot?.version??null,comparisonRule:'Último parecer salvo por avaliadora e música. Diferença = escore humano menos IA; ausência não é zero.',dimensions:this.dataset.dimensions,evaluations,history:events.filter(e=>(e.action==='save'||e.action==='reflect')&&(!reviewer||e.reviewer===reviewer)).map(publicEvent)} satisfies ComparisonExport;
+      return {exportVersion:'research-comparison-export-v1',exportedAt:new Date().toISOString(),campaignFingerprint,selectionVersion:this.pilot?.version??null,comparisonRule:'Último parecer salvo por avaliadora e música. Diferença = escore humano menos IA; ausência não é zero.',dimensions:this.dataset.dimensions,evaluations,history:events.filter(e=>(e.action==='save'||e.action==='reflect')&&(!reviewer||e.reviewer===reviewer)).map(publicEvent),authorshipCorrections:events.filter(e=>e.action==='reassign'&&(!reviewer||e.reviewer===reviewer||e.reassignment?.fromReviewer===reviewer)).map(publicEvent)} satisfies ComparisonExport;
     }
     if(mode==='community'){
       const id=params.get('id');
-      const reviews=this.reviewers().flatMap(reviewer=>[...latest(events,reviewer).values()]).filter(e=>(!id||e.recordingId===id)&&(!state.validationBlind||!this.pilot?.validation?.recordingIds.includes(e.recordingId!))).map(e=>({...e,ownerKeyHash:undefined,reflectionEvent:reflectionFor(events,e),aiExposed:!!e.aiExposed||events.some(x=>x.action==='reveal'&&x.reviewer===e.reviewer&&x.recordingId===e.recordingId&&x.at<=e.at)}));
-      return {state,ranking:this.participation(events),dimensions:this.dataset.dimensions,reviews,recordings:this.dataset.recordings.filter(r=>reviews.some(e=>e.recordingId===r.id)).map(r=>({...blindRecording(r),lyrics:undefined})),notice:'Pareceres compartilhados após salvar. Nomes declarados, justificativas e escores são visíveis a quem acessar esta página.'};
+      const visibleReviews=this.reviewers().flatMap(reviewer=>[...latest(events,reviewer).values()]).filter(e=>!state.validationBlind||!this.pilot?.validation?.recordingIds.includes(e.recordingId!));
+      const reviews=visibleReviews.filter(e=>!id||e.recordingId===id).map(e=>({...e,ownerKeyHash:undefined,reflectionEvent:reflectionFor(events,e),aiExposed:!!e.aiExposed||events.some(x=>x.action==='reveal'&&x.reviewer===e.reviewer&&x.recordingId===e.recordingId&&x.at<=e.at)}));
+      return {state,ranking:this.participation(visibleReviews),dimensions:this.dataset.dimensions,reviews,recordings:this.dataset.recordings.filter(r=>reviews.some(e=>e.recordingId===r.id)).map(r=>({...blindRecording(r),lyrics:undefined})),notice:'Pareceres compartilhados após salvar. Nomes declarados, justificativas e escores são visíveis a quem acessar esta página.'};
     }
     if(mode==='review-export'){
       const reviewer=this.reviewer(params.get('reviewer'));

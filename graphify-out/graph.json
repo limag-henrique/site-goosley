@@ -5275,19 +5275,19 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "custom_worker",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "custom-worker.ts"
     },
     {
       "label": "worker",
       "file_type": "code",
       "source_file": "custom-worker.ts",
-      "source_location": "L14",
+      "source_location": "L15",
       "_origin": "ast",
       "id": "custom_worker_worker",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "worker"
     },
     {
@@ -6346,8 +6346,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "scripts_extend_research_validation_hugo",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "extend-research-validation-hugo.ts"
     },
     {
@@ -6358,8 +6358,8 @@
       "_callable": true,
       "_origin": "ast",
       "id": "scripts_extend_research_validation_hugo_main",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "main()"
     },
     {
@@ -6448,8 +6448,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "scripts_generate_research_snapshot",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "generate-research-snapshot.ts"
     },
     {
@@ -6460,8 +6460,31 @@
       "_callable": true,
       "_origin": "ast",
       "id": "scripts_generate_research_snapshot_main",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
+      "norm_label": "main()"
+    },
+    {
+      "label": "prepare-research-hugo-correction.ts",
+      "file_type": "code",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scripts_prepare_research_hugo_correction",
+      "community": 89,
+      "community_name": "PortalEvent",
+      "norm_label": "prepare-research-hugo-correction.ts"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L10",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "scripts_prepare_research_hugo_correction_main",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "main()"
     },
     {
@@ -9076,8 +9099,8 @@
       "_callable_class": true,
       "_origin": "ast",
       "id": "src_lib_criminalidadefacial_profile_personindexentry",
-      "community": 15,
-      "community_name": "CriminalidadeFacialExperience.tsx",
+      "community": 27,
+      "community_name": "criminalidadefacial-profile.ts",
       "norm_label": "personindexentry"
     },
     {
@@ -9115,8 +9138,8 @@
       "_callable_class": true,
       "_origin": "ast",
       "id": "src_lib_criminalidadefacial_profile_personprofileresult",
-      "community": 27,
-      "community_name": "criminalidadefacial-profile.ts",
+      "community": 15,
+      "community_name": "CriminalidadeFacialExperience.tsx",
       "norm_label": "personprofileresult"
     },
     {
@@ -9771,7 +9794,7 @@
       "_origin": "ast",
       "id": "src_lib_research_catalog",
       "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community_name": "research-catalog.ts",
       "norm_label": "research-catalog.ts"
     },
     {
@@ -9784,7 +9807,7 @@
       "_origin": "ast",
       "id": "src_lib_research_catalog_top10evidence",
       "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community_name": "research-catalog.ts",
       "norm_label": "top10evidence"
     },
     {
@@ -9797,7 +9820,7 @@
       "_origin": "ast",
       "id": "src_lib_research_catalog_researchcandidate",
       "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community_name": "research-catalog.ts",
       "norm_label": "researchcandidate"
     },
     {
@@ -9810,7 +9833,7 @@
       "_origin": "ast",
       "id": "src_lib_research_catalog_researchadditions",
       "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community_name": "research-catalog.ts",
       "norm_label": "researchadditions"
     },
     {
@@ -9823,7 +9846,7 @@
       "_origin": "ast",
       "id": "src_lib_research_catalog_historicalcampaign",
       "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community_name": "research-catalog.ts",
       "norm_label": "historicalcampaign"
     },
     {
@@ -9836,7 +9859,7 @@
       "_origin": "ast",
       "id": "src_lib_research_catalog_researchcatalog",
       "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community_name": "research-catalog.ts",
       "norm_label": "researchcatalog"
     },
     {
@@ -9848,7 +9871,7 @@
       "_origin": "ast",
       "id": "src_lib_research_catalog_composeresearchdataset",
       "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community_name": "research-catalog.ts",
       "norm_label": "composeresearchdataset()"
     },
     {
@@ -9930,8 +9953,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_research_export",
-      "community": 83,
-      "community_name": "research-api.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "research-export.ts"
     },
     {
@@ -9943,43 +9966,43 @@
       "_callable_class": true,
       "_origin": "ast",
       "id": "src_lib_research_export_comparisonexport",
-      "community": 83,
-      "community_name": "research-api.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "comparisonexport"
     },
     {
       "label": "statusLabels",
       "file_type": "code",
       "source_file": "src/lib/research-export.ts",
-      "source_location": "L12",
+      "source_location": "L13",
       "_origin": "ast",
       "id": "src_lib_research_export_statuslabels",
-      "community": 83,
-      "community_name": "research-api.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "statuslabels"
     },
     {
       "label": "csvCell()",
       "file_type": "code",
       "source_file": "src/lib/research-export.ts",
-      "source_location": "L13",
+      "source_location": "L14",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_export_csvcell",
-      "community": 83,
-      "community_name": "research-api.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "csvcell()"
     },
     {
       "label": "comparisonCsv()",
       "file_type": "code",
       "source_file": "src/lib/research-export.ts",
-      "source_location": "L19",
+      "source_location": "L20",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_export_comparisoncsv",
-      "community": 83,
-      "community_name": "research-api.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "comparisoncsv()"
     },
     {
@@ -9989,7 +10012,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_research_portal",
-      "community": 29,
+      "community": 91,
       "community_name": "lib/research-portal.ts",
       "norm_label": "lib/research-portal.ts"
     },
@@ -10013,8 +10036,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "src_lib_research_portal_reviewers",
-      "community": 11,
-      "community_name": "portal.tsx",
+      "community": 91,
+      "community_name": "lib/research-portal.ts",
       "norm_label": "reviewers"
     },
     {
@@ -10024,8 +10047,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "src_lib_research_portal_reviewer_names",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "reviewer_names"
     },
     {
@@ -10048,8 +10071,8 @@
       "_callable_class": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_participation",
-      "community": 11,
-      "community_name": "portal.tsx",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "participation"
     },
     {
@@ -10087,7 +10110,7 @@
       "_origin": "ast",
       "id": "src_lib_research_portal_recording",
       "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community_name": "research-catalog.ts",
       "norm_label": "recording"
     },
     {
@@ -10099,8 +10122,8 @@
       "_callable_class": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_dimension",
-      "community": 83,
-      "community_name": "research-api.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "dimension"
     },
     {
@@ -10112,8 +10135,8 @@
       "_callable_class": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portaldataset",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "portaldataset"
     },
     {
@@ -10125,8 +10148,8 @@
       "_callable_class": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalevent",
-      "community": 83,
-      "community_name": "research-api.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "portalevent"
     },
     {
@@ -10138,8 +10161,8 @@
       "_callable_class": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_eventstore",
-      "community": 84,
-      "community_name": "server/research-portal.ts",
+      "community": 82,
+      "community_name": "PortalService",
       "norm_label": "eventstore"
     },
     {
@@ -10150,8 +10173,8 @@
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_eventstore_read",
-      "community": 84,
-      "community_name": "server/research-portal.ts",
+      "community": 82,
+      "community_name": "PortalService",
       "norm_label": ".read()"
     },
     {
@@ -10162,8 +10185,8 @@
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_eventstore_append",
-      "community": 84,
-      "community_name": "server/research-portal.ts",
+      "community": 82,
+      "community_name": "PortalService",
       "norm_label": ".append()"
     },
     {
@@ -10174,8 +10197,8 @@
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_eventstore_lyric",
-      "community": 84,
-      "community_name": "server/research-portal.ts",
+      "community": 82,
+      "community_name": "PortalService",
       "norm_label": ".lyric()"
     },
     {
@@ -10210,7 +10233,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "src_lib_research_portal_rubric_version",
-      "community": 29,
+      "community": 91,
       "community_name": "lib/research-portal.ts",
       "norm_label": "rubric_version"
     },
@@ -10221,7 +10244,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "src_lib_research_portal_statuses",
-      "community": 29,
+      "community": 91,
       "community_name": "lib/research-portal.ts",
       "norm_label": "statuses"
     },
@@ -10233,8 +10256,8 @@
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_reviewerof",
-      "community": 11,
-      "community_name": "portal.tsx",
+      "community": 91,
+      "community_name": "lib/research-portal.ts",
       "norm_label": "reviewerof()"
     },
     {
@@ -10245,7 +10268,7 @@
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_nonempty",
-      "community": 29,
+      "community": 91,
       "community_name": "lib/research-portal.ts",
       "norm_label": "nonempty()"
     },
@@ -10257,7 +10280,7 @@
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_blindrecording",
-      "community": 29,
+      "community": 91,
       "community_name": "lib/research-portal.ts",
       "norm_label": "blindrecording()"
     },
@@ -10281,15 +10304,27 @@
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_publicevent",
-      "community": 82,
-      "community_name": "PortalService",
+      "community": 91,
+      "community_name": "lib/research-portal.ts",
       "norm_label": "publicevent()"
+    },
+    {
+      "label": "correctedAuthors()",
+      "file_type": "code",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L27",
+      "_callable": true,
+      "_origin": "ast",
+      "id": "src_lib_research_portal_correctedauthors",
+      "community": 91,
+      "community_name": "lib/research-portal.ts",
+      "norm_label": "correctedauthors()"
     },
     {
       "label": "latest()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L27",
+      "source_location": "L43",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_latest",
@@ -10301,7 +10336,7 @@
       "label": "hasAiExposure()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L29",
+      "source_location": "L45",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_hasaiexposure",
@@ -10313,45 +10348,58 @@
       "label": "reflectionFor()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L30",
+      "source_location": "L46",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_reflectionfor",
-      "community": 82,
-      "community_name": "PortalService",
+      "community": 91,
+      "community_name": "lib/research-portal.ts",
       "norm_label": "reflectionfor()"
     },
     {
       "label": "PortalSnapshot",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L32",
+      "source_location": "L48",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalsnapshot",
-      "community": 29,
+      "community": 91,
       "community_name": "lib/research-portal.ts",
       "norm_label": "portalsnapshot"
+    },
+    {
+      "label": "PortalOptions",
+      "file_type": "code",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L49",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "id": "src_lib_research_portal_portaloptions",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
+      "norm_label": "portaloptions"
     },
     {
       "label": "PilotSelection",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L34",
+      "source_location": "L51",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_pilotselection",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "pilotselection"
     },
     {
       "label": "PortalService",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L37",
+      "source_location": "L54",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
@@ -10364,19 +10412,19 @@
       "label": ".constructor()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L43",
+      "source_location": "L61",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_constructor",
-      "community": 11,
-      "community_name": "portal.tsx",
+      "community": 91,
+      "community_name": "lib/research-portal.ts",
       "norm_label": ".constructor()"
     },
     {
       "label": ".events()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L49",
+      "source_location": "L67",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_events",
@@ -10388,7 +10436,7 @@
       "label": ".append()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L65",
+      "source_location": "L83",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_append",
@@ -10400,7 +10448,7 @@
       "label": ".participation()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L77",
+      "source_location": "L95",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_participation",
@@ -10412,7 +10460,7 @@
       "label": ".reviewers()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L87",
+      "source_location": "L105",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_reviewers",
@@ -10424,7 +10472,7 @@
       "label": ".reviewer()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L88",
+      "source_location": "L106",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_reviewer",
@@ -10436,7 +10484,7 @@
       "label": ".pool()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L89",
+      "source_location": "L107",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_pool",
@@ -10448,7 +10496,7 @@
       "label": ".assigned()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L94",
+      "source_location": "L112",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_assigned",
@@ -10460,7 +10508,7 @@
       "label": ".completed()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L100",
+      "source_location": "L118",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_completed",
@@ -10472,7 +10520,7 @@
       "label": ".comparison()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L101",
+      "source_location": "L119",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_comparison",
@@ -10484,7 +10532,7 @@
       "label": ".lyric()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L102",
+      "source_location": "L120",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_lyric",
@@ -10496,7 +10544,7 @@
       "label": ".rubricVersion()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L103",
+      "source_location": "L121",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_rubricversion",
@@ -10508,7 +10556,7 @@
       "label": ".digest()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L104",
+      "source_location": "L122",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_digest",
@@ -10520,7 +10568,7 @@
       "label": ".assignmentFingerprint()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L105",
+      "source_location": "L123",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_assignmentfingerprint",
@@ -10532,7 +10580,7 @@
       "label": ".fingerprint()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L106",
+      "source_location": "L124",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_fingerprint",
@@ -10544,7 +10592,7 @@
       "label": ".snapshot()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L111",
+      "source_location": "L129",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_snapshot",
@@ -10556,7 +10604,7 @@
       "label": ".state()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L112",
+      "source_location": "L130",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_state",
@@ -10568,7 +10616,7 @@
       "label": ".read()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L117",
+      "source_location": "L135",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_read",
@@ -10580,7 +10628,7 @@
       "label": ".write()",
       "file_type": "code",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L179",
+      "source_location": "L198",
       "_callable": true,
       "_origin": "ast",
       "id": "src_lib_research_portal_portalservice_write",
@@ -10940,8 +10988,8 @@
       "_callable_class": true,
       "_origin": "ast",
       "id": "src_server_research_d1_store_d1statement",
-      "community": 84,
-      "community_name": "server/research-portal.ts",
+      "community": 92,
+      "community_name": "D1Statement",
       "norm_label": "d1statement"
     },
     {
@@ -10952,8 +11000,8 @@
       "_callable": true,
       "_origin": "ast",
       "id": "src_server_research_d1_store_d1statement_bind",
-      "community": 84,
-      "community_name": "server/research-portal.ts",
+      "community": 92,
+      "community_name": "D1Statement",
       "norm_label": ".bind()"
     },
     {
@@ -10964,8 +11012,8 @@
       "_callable": true,
       "_origin": "ast",
       "id": "src_server_research_d1_store_d1statement_all",
-      "community": 84,
-      "community_name": "server/research-portal.ts",
+      "community": 92,
+      "community_name": "D1Statement",
       "norm_label": ".all()"
     },
     {
@@ -10976,8 +11024,8 @@
       "_callable": true,
       "_origin": "ast",
       "id": "src_server_research_d1_store_d1statement_run",
-      "community": 84,
-      "community_name": "server/research-portal.ts",
+      "community": 92,
+      "community_name": "D1Statement",
       "norm_label": ".run()"
     },
     {
@@ -11024,8 +11072,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_server_research_dataset",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "research-dataset.ts"
     },
     {
@@ -11035,8 +11083,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "src_server_research_dataset_researchdataset",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "researchdataset"
     },
     {
@@ -11063,6 +11111,28 @@
       "norm_label": "localstore()"
     },
     {
+      "label": "research-policy.ts",
+      "file_type": "code",
+      "source_file": "src/server/research-policy.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_server_research_policy",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
+      "norm_label": "research-policy.ts"
+    },
+    {
+      "label": "researchPortalOptions",
+      "file_type": "code",
+      "source_file": "src/server/research-policy.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "src_server_research_policy_researchportaloptions",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
+      "norm_label": "researchportaloptions"
+    },
+    {
       "label": "server/research-portal.ts",
       "file_type": "code",
       "source_file": "src/server/research-portal.ts",
@@ -11077,7 +11147,7 @@
       "label": "researchPortal()",
       "file_type": "code",
       "source_file": "src/server/research-portal.ts",
-      "source_location": "L11",
+      "source_location": "L12",
       "_callable": true,
       "_origin": "ast",
       "id": "src_server_research_portal_researchportal",
@@ -11247,7 +11317,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_research_assignments_test",
-      "community": 29,
+      "community": 91,
       "community_name": "lib/research-portal.ts",
       "norm_label": "research-assignments.test.ts"
     },
@@ -11259,7 +11329,7 @@
       "_callable": true,
       "_origin": "ast",
       "id": "tests_research_assignments_test_setup",
-      "community": 29,
+      "community": 91,
       "community_name": "lib/research-portal.ts",
       "norm_label": "setup()"
     },
@@ -11271,7 +11341,7 @@
       "_origin": "ast",
       "id": "tests_research_catalog_test",
       "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community_name": "research-catalog.ts",
       "norm_label": "research-catalog.test.ts"
     },
     {
@@ -11292,8 +11362,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_research_export_test",
-      "community": 83,
-      "community_name": "research-api.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "research-export.test.ts"
     },
     {
@@ -11303,8 +11373,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "tests_research_export_test_value",
-      "community": 83,
-      "community_name": "research-api.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "value"
     },
     {
@@ -11314,20 +11384,20 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_research_hugo_test",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "research-hugo.test.ts"
     },
     {
       "label": "setup()",
       "file_type": "code",
       "source_file": "tests/research-hugo.test.ts",
-      "source_location": "L8",
+      "source_location": "L10",
       "_callable": true,
       "_origin": "ast",
       "id": "tests_research_hugo_test_setup",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "setup()"
     },
     {
@@ -11337,7 +11407,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_research_portal_test",
-      "community": 29,
+      "community": 91,
       "community_name": "lib/research-portal.ts",
       "norm_label": "research-portal.test.ts"
     },
@@ -11348,7 +11418,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "tests_research_portal_test_dataset",
-      "community": 29,
+      "community": 91,
       "community_name": "lib/research-portal.ts",
       "norm_label": "dataset"
     },
@@ -11360,7 +11430,7 @@
       "_callable": true,
       "_origin": "ast",
       "id": "tests_research_portal_test_setup",
-      "community": 29,
+      "community": 91,
       "community_name": "lib/research-portal.ts",
       "norm_label": "setup()"
     },
@@ -11371,8 +11441,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_research_reliability_test",
-      "community": 89,
-      "community_name": "research-reliability.test.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "research-reliability.test.ts"
     },
     {
@@ -11382,8 +11452,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "tests_research_reliability_test_dataset",
-      "community": 89,
-      "community_name": "research-reliability.test.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "dataset"
     },
     {
@@ -11393,8 +11463,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "tests_research_reliability_test_key",
-      "community": 89,
-      "community_name": "research-reliability.test.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "key"
     },
     {
@@ -11405,8 +11475,8 @@
       "_callable": true,
       "_origin": "ast",
       "id": "tests_research_reliability_test_save",
-      "community": 89,
-      "community_name": "research-reliability.test.ts",
+      "community": 84,
+      "community_name": "server/research-portal.ts",
       "norm_label": "save()"
     },
     {
@@ -11417,7 +11487,7 @@
       "_origin": "ast",
       "id": "tests_research_validation_selection_test",
       "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community_name": "research-catalog.ts",
       "norm_label": "research-validation-selection.test.ts"
     },
     {
@@ -11429,7 +11499,7 @@
       "_origin": "ast",
       "id": "tests_research_validation_selection_test_fixtures",
       "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community_name": "research-catalog.ts",
       "norm_label": "fixtures()"
     },
     {
@@ -11439,8 +11509,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_research_validation_test",
-      "community": 29,
-      "community_name": "lib/research-portal.ts",
+      "community": 89,
+      "community_name": "PortalEvent",
       "norm_label": "research-validation.test.ts"
     },
     {
@@ -12121,10 +12191,10 @@
       "source_file": "docs/electronic-signature.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_electronic_signature",
       "community": 66,
       "community_name": "Consulta de declara\u00e7\u00e3o",
-      "norm_label": "electronic-signature.md"
+      "norm_label": "electronic-signature.md",
+      "id": "docs_electronic_signature"
     },
     {
       "label": "Consulta de declara\u00e7\u00e3o",
@@ -12132,10 +12202,10 @@
       "source_file": "docs/electronic-signature.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_electronic_signature_consulta_de_declara\u00e7\u00e3o",
       "community": 66,
       "community_name": "Consulta de declara\u00e7\u00e3o",
-      "norm_label": "consulta de declaracao"
+      "norm_label": "consulta de declaracao",
+      "id": "docs_electronic_signature_consulta_de_declara\u00e7\u00e3o"
     },
     {
       "label": "Escopo acordado",
@@ -12143,10 +12213,10 @@
       "source_file": "docs/electronic-signature.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "docs_electronic_signature_escopo_acordado",
       "community": 66,
       "community_name": "Consulta de declara\u00e7\u00e3o",
-      "norm_label": "escopo acordado"
+      "norm_label": "escopo acordado",
+      "id": "docs_electronic_signature_escopo_acordado"
     },
     {
       "label": "Crit\u00e9rios de aceita\u00e7\u00e3o e verifica\u00e7\u00e3o",
@@ -12154,10 +12224,10 @@
       "source_file": "docs/electronic-signature.md",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "docs_electronic_signature_crit\u00e9rios_de_aceita\u00e7\u00e3o_e_verifica\u00e7\u00e3o",
       "community": 66,
       "community_name": "Consulta de declara\u00e7\u00e3o",
-      "norm_label": "criterios de aceitacao e verificacao"
+      "norm_label": "criterios de aceitacao e verificacao",
+      "id": "docs_electronic_signature_crit\u00e9rios_de_aceita\u00e7\u00e3o_e_verifica\u00e7\u00e3o"
     },
     {
       "label": "Fora do escopo",
@@ -12165,10 +12235,10 @@
       "source_file": "docs/electronic-signature.md",
       "source_location": "L22",
       "_origin": "ast",
-      "id": "docs_electronic_signature_fora_do_escopo",
       "community": 66,
       "community_name": "Consulta de declara\u00e7\u00e3o",
-      "norm_label": "fora do escopo"
+      "norm_label": "fora do escopo",
+      "id": "docs_electronic_signature_fora_do_escopo"
     },
     {
       "label": "Valida\u00e7\u00e3o realizada",
@@ -12176,10 +12246,10 @@
       "source_file": "docs/electronic-signature.md",
       "source_location": "L26",
       "_origin": "ast",
-      "id": "docs_electronic_signature_valida\u00e7\u00e3o_realizada",
       "community": 66,
       "community_name": "Consulta de declara\u00e7\u00e3o",
-      "norm_label": "validacao realizada"
+      "norm_label": "validacao realizada",
+      "id": "docs_electronic_signature_valida\u00e7\u00e3o_realizada"
     },
     {
       "label": "pricing-market.md",
@@ -12187,10 +12257,10 @@
       "source_file": "docs/pricing-market.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_pricing_market",
       "community": 12,
       "community_name": "Faixas comerciais do simulador",
-      "norm_label": "pricing-market.md"
+      "norm_label": "pricing-market.md",
+      "id": "docs_pricing_market"
     },
     {
       "label": "Faixas comerciais do simulador",
@@ -12198,10 +12268,10 @@
       "source_file": "docs/pricing-market.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_pricing_market_faixas_comerciais_do_simulador",
       "community": 12,
       "community_name": "Faixas comerciais do simulador",
-      "norm_label": "faixas comerciais do simulador"
+      "norm_label": "faixas comerciais do simulador",
+      "id": "docs_pricing_market_faixas_comerciais_do_simulador"
     },
     {
       "label": "Refer\u00eancias p\u00fablicas consultadas",
@@ -12209,10 +12279,10 @@
       "source_file": "docs/pricing-market.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "docs_pricing_market_refer\u00eancias_p\u00fablicas_consultadas",
       "community": 12,
       "community_name": "Faixas comerciais do simulador",
-      "norm_label": "referencias publicas consultadas"
+      "norm_label": "referencias publicas consultadas",
+      "id": "docs_pricing_market_refer\u00eancias_p\u00fablicas_consultadas"
     },
     {
       "label": "Decis\u00f5es",
@@ -12220,10 +12290,10 @@
       "source_file": "docs/pricing-market.md",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "docs_pricing_market_decis\u00f5es",
       "community": 12,
       "community_name": "Faixas comerciais do simulador",
-      "norm_label": "decisoes"
+      "norm_label": "decisoes",
+      "id": "docs_pricing_market_decis\u00f5es"
     },
     {
       "label": "Verifica\u00e7\u00e3o",
@@ -12231,10 +12301,10 @@
       "source_file": "docs/pricing-market.md",
       "source_location": "L27",
       "_origin": "ast",
-      "id": "docs_pricing_market_verifica\u00e7\u00e3o",
       "community": 12,
       "community_name": "Faixas comerciais do simulador",
-      "norm_label": "verificacao"
+      "norm_label": "verificacao",
+      "id": "docs_pricing_market_verifica\u00e7\u00e3o"
     },
     {
       "label": "research-eight-reviewers.md",
@@ -12242,10 +12312,10 @@
       "source_file": "docs/research-eight-reviewers.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_eight_reviewers",
       "community": 76,
       "community_name": "research-eight-reviewers.md",
-      "norm_label": "research-eight-reviewers.md"
+      "norm_label": "research-eight-reviewers.md",
+      "id": "docs_research_eight_reviewers"
     },
     {
       "label": "Pesquisa musical \u2014 inclus\u00e3o de Elaine Vilela",
@@ -12253,10 +12323,10 @@
       "source_file": "docs/research-eight-reviewers.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_eight_reviewers_pesquisa_musical_inclus\u00e3o_de_elaine_vilela",
       "community": 76,
       "community_name": "research-eight-reviewers.md",
-      "norm_label": "pesquisa musical \u2014 inclusao de elaine vilela"
+      "norm_label": "pesquisa musical \u2014 inclusao de elaine vilela",
+      "id": "docs_research_eight_reviewers_pesquisa_musical_inclus\u00e3o_de_elaine_vilela"
     },
     {
       "label": "research-five-reviewers.md",
@@ -12264,10 +12334,10 @@
       "source_file": "docs/research-five-reviewers.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_five_reviewers",
       "community": 50,
       "community_name": "Pesquisa musical: cinco percursos exclusivos",
-      "norm_label": "research-five-reviewers.md"
+      "norm_label": "research-five-reviewers.md",
+      "id": "docs_research_five_reviewers"
     },
     {
       "label": "Pesquisa musical: cinco percursos exclusivos",
@@ -12275,10 +12345,10 @@
       "source_file": "docs/research-five-reviewers.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_five_reviewers_pesquisa_musical_cinco_percursos_exclusivos",
       "community": 50,
       "community_name": "Pesquisa musical: cinco percursos exclusivos",
-      "norm_label": "pesquisa musical: cinco percursos exclusivos"
+      "norm_label": "pesquisa musical: cinco percursos exclusivos",
+      "id": "docs_research_five_reviewers_pesquisa_musical_cinco_percursos_exclusivos"
     },
     {
       "label": "Escopo e crit\u00e9rios de aceite",
@@ -12286,10 +12356,10 @@
       "source_file": "docs/research-five-reviewers.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "docs_research_five_reviewers_escopo_e_crit\u00e9rios_de_aceite",
       "community": 50,
       "community_name": "Pesquisa musical: cinco percursos exclusivos",
-      "norm_label": "escopo e criterios de aceite"
+      "norm_label": "escopo e criterios de aceite",
+      "id": "docs_research_five_reviewers_escopo_e_crit\u00e9rios_de_aceite"
     },
     {
       "label": "Limites dos m\u00f3dulos",
@@ -12297,10 +12367,10 @@
       "source_file": "docs/research-five-reviewers.md",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "docs_research_five_reviewers_limites_dos_m\u00f3dulos",
       "community": 50,
       "community_name": "Pesquisa musical: cinco percursos exclusivos",
-      "norm_label": "limites dos modulos"
+      "norm_label": "limites dos modulos",
+      "id": "docs_research_five_reviewers_limites_dos_m\u00f3dulos"
     },
     {
       "label": "Verifica\u00e7\u00e3o acordada",
@@ -12308,10 +12378,10 @@
       "source_file": "docs/research-five-reviewers.md",
       "source_location": "L16",
       "_origin": "ast",
-      "id": "docs_research_five_reviewers_verifica\u00e7\u00e3o_acordada",
       "community": 50,
       "community_name": "Pesquisa musical: cinco percursos exclusivos",
-      "norm_label": "verificacao acordada"
+      "norm_label": "verificacao acordada",
+      "id": "docs_research_five_reviewers_verifica\u00e7\u00e3o_acordada"
     },
     {
       "label": "Resultado e valida\u00e7\u00e3o \u2014 30/10/2026",
@@ -12319,10 +12389,10 @@
       "source_file": "docs/research-five-reviewers.md",
       "source_location": "L19",
       "_origin": "ast",
-      "id": "docs_research_five_reviewers_resultado_e_valida\u00e7\u00e3o_30_10_2026",
       "community": 50,
       "community_name": "Pesquisa musical: cinco percursos exclusivos",
-      "norm_label": "resultado e validacao \u2014 30/10/2026"
+      "norm_label": "resultado e validacao \u2014 30/10/2026",
+      "id": "docs_research_five_reviewers_resultado_e_valida\u00e7\u00e3o_30_10_2026"
     },
     {
       "label": "research-nine-reviewers.md",
@@ -12330,10 +12400,10 @@
       "source_file": "docs/research-nine-reviewers.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_nine_reviewers",
       "community": 90,
       "community_name": "research-nine-reviewers.md",
-      "norm_label": "research-nine-reviewers.md"
+      "norm_label": "research-nine-reviewers.md",
+      "id": "docs_research_nine_reviewers"
     },
     {
       "label": "Hugo e ranking por avaliador \u2014 16/11/2026",
@@ -12341,10 +12411,10 @@
       "source_file": "docs/research-nine-reviewers.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_nine_reviewers_hugo_e_ranking_por_avaliador_16_11_2026",
       "community": 90,
       "community_name": "research-nine-reviewers.md",
-      "norm_label": "hugo e ranking por avaliador \u2014 16/11/2026"
+      "norm_label": "hugo e ranking por avaliador \u2014 16/11/2026",
+      "id": "docs_research_nine_reviewers_hugo_e_ranking_por_avaliador_16_11_2026"
     },
     {
       "label": "research-pilot.md",
@@ -12352,10 +12422,10 @@
       "source_file": "docs/research-pilot.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_pilot",
       "community": 78,
       "community_name": "research-portal-api.md",
-      "norm_label": "research-pilot.md"
+      "norm_label": "research-pilot.md",
+      "id": "docs_research_pilot"
     },
     {
       "label": "Piloto de avalia\u00e7\u00e3o musical \u2014 12 grava\u00e7\u00f5es",
@@ -12363,10 +12433,10 @@
       "source_file": "docs/research-pilot.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_pilot_piloto_de_avalia\u00e7\u00e3o_musical_12_grava\u00e7\u00f5es",
       "community": 85,
       "community_name": "Piloto de avalia\u00e7\u00e3o musical \u2014 12 grava\u00e7\u00f5es",
-      "norm_label": "piloto de avaliacao musical \u2014 12 gravacoes"
+      "norm_label": "piloto de avaliacao musical \u2014 12 gravacoes",
+      "id": "docs_research_pilot_piloto_de_avalia\u00e7\u00e3o_musical_12_grava\u00e7\u00f5es"
     },
     {
       "label": "Problema e decis\u00e3o confirmada",
@@ -12374,10 +12444,10 @@
       "source_file": "docs/research-pilot.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "docs_research_pilot_problema_e_decis\u00e3o_confirmada",
       "community": 85,
       "community_name": "Piloto de avalia\u00e7\u00e3o musical \u2014 12 grava\u00e7\u00f5es",
-      "norm_label": "problema e decisao confirmada"
+      "norm_label": "problema e decisao confirmada",
+      "id": "docs_research_pilot_problema_e_decis\u00e3o_confirmada"
     },
     {
       "label": "Crit\u00e9rios de aceite",
@@ -12385,10 +12455,10 @@
       "source_file": "docs/research-pilot.md",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "docs_research_pilot_crit\u00e9rios_de_aceite",
       "community": 85,
       "community_name": "Piloto de avalia\u00e7\u00e3o musical \u2014 12 grava\u00e7\u00f5es",
-      "norm_label": "criterios de aceite"
+      "norm_label": "criterios de aceite",
+      "id": "docs_research_pilot_crit\u00e9rios_de_aceite"
     },
     {
       "label": "Verifica\u00e7\u00e3o",
@@ -12396,10 +12466,10 @@
       "source_file": "docs/research-pilot.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "docs_research_pilot_verifica\u00e7\u00e3o",
       "community": 85,
       "community_name": "Piloto de avalia\u00e7\u00e3o musical \u2014 12 grava\u00e7\u00f5es",
-      "norm_label": "verificacao"
+      "norm_label": "verificacao",
+      "id": "docs_research_pilot_verifica\u00e7\u00e3o"
     },
     {
       "label": "Limites",
@@ -12407,10 +12477,10 @@
       "source_file": "docs/research-pilot.md",
       "source_location": "L20",
       "_origin": "ast",
-      "id": "docs_research_pilot_limites",
       "community": 85,
       "community_name": "Piloto de avalia\u00e7\u00e3o musical \u2014 12 grava\u00e7\u00f5es",
-      "norm_label": "limites"
+      "norm_label": "limites",
+      "id": "docs_research_pilot_limites"
     },
     {
       "label": "Chave privada de edi\u00e7\u00e3o e congelamento do piloto",
@@ -12418,10 +12488,10 @@
       "source_file": "docs/research-pilot.md",
       "source_location": "L24",
       "_origin": "ast",
-      "id": "docs_research_pilot_chave_privada_de_edi\u00e7\u00e3o_e_congelamento_do_piloto",
       "community": 85,
       "community_name": "Piloto de avalia\u00e7\u00e3o musical \u2014 12 grava\u00e7\u00f5es",
-      "norm_label": "chave privada de edicao e congelamento do piloto"
+      "norm_label": "chave privada de edicao e congelamento do piloto",
+      "id": "docs_research_pilot_chave_privada_de_edi\u00e7\u00e3o_e_congelamento_do_piloto"
     },
     {
       "label": "Fluxo simplificado das avaliadoras \u2014 22/10/2026",
@@ -12429,10 +12499,10 @@
       "source_file": "docs/research-pilot.md",
       "source_location": "L33",
       "_origin": "ast",
-      "id": "docs_research_pilot_fluxo_simplificado_das_avaliadoras_22_10_2026",
       "community": 85,
       "community_name": "Piloto de avalia\u00e7\u00e3o musical \u2014 12 grava\u00e7\u00f5es",
-      "norm_label": "fluxo simplificado das avaliadoras \u2014 22/10/2026"
+      "norm_label": "fluxo simplificado das avaliadoras \u2014 22/10/2026",
+      "id": "docs_research_pilot_fluxo_simplificado_das_avaliadoras_22_10_2026"
     },
     {
       "label": "Evid\u00eancias da simplifica\u00e7\u00e3o",
@@ -12440,10 +12510,10 @@
       "source_file": "docs/research-pilot.md",
       "source_location": "L50",
       "_origin": "ast",
-      "id": "docs_research_pilot_evid\u00eancias_da_simplifica\u00e7\u00e3o",
       "community": 85,
       "community_name": "Piloto de avalia\u00e7\u00e3o musical \u2014 12 grava\u00e7\u00f5es",
-      "norm_label": "evidencias da simplificacao"
+      "norm_label": "evidencias da simplificacao",
+      "id": "docs_research_pilot_evid\u00eancias_da_simplifica\u00e7\u00e3o"
     },
     {
       "label": "Consulta opcional antes de preencher \u2014 decis\u00e3o posterior de 22/10/2026",
@@ -12451,10 +12521,10 @@
       "source_file": "docs/research-pilot.md",
       "source_location": "L60",
       "_origin": "ast",
-      "id": "docs_research_pilot_consulta_opcional_antes_de_preencher_decis\u00e3o_posterior_de_22_10_2026",
       "community": 85,
       "community_name": "Piloto de avalia\u00e7\u00e3o musical \u2014 12 grava\u00e7\u00f5es",
-      "norm_label": "consulta opcional antes de preencher \u2014 decisao posterior de 22/10/2026"
+      "norm_label": "consulta opcional antes de preencher \u2014 decisao posterior de 22/10/2026",
+      "id": "docs_research_pilot_consulta_opcional_antes_de_preencher_decis\u00e3o_posterior_de_22_10_2026"
     },
     {
       "label": "Download comparativo \u2014 23/10/2026",
@@ -12462,10 +12532,10 @@
       "source_file": "docs/research-pilot.md",
       "source_location": "L74",
       "_origin": "ast",
-      "id": "docs_research_pilot_download_comparativo_23_10_2026",
       "community": 85,
       "community_name": "Piloto de avalia\u00e7\u00e3o musical \u2014 12 grava\u00e7\u00f5es",
-      "norm_label": "download comparativo \u2014 23/10/2026"
+      "norm_label": "download comparativo \u2014 23/10/2026",
+      "id": "docs_research_pilot_download_comparativo_23_10_2026"
     },
     {
       "label": "research-portal-api.md",
@@ -12473,10 +12543,10 @@
       "source_file": "docs/research-portal-api.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_portal_api",
       "community": 78,
       "community_name": "research-portal-api.md",
-      "norm_label": "research-portal-api.md"
+      "norm_label": "research-portal-api.md",
+      "id": "docs_research_portal_api"
     },
     {
       "label": "API de leitura e avalia\u00e7\u00e3o",
@@ -12484,10 +12554,10 @@
       "source_file": "docs/research-portal-api.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "docs_research_portal_api_api_de_leitura_e_avalia\u00e7\u00e3o",
       "community": 86,
       "community_name": "API de leitura e avalia\u00e7\u00e3o",
-      "norm_label": "api de leitura e avaliacao"
+      "norm_label": "api de leitura e avaliacao",
+      "id": "docs_research_portal_api_api_de_leitura_e_avalia\u00e7\u00e3o"
     },
     {
       "label": "Persist\u00eancia e implanta\u00e7\u00e3o",
@@ -12495,10 +12565,10 @@
       "source_file": "docs/research-portal-api.md",
       "source_location": "L27",
       "_origin": "ast",
-      "id": "docs_research_portal_api_persist\u00eancia_e_implanta\u00e7\u00e3o",
       "community": 86,
       "community_name": "API de leitura e avalia\u00e7\u00e3o",
-      "norm_label": "persistencia e implantacao"
+      "norm_label": "persistencia e implantacao",
+      "id": "docs_research_portal_api_persist\u00eancia_e_implanta\u00e7\u00e3o"
     },
     {
       "label": "Download parcial dos pareceres",
@@ -12506,10 +12576,10 @@
       "source_file": "docs/research-portal-api.md",
       "source_location": "L39",
       "_origin": "ast",
-      "id": "docs_research_portal_api_download_parcial_dos_pareceres",
       "community": 86,
       "community_name": "API de leitura e avalia\u00e7\u00e3o",
-      "norm_label": "download parcial dos pareceres"
+      "norm_label": "download parcial dos pareceres",
+      "id": "docs_research_portal_api_download_parcial_dos_pareceres"
     },
     {
       "label": "Filtros e ordena\u00e7\u00e3o da lista",
@@ -12517,10 +12587,10 @@
       "source_file": "docs/research-portal-api.md",
       "source_location": "L58",
       "_origin": "ast",
-      "id": "docs_research_portal_api_filtros_e_ordena\u00e7\u00e3o_da_lista",
       "community": 86,
       "community_name": "API de leitura e avalia\u00e7\u00e3o",
-      "norm_label": "filtros e ordenacao da lista"
+      "norm_label": "filtros e ordenacao da lista",
+      "id": "docs_research_portal_api_filtros_e_ordena\u00e7\u00e3o_da_lista"
     },
     {
       "label": "Contrato atual do piloto",
@@ -12528,10 +12598,10 @@
       "source_file": "docs/research-portal-api.md",
       "source_location": "L63",
       "_origin": "ast",
-      "id": "docs_research_portal_api_contrato_atual_do_piloto",
       "community": 86,
       "community_name": "API de leitura e avalia\u00e7\u00e3o",
-      "norm_label": "contrato atual do piloto"
+      "norm_label": "contrato atual do piloto",
+      "id": "docs_research_portal_api_contrato_atual_do_piloto"
     },
     {
       "label": "Pondera\u00e7\u00e3o sobre a IA",
@@ -12539,10 +12609,10 @@
       "source_file": "docs/research-portal-api.md",
       "source_location": "L74",
       "_origin": "ast",
-      "id": "docs_research_portal_api_pondera\u00e7\u00e3o_sobre_a_ia",
       "community": 86,
       "community_name": "API de leitura e avalia\u00e7\u00e3o",
-      "norm_label": "ponderacao sobre a ia"
+      "norm_label": "ponderacao sobre a ia",
+      "id": "docs_research_portal_api_pondera\u00e7\u00e3o_sobre_a_ia"
     },
     {
       "label": "Consulta pr\u00e9via opcional",
@@ -12550,10 +12620,10 @@
       "source_file": "docs/research-portal-api.md",
       "source_location": "L83",
       "_origin": "ast",
-      "id": "docs_research_portal_api_consulta_pr\u00e9via_opcional",
       "community": 86,
       "community_name": "API de leitura e avalia\u00e7\u00e3o",
-      "norm_label": "consulta previa opcional"
+      "norm_label": "consulta previa opcional",
+      "id": "docs_research_portal_api_consulta_pr\u00e9via_opcional"
     },
     {
       "label": "Exporta\u00e7\u00e3o comparativa durante a coleta",
@@ -12561,10 +12631,10 @@
       "source_file": "docs/research-portal-api.md",
       "source_location": "L92",
       "_origin": "ast",
-      "id": "docs_research_portal_api_exporta\u00e7\u00e3o_comparativa_durante_a_coleta",
       "community": 86,
       "community_name": "API de leitura e avalia\u00e7\u00e3o",
-      "norm_label": "exportacao comparativa durante a coleta"
+      "norm_label": "exportacao comparativa durante a coleta",
+      "id": "docs_research_portal_api_exporta\u00e7\u00e3o_comparativa_durante_a_coleta"
     },
     {
       "label": "research-portal-operations.md",
@@ -12572,10 +12642,10 @@
       "source_file": "docs/research-portal-operations.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_portal_operations",
       "community": 78,
       "community_name": "research-portal-api.md",
-      "norm_label": "research-portal-operations.md"
+      "norm_label": "research-portal-operations.md",
+      "id": "docs_research_portal_operations"
     },
     {
       "label": "Opera\u00e7\u00e3o do portal",
@@ -12583,10 +12653,10 @@
       "source_file": "docs/research-portal-operations.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "docs_research_portal_operations_opera\u00e7\u00e3o_do_portal",
       "community": 13,
       "community_name": "Opera\u00e7\u00e3o do portal",
-      "norm_label": "operacao do portal"
+      "norm_label": "operacao do portal",
+      "id": "docs_research_portal_operations_opera\u00e7\u00e3o_do_portal"
     },
     {
       "label": "Verifica\u00e7\u00f5es realizadas",
@@ -12594,10 +12664,10 @@
       "source_file": "docs/research-portal-operations.md",
       "source_location": "L32",
       "_origin": "ast",
-      "id": "docs_research_portal_operations_verifica\u00e7\u00f5es_realizadas",
       "community": 13,
       "community_name": "Opera\u00e7\u00e3o do portal",
-      "norm_label": "verificacoes realizadas"
+      "norm_label": "verificacoes realizadas",
+      "id": "docs_research_portal_operations_verifica\u00e7\u00f5es_realizadas"
     },
     {
       "label": "Download parcial dos pareceres",
@@ -12605,10 +12675,10 @@
       "source_file": "docs/research-portal-operations.md",
       "source_location": "L45",
       "_origin": "ast",
-      "id": "docs_research_portal_operations_download_parcial_dos_pareceres",
       "community": 13,
       "community_name": "Opera\u00e7\u00e3o do portal",
-      "norm_label": "download parcial dos pareceres"
+      "norm_label": "download parcial dos pareceres",
+      "id": "docs_research_portal_operations_download_parcial_dos_pareceres"
     },
     {
       "label": "Piloto e prote\u00e7\u00e3o dos registros",
@@ -12616,10 +12686,10 @@
       "source_file": "docs/research-portal-operations.md",
       "source_location": "L71",
       "_origin": "ast",
-      "id": "docs_research_portal_operations_piloto_e_prote\u00e7\u00e3o_dos_registros",
       "community": 13,
       "community_name": "Opera\u00e7\u00e3o do portal",
-      "norm_label": "piloto e protecao dos registros"
+      "norm_label": "piloto e protecao dos registros",
+      "id": "docs_research_portal_operations_piloto_e_prote\u00e7\u00e3o_dos_registros"
     },
     {
       "label": "Backup e recupera\u00e7\u00e3o",
@@ -12627,10 +12697,10 @@
       "source_file": "docs/research-portal-operations.md",
       "source_location": "L79",
       "_origin": "ast",
-      "id": "docs_research_portal_operations_backup_e_recupera\u00e7\u00e3o",
       "community": 13,
       "community_name": "Opera\u00e7\u00e3o do portal",
-      "norm_label": "backup e recuperacao"
+      "norm_label": "backup e recuperacao",
+      "id": "docs_research_portal_operations_backup_e_recupera\u00e7\u00e3o"
     },
     {
       "label": "Chave privada de edi\u00e7\u00e3o e congelamento do piloto",
@@ -12638,10 +12708,10 @@
       "source_file": "docs/research-portal-operations.md",
       "source_location": "L90",
       "_origin": "ast",
-      "id": "docs_research_portal_operations_chave_privada_de_edi\u00e7\u00e3o_e_congelamento_do_piloto",
       "community": 13,
       "community_name": "Opera\u00e7\u00e3o do portal",
-      "norm_label": "chave privada de edicao e congelamento do piloto"
+      "norm_label": "chave privada de edicao e congelamento do piloto",
+      "id": "docs_research_portal_operations_chave_privada_de_edi\u00e7\u00e3o_e_congelamento_do_piloto"
     },
     {
       "label": "Verifica\u00e7\u00e3o do piloto \u2014 22/10/2026",
@@ -12649,10 +12719,10 @@
       "source_file": "docs/research-portal-operations.md",
       "source_location": "L99",
       "_origin": "ast",
-      "id": "docs_research_portal_operations_verifica\u00e7\u00e3o_do_piloto_22_10_2026",
       "community": 13,
       "community_name": "Opera\u00e7\u00e3o do portal",
-      "norm_label": "verificacao do piloto \u2014 22/10/2026"
+      "norm_label": "verificacao do piloto \u2014 22/10/2026",
+      "id": "docs_research_portal_operations_verifica\u00e7\u00e3o_do_piloto_22_10_2026"
     },
     {
       "label": "Atualiza\u00e7\u00e3o de 30/10/2026 \u2014 cinco avaliadores",
@@ -12660,10 +12730,10 @@
       "source_file": "docs/research-portal-operations.md",
       "source_location": "L110",
       "_origin": "ast",
-      "id": "docs_research_portal_operations_atualiza\u00e7\u00e3o_de_30_10_2026_cinco_avaliadores",
       "community": 13,
       "community_name": "Opera\u00e7\u00e3o do portal",
-      "norm_label": "atualizacao de 30/10/2026 \u2014 cinco avaliadores"
+      "norm_label": "atualizacao de 30/10/2026 \u2014 cinco avaliadores",
+      "id": "docs_research_portal_operations_atualiza\u00e7\u00e3o_de_30_10_2026_cinco_avaliadores"
     },
     {
       "label": "Oito participantes \u2014 08/11/2026",
@@ -12671,10 +12741,10 @@
       "source_file": "docs/research-portal-operations.md",
       "source_location": "L118",
       "_origin": "ast",
-      "id": "docs_research_portal_operations_oito_participantes_08_11_2026",
       "community": 13,
       "community_name": "Opera\u00e7\u00e3o do portal",
-      "norm_label": "oito participantes \u2014 08/11/2026"
+      "norm_label": "oito participantes \u2014 08/11/2026",
+      "id": "docs_research_portal_operations_oito_participantes_08_11_2026"
     },
     {
       "label": "Sete participantes nomeados \u2014 07/11/2026 (hist\u00f3rico)",
@@ -12682,10 +12752,10 @@
       "source_file": "docs/research-portal-operations.md",
       "source_location": "L124",
       "_origin": "ast",
-      "id": "docs_research_portal_operations_sete_participantes_nomeados_07_11_2026_hist\u00f3rico",
       "community": 13,
       "community_name": "Opera\u00e7\u00e3o do portal",
-      "norm_label": "sete participantes nomeados \u2014 07/11/2026 (historico)"
+      "norm_label": "sete participantes nomeados \u2014 07/11/2026 (historico)",
+      "id": "docs_research_portal_operations_sete_participantes_nomeados_07_11_2026_hist\u00f3rico"
     },
     {
       "label": "Valida\u00e7\u00e3o local da atualiza\u00e7\u00e3o",
@@ -12693,10 +12763,10 @@
       "source_file": "docs/research-portal-operations.md",
       "source_location": "L136",
       "_origin": "ast",
-      "id": "docs_research_portal_operations_valida\u00e7\u00e3o_local_da_atualiza\u00e7\u00e3o",
       "community": 13,
       "community_name": "Opera\u00e7\u00e3o do portal",
-      "norm_label": "validacao local da atualizacao"
+      "norm_label": "validacao local da atualizacao",
+      "id": "docs_research_portal_operations_valida\u00e7\u00e3o_local_da_atualiza\u00e7\u00e3o"
     },
     {
       "label": "research-portal.md",
@@ -12704,10 +12774,10 @@
       "source_file": "docs/research-portal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_portal",
       "community": 87,
       "community_name": "Portal de pesquisa musical",
-      "norm_label": "research-portal.md"
+      "norm_label": "research-portal.md",
+      "id": "docs_research_portal"
     },
     {
       "label": "Portal de pesquisa musical",
@@ -12715,10 +12785,10 @@
       "source_file": "docs/research-portal.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "docs_research_portal_portal_de_pesquisa_musical",
       "community": 87,
       "community_name": "Portal de pesquisa musical",
-      "norm_label": "portal de pesquisa musical"
+      "norm_label": "portal de pesquisa musical",
+      "id": "docs_research_portal_portal_de_pesquisa_musical"
     },
     {
       "label": "Percurso e linguagem visual",
@@ -12726,10 +12796,10 @@
       "source_file": "docs/research-portal.md",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "docs_research_portal_percurso_e_linguagem_visual",
       "community": 87,
       "community_name": "Portal de pesquisa musical",
-      "norm_label": "percurso e linguagem visual"
+      "norm_label": "percurso e linguagem visual",
+      "id": "docs_research_portal_percurso_e_linguagem_visual"
     },
     {
       "label": "Fronteiras e aceite",
@@ -12737,10 +12807,10 @@
       "source_file": "docs/research-portal.md",
       "source_location": "L25",
       "_origin": "ast",
-      "id": "docs_research_portal_fronteiras_e_aceite",
       "community": 87,
       "community_name": "Portal de pesquisa musical",
-      "norm_label": "fronteiras e aceite"
+      "norm_label": "fronteiras e aceite",
+      "id": "docs_research_portal_fronteiras_e_aceite"
     },
     {
       "label": "research-reliability.md",
@@ -12748,10 +12818,10 @@
       "source_file": "docs/research-reliability.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_reliability",
       "community": 78,
       "community_name": "research-portal-api.md",
-      "norm_label": "research-reliability.md"
+      "norm_label": "research-reliability.md",
+      "id": "docs_research_reliability"
     },
     {
       "label": "Corre\u00e7\u00e3o de disponibilidade e salvamento \u2014 15/11/2026",
@@ -12759,10 +12829,10 @@
       "source_file": "docs/research-reliability.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_reliability_corre\u00e7\u00e3o_de_disponibilidade_e_salvamento_15_11_2026",
       "community": 78,
       "community_name": "research-portal-api.md",
-      "norm_label": "correcao de disponibilidade e salvamento \u2014 15/11/2026"
+      "norm_label": "correcao de disponibilidade e salvamento \u2014 15/11/2026",
+      "id": "docs_research_reliability_corre\u00e7\u00e3o_de_disponibilidade_e_salvamento_15_11_2026"
     },
     {
       "label": "Resultado publicado",
@@ -12770,10 +12840,10 @@
       "source_file": "docs/research-reliability.md",
       "source_location": "L24",
       "_origin": "ast",
-      "id": "docs_research_reliability_resultado_publicado",
       "community": 78,
       "community_name": "research-portal-api.md",
-      "norm_label": "resultado publicado"
+      "norm_label": "resultado publicado",
+      "id": "docs_research_reliability_resultado_publicado"
     },
     {
       "label": "research-selection-evidence.md",
@@ -12781,10 +12851,10 @@
       "source_file": "docs/research-selection-evidence.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_selection_evidence",
       "community": 58,
       "community_name": "Sele\u00e7\u00e3o musical por popularidade \u2014 30/10/2026",
-      "norm_label": "research-selection-evidence.md"
+      "norm_label": "research-selection-evidence.md",
+      "id": "docs_research_selection_evidence"
     },
     {
       "label": "Sele\u00e7\u00e3o musical por popularidade \u2014 30/10/2026",
@@ -12792,10 +12862,10 @@
       "source_file": "docs/research-selection-evidence.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_selection_evidence_sele\u00e7\u00e3o_musical_por_popularidade_30_10_2026",
       "community": 58,
       "community_name": "Sele\u00e7\u00e3o musical por popularidade \u2014 30/10/2026",
-      "norm_label": "selecao musical por popularidade \u2014 30/10/2026"
+      "norm_label": "selecao musical por popularidade \u2014 30/10/2026",
+      "id": "docs_research_selection_evidence_sele\u00e7\u00e3o_musical_por_popularidade_30_10_2026"
     },
     {
       "label": "Primeiro lote de cada avaliador",
@@ -12803,10 +12873,10 @@
       "source_file": "docs/research-selection-evidence.md",
       "source_location": "L15",
       "_origin": "ast",
-      "id": "docs_research_selection_evidence_primeiro_lote_de_cada_avaliador",
       "community": 58,
       "community_name": "Sele\u00e7\u00e3o musical por popularidade \u2014 30/10/2026",
-      "norm_label": "primeiro lote de cada avaliador"
+      "norm_label": "primeiro lote de cada avaliador",
+      "id": "docs_research_selection_evidence_primeiro_lote_de_cada_avaliador"
     },
     {
       "label": "Fontes e verifica\u00e7\u00e3o externa",
@@ -12814,10 +12884,10 @@
       "source_file": "docs/research-selection-evidence.md",
       "source_location": "L120",
       "_origin": "ast",
-      "id": "docs_research_selection_evidence_fontes_e_verifica\u00e7\u00e3o_externa",
       "community": 58,
       "community_name": "Sele\u00e7\u00e3o musical por popularidade \u2014 30/10/2026",
-      "norm_label": "fontes e verificacao externa"
+      "norm_label": "fontes e verificacao externa",
+      "id": "docs_research_selection_evidence_fontes_e_verifica\u00e7\u00e3o_externa"
     },
     {
       "label": "research-seven-reviewers.md",
@@ -12825,10 +12895,10 @@
       "source_file": "docs/research-seven-reviewers.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_seven_reviewers",
       "community": 74,
       "community_name": "research-seven-reviewers.md",
-      "norm_label": "research-seven-reviewers.md"
+      "norm_label": "research-seven-reviewers.md",
+      "id": "docs_research_seven_reviewers"
     },
     {
       "label": "Sele\u00e7\u00e3o musical \u2014 sete participantes",
@@ -12836,10 +12906,10 @@
       "source_file": "docs/research-seven-reviewers.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_seven_reviewers_sele\u00e7\u00e3o_musical_sete_participantes",
       "community": 74,
       "community_name": "research-seven-reviewers.md",
-      "norm_label": "selecao musical \u2014 sete participantes"
+      "norm_label": "selecao musical \u2014 sete participantes",
+      "id": "docs_research_seven_reviewers_sele\u00e7\u00e3o_musical_sete_participantes"
     },
     {
       "label": "research-top10-expansion.md",
@@ -12847,10 +12917,10 @@
       "source_file": "docs/research-top10-expansion.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_top10_expansion",
       "community": 78,
       "community_name": "research-portal-api.md",
-      "norm_label": "research-top10-expansion.md"
+      "norm_label": "research-top10-expansion.md",
+      "id": "docs_research_top10_expansion"
     },
     {
       "label": "Expans\u00e3o aditiva para top 10 \u2014 15/11/2026",
@@ -12858,10 +12928,10 @@
       "source_file": "docs/research-top10-expansion.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_top10_expansion_expans\u00e3o_aditiva_para_top_10_15_11_2026",
       "community": 62,
       "community_name": "Expans\u00e3o aditiva para top 10 \u2014 15/11/2026",
-      "norm_label": "expansao aditiva para top 10 \u2014 15/11/2026"
+      "norm_label": "expansao aditiva para top 10 \u2014 15/11/2026",
+      "id": "docs_research_top10_expansion_expans\u00e3o_aditiva_para_top_10_15_11_2026"
     },
     {
       "label": "Fontes e crit\u00e9rio",
@@ -12869,10 +12939,10 @@
       "source_file": "docs/research-top10-expansion.md",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "docs_research_top10_expansion_fontes_e_crit\u00e9rio",
       "community": 62,
       "community_name": "Expans\u00e3o aditiva para top 10 \u2014 15/11/2026",
-      "norm_label": "fontes e criterio"
+      "norm_label": "fontes e criterio",
+      "id": "docs_research_top10_expansion_fontes_e_crit\u00e9rio"
     },
     {
       "label": "Invent\u00e1rio verificado",
@@ -12880,10 +12950,10 @@
       "source_file": "docs/research-top10-expansion.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "docs_research_top10_expansion_invent\u00e1rio_verificado",
       "community": 62,
       "community_name": "Expans\u00e3o aditiva para top 10 \u2014 15/11/2026",
-      "norm_label": "inventario verificado"
+      "norm_label": "inventario verificado",
+      "id": "docs_research_top10_expansion_invent\u00e1rio_verificado"
     },
     {
       "label": "Artefatos preparados",
@@ -12891,10 +12961,10 @@
       "source_file": "docs/research-top10-expansion.md",
       "source_location": "L27",
       "_origin": "ast",
-      "id": "docs_research_top10_expansion_artefatos_preparados",
       "community": 62,
       "community_name": "Expans\u00e3o aditiva para top 10 \u2014 15/11/2026",
-      "norm_label": "artefatos preparados"
+      "norm_label": "artefatos preparados",
+      "id": "docs_research_top10_expansion_artefatos_preparados"
     },
     {
       "label": "Valida\u00e7\u00e3o",
@@ -12902,10 +12972,10 @@
       "source_file": "docs/research-top10-expansion.md",
       "source_location": "L36",
       "_origin": "ast",
-      "id": "docs_research_top10_expansion_valida\u00e7\u00e3o",
       "community": 62,
       "community_name": "Expans\u00e3o aditiva para top 10 \u2014 15/11/2026",
-      "norm_label": "validacao"
+      "norm_label": "validacao",
+      "id": "docs_research_top10_expansion_valida\u00e7\u00e3o"
     },
     {
       "label": "Integra\u00e7\u00e3o conclu\u00edda",
@@ -12913,10 +12983,10 @@
       "source_file": "docs/research-top10-expansion.md",
       "source_location": "L43",
       "_origin": "ast",
-      "id": "docs_research_top10_expansion_integra\u00e7\u00e3o_conclu\u00edda",
       "community": 62,
       "community_name": "Expans\u00e3o aditiva para top 10 \u2014 15/11/2026",
-      "norm_label": "integracao concluida"
+      "norm_label": "integracao concluida",
+      "id": "docs_research_top10_expansion_integra\u00e7\u00e3o_conclu\u00edda"
     },
     {
       "label": "research-validation-method.md",
@@ -12924,10 +12994,10 @@
       "source_file": "docs/research-validation-method.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_validation_method",
       "community": 78,
       "community_name": "research-portal-api.md",
-      "norm_label": "research-validation-method.md"
+      "norm_label": "research-validation-method.md",
+      "id": "docs_research_validation_method"
     },
     {
       "label": "M\u00e9todo da rodada comum de valida\u00e7\u00e3o \u2014 15/11/2026",
@@ -12935,10 +13005,10 @@
       "source_file": "docs/research-validation-method.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_validation_method_m\u00e9todo_da_rodada_comum_de_valida\u00e7\u00e3o_15_11_2026",
       "community": 80,
       "community_name": "M\u00e9todo da rodada comum de valida\u00e7\u00e3o \u2014 15/11/2026",
-      "norm_label": "metodo da rodada comum de validacao \u2014 15/11/2026"
+      "norm_label": "metodo da rodada comum de validacao \u2014 15/11/2026",
+      "id": "docs_research_validation_method_m\u00e9todo_da_rodada_comum_de_valida\u00e7\u00e3o_15_11_2026"
     },
     {
       "label": "Desenho definido antes da coleta",
@@ -12946,10 +13016,10 @@
       "source_file": "docs/research-validation-method.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "docs_research_validation_method_desenho_definido_antes_da_coleta",
       "community": 80,
       "community_name": "M\u00e9todo da rodada comum de valida\u00e7\u00e3o \u2014 15/11/2026",
-      "norm_label": "desenho definido antes da coleta"
+      "norm_label": "desenho definido antes da coleta",
+      "id": "docs_research_validation_method_desenho_definido_antes_da_coleta"
     },
     {
       "label": "Coleta independente",
@@ -12957,10 +13027,10 @@
       "source_file": "docs/research-validation-method.md",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "docs_research_validation_method_coleta_independente",
       "community": 80,
       "community_name": "M\u00e9todo da rodada comum de valida\u00e7\u00e3o \u2014 15/11/2026",
-      "norm_label": "coleta independente"
+      "norm_label": "coleta independente",
+      "id": "docs_research_validation_method_coleta_independente"
     },
     {
       "label": "An\u00e1lise planejada e limites",
@@ -12968,10 +13038,10 @@
       "source_file": "docs/research-validation-method.md",
       "source_location": "L22",
       "_origin": "ast",
-      "id": "docs_research_validation_method_an\u00e1lise_planejada_e_limites",
       "community": 80,
       "community_name": "M\u00e9todo da rodada comum de valida\u00e7\u00e3o \u2014 15/11/2026",
-      "norm_label": "analise planejada e limites"
+      "norm_label": "analise planejada e limites",
+      "id": "docs_research_validation_method_an\u00e1lise_planejada_e_limites"
     },
     {
       "label": "research-validation-phase.md",
@@ -12979,10 +13049,10 @@
       "source_file": "docs/research-validation-phase.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_validation_phase",
       "community": 78,
       "community_name": "research-portal-api.md",
-      "norm_label": "research-validation-phase.md"
+      "norm_label": "research-validation-phase.md",
+      "id": "docs_research_validation_phase"
     },
     {
       "label": "Fase comum de calibra\u00e7\u00e3o \u2014 15/11/2026",
@@ -12990,10 +13060,10 @@
       "source_file": "docs/research-validation-phase.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_research_validation_phase_fase_comum_de_calibra\u00e7\u00e3o_15_11_2026",
       "community": 88,
       "community_name": "Fase comum de calibra\u00e7\u00e3o \u2014 15/11/2026",
-      "norm_label": "fase comum de calibracao \u2014 15/11/2026"
+      "norm_label": "fase comum de calibracao \u2014 15/11/2026",
+      "id": "docs_research_validation_phase_fase_comum_de_calibra\u00e7\u00e3o_15_11_2026"
     },
     {
       "label": "Desenho e limites",
@@ -13001,10 +13071,10 @@
       "source_file": "docs/research-validation-phase.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "docs_research_validation_phase_desenho_e_limites",
       "community": 88,
       "community_name": "Fase comum de calibra\u00e7\u00e3o \u2014 15/11/2026",
-      "norm_label": "desenho e limites"
+      "norm_label": "desenho e limites",
+      "id": "docs_research_validation_phase_desenho_e_limites"
     },
     {
       "label": "Preserva\u00e7\u00e3o e atribui\u00e7\u00f5es",
@@ -13012,10 +13082,10 @@
       "source_file": "docs/research-validation-phase.md",
       "source_location": "L19",
       "_origin": "ast",
-      "id": "docs_research_validation_phase_preserva\u00e7\u00e3o_e_atribui\u00e7\u00f5es",
       "community": 88,
       "community_name": "Fase comum de calibra\u00e7\u00e3o \u2014 15/11/2026",
-      "norm_label": "preservacao e atribuicoes"
+      "norm_label": "preservacao e atribuicoes",
+      "id": "docs_research_validation_phase_preserva\u00e7\u00e3o_e_atribui\u00e7\u00f5es"
     },
     {
       "label": "Valida\u00e7\u00e3o",
@@ -13023,10 +13093,10 @@
       "source_file": "docs/research-validation-phase.md",
       "source_location": "L36",
       "_origin": "ast",
-      "id": "docs_research_validation_phase_valida\u00e7\u00e3o",
       "community": 88,
       "community_name": "Fase comum de calibra\u00e7\u00e3o \u2014 15/11/2026",
-      "norm_label": "validacao"
+      "norm_label": "validacao",
+      "id": "docs_research_validation_phase_valida\u00e7\u00e3o"
     },
     {
       "label": "2026-09-29-criminalidade-facial-mobile.md",
@@ -13034,10 +13104,10 @@
       "source_file": "docs/superpowers/plans/2026-09-29-criminalidade-facial-mobile.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile",
       "community": 64,
       "community_name": "Review Focus",
-      "norm_label": "2026-09-29-criminalidade-facial-mobile.md"
+      "norm_label": "2026-09-29-criminalidade-facial-mobile.md",
+      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile"
     },
     {
       "label": "Criminalidade Facial Mobile Implementation Plan",
@@ -13045,10 +13115,10 @@
       "source_file": "docs/superpowers/plans/2026-09-29-criminalidade-facial-mobile.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_criminalidade_facial_mobile_implementation_plan",
       "community": 64,
       "community_name": "Review Focus",
-      "norm_label": "criminalidade facial mobile implementation plan"
+      "norm_label": "criminalidade facial mobile implementation plan",
+      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_criminalidade_facial_mobile_implementation_plan"
     },
     {
       "label": "Global Constraints",
@@ -13056,10 +13126,10 @@
       "source_file": "docs/superpowers/plans/2026-09-29-criminalidade-facial-mobile.md",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_global_constraints",
       "community": 64,
       "community_name": "Review Focus",
-      "norm_label": "global constraints"
+      "norm_label": "global constraints",
+      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_global_constraints"
     },
     {
       "label": "Review Focus",
@@ -13067,10 +13137,10 @@
       "source_file": "docs/superpowers/plans/2026-09-29-criminalidade-facial-mobile.md",
       "source_location": "L24",
       "_origin": "ast",
-      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_review_focus",
       "community": 64,
       "community_name": "Review Focus",
-      "norm_label": "review focus"
+      "norm_label": "review focus",
+      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_review_focus"
     },
     {
       "label": "Task 1: Fonte server-only e proje\u00e7\u00e3o de perfis",
@@ -13078,10 +13148,10 @@
       "source_file": "docs/superpowers/plans/2026-09-29-criminalidade-facial-mobile.md",
       "source_location": "L34",
       "_origin": "ast",
-      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_1_fonte_server_only_e_proje\u00e7\u00e3o_de_perfis",
       "community": 64,
       "community_name": "Review Focus",
-      "norm_label": "task 1: fonte server-only e projecao de perfis"
+      "norm_label": "task 1: fonte server-only e projecao de perfis",
+      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_1_fonte_server_only_e_proje\u00e7\u00e3o_de_perfis"
     },
     {
       "label": "Task 2: Rotas de desafio e confirma\u00e7\u00e3o",
@@ -13089,10 +13159,10 @@
       "source_file": "docs/superpowers/plans/2026-09-29-criminalidade-facial-mobile.md",
       "source_location": "L54",
       "_origin": "ast",
-      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_2_rotas_de_desafio_e_confirma\u00e7\u00e3o",
       "community": 64,
       "community_name": "Review Focus",
-      "norm_label": "task 2: rotas de desafio e confirmacao"
+      "norm_label": "task 2: rotas de desafio e confirmacao",
+      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_2_rotas_de_desafio_e_confirma\u00e7\u00e3o"
     },
     {
       "label": "Task 3: ArcFace obrigat\u00f3rio e cont\u00eainer inicializ\u00e1vel",
@@ -13100,10 +13170,10 @@
       "source_file": "docs/superpowers/plans/2026-09-29-criminalidade-facial-mobile.md",
       "source_location": "L71",
       "_origin": "ast",
-      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_3_arcface_obrigat\u00f3rio_e_cont\u00eainer_inicializ\u00e1vel",
       "community": 64,
       "community_name": "Review Focus",
-      "norm_label": "task 3: arcface obrigatorio e conteiner inicializavel"
+      "norm_label": "task 3: arcface obrigatorio e conteiner inicializavel",
+      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_3_arcface_obrigat\u00f3rio_e_cont\u00eainer_inicializ\u00e1vel"
     },
     {
       "label": "Task 4: Fluxo m\u00f3vel, galeria e pain\u00e9is retr\u00e1teis",
@@ -13111,10 +13181,10 @@
       "source_file": "docs/superpowers/plans/2026-09-29-criminalidade-facial-mobile.md",
       "source_location": "L92",
       "_origin": "ast",
-      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_4_fluxo_m\u00f3vel_galeria_e_pain\u00e9is_retr\u00e1teis",
       "community": 64,
       "community_name": "Review Focus",
-      "norm_label": "task 4: fluxo movel, galeria e paineis retrateis"
+      "norm_label": "task 4: fluxo movel, galeria e paineis retrateis",
+      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_4_fluxo_m\u00f3vel_galeria_e_pain\u00e9is_retr\u00e1teis"
     },
     {
       "label": "Task 5: Experi\u00eancia PWA fullscreen",
@@ -13122,10 +13192,10 @@
       "source_file": "docs/superpowers/plans/2026-09-29-criminalidade-facial-mobile.md",
       "source_location": "L112",
       "_origin": "ast",
-      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_5_experi\u00eancia_pwa_fullscreen",
       "community": 64,
       "community_name": "Review Focus",
-      "norm_label": "task 5: experiencia pwa fullscreen"
+      "norm_label": "task 5: experiencia pwa fullscreen",
+      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_5_experi\u00eancia_pwa_fullscreen"
     },
     {
       "label": "Task 6: Verifica\u00e7\u00e3o integrada e Graphify",
@@ -13133,10 +13203,10 @@
       "source_file": "docs/superpowers/plans/2026-09-29-criminalidade-facial-mobile.md",
       "source_location": "L132",
       "_origin": "ast",
-      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_6_verifica\u00e7\u00e3o_integrada_e_graphify",
       "community": 64,
       "community_name": "Review Focus",
-      "norm_label": "task 6: verificacao integrada e graphify"
+      "norm_label": "task 6: verificacao integrada e graphify",
+      "id": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_6_verifica\u00e7\u00e3o_integrada_e_graphify"
     },
     {
       "label": "2026-09-29-criminalidade-facial-mobile-design.md",
@@ -13144,10 +13214,10 @@
       "source_file": "docs/superpowers/specs/2026-09-29-criminalidade-facial-mobile-design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design",
       "community": 63,
       "community_name": "Criminalidade Facial Mobile \u2014 Especifica\u00e7\u00e3o",
-      "norm_label": "2026-09-29-criminalidade-facial-mobile-design.md"
+      "norm_label": "2026-09-29-criminalidade-facial-mobile-design.md",
+      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design"
     },
     {
       "label": "Criminalidade Facial Mobile \u2014 Especifica\u00e7\u00e3o",
@@ -13155,10 +13225,10 @@
       "source_file": "docs/superpowers/specs/2026-09-29-criminalidade-facial-mobile-design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o",
       "community": 63,
       "community_name": "Criminalidade Facial Mobile \u2014 Especifica\u00e7\u00e3o",
-      "norm_label": "criminalidade facial mobile \u2014 especificacao"
+      "norm_label": "criminalidade facial mobile \u2014 especificacao",
+      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o"
     },
     {
       "label": "Objetivo",
@@ -13166,10 +13236,10 @@
       "source_file": "docs/superpowers/specs/2026-09-29-criminalidade-facial-mobile-design.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_objetivo",
       "community": 63,
       "community_name": "Criminalidade Facial Mobile \u2014 Especifica\u00e7\u00e3o",
-      "norm_label": "objetivo"
+      "norm_label": "objetivo",
+      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_objetivo"
     },
     {
       "label": "Premissas",
@@ -13177,10 +13247,10 @@
       "source_file": "docs/superpowers/specs/2026-09-29-criminalidade-facial-mobile-design.md",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_premissas",
       "community": 63,
       "community_name": "Criminalidade Facial Mobile \u2014 Especifica\u00e7\u00e3o",
-      "norm_label": "premissas"
+      "norm_label": "premissas",
+      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_premissas"
     },
     {
       "label": "Fluxo",
@@ -13188,10 +13258,10 @@
       "source_file": "docs/superpowers/specs/2026-09-29-criminalidade-facial-mobile-design.md",
       "source_location": "L15",
       "_origin": "ast",
-      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_fluxo",
       "community": 63,
       "community_name": "Criminalidade Facial Mobile \u2014 Especifica\u00e7\u00e3o",
-      "norm_label": "fluxo"
+      "norm_label": "fluxo",
+      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_fluxo"
     },
     {
       "label": "Dados do perfil",
@@ -13199,10 +13269,10 @@
       "source_file": "docs/superpowers/specs/2026-09-29-criminalidade-facial-mobile-design.md",
       "source_location": "L25",
       "_origin": "ast",
-      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_dados_do_perfil",
       "community": 63,
       "community_name": "Criminalidade Facial Mobile \u2014 Especifica\u00e7\u00e3o",
-      "norm_label": "dados do perfil"
+      "norm_label": "dados do perfil",
+      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_dados_do_perfil"
     },
     {
       "label": "Arquitetura",
@@ -13210,10 +13280,10 @@
       "source_file": "docs/superpowers/specs/2026-09-29-criminalidade-facial-mobile-design.md",
       "source_location": "L38",
       "_origin": "ast",
-      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_arquitetura",
       "community": 63,
       "community_name": "Criminalidade Facial Mobile \u2014 Especifica\u00e7\u00e3o",
-      "norm_label": "arquitetura"
+      "norm_label": "arquitetura",
+      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_arquitetura"
     },
     {
       "label": "Experi\u00eancia imersiva",
@@ -13221,10 +13291,10 @@
       "source_file": "docs/superpowers/specs/2026-09-29-criminalidade-facial-mobile-design.md",
       "source_location": "L46",
       "_origin": "ast",
-      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_experi\u00eancia_imersiva",
       "community": 63,
       "community_name": "Criminalidade Facial Mobile \u2014 Especifica\u00e7\u00e3o",
-      "norm_label": "experiencia imersiva"
+      "norm_label": "experiencia imersiva",
+      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_experi\u00eancia_imersiva"
     },
     {
       "label": "Estados de erro",
@@ -13232,10 +13302,10 @@
       "source_file": "docs/superpowers/specs/2026-09-29-criminalidade-facial-mobile-design.md",
       "source_location": "L54",
       "_origin": "ast",
-      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_estados_de_erro",
       "community": 63,
       "community_name": "Criminalidade Facial Mobile \u2014 Especifica\u00e7\u00e3o",
-      "norm_label": "estados de erro"
+      "norm_label": "estados de erro",
+      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_estados_de_erro"
     },
     {
       "label": "Verifica\u00e7\u00e3o",
@@ -13243,10 +13313,10 @@
       "source_file": "docs/superpowers/specs/2026-09-29-criminalidade-facial-mobile-design.md",
       "source_location": "L64",
       "_origin": "ast",
-      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_verifica\u00e7\u00e3o",
       "community": 63,
       "community_name": "Criminalidade Facial Mobile \u2014 Especifica\u00e7\u00e3o",
-      "norm_label": "verificacao"
+      "norm_label": "verificacao",
+      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_verifica\u00e7\u00e3o"
     },
     {
       "label": "Fora de escopo",
@@ -13254,10 +13324,10 @@
       "source_file": "docs/superpowers/specs/2026-09-29-criminalidade-facial-mobile-design.md",
       "source_location": "L76",
       "_origin": "ast",
-      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_fora_de_escopo",
       "community": 63,
       "community_name": "Criminalidade Facial Mobile \u2014 Especifica\u00e7\u00e3o",
-      "norm_label": "fora de escopo"
+      "norm_label": "fora de escopo",
+      "id": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_fora_de_escopo"
     }
   ],
   "links": [
@@ -24112,7 +24182,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "custom-worker.ts",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
       "source": "custom_worker",
@@ -24237,6 +24307,30 @@
       "_origin": "ast",
       "source": "custom_worker",
       "target": "src_server_research_dataset_researchdataset",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "custom-worker.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "custom_worker",
+      "target": "src_server_research_policy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "custom-worker.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "custom_worker",
+      "target": "src_server_research_policy_researchportaloptions",
       "confidence_score": 1.0
     },
     {
@@ -25428,6 +25522,197 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "scripts_generate_research_snapshot_main",
+      "target": "src_lib_research_portal_portalservice_snapshot"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "scripts_prepare_research_hugo_correction_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "src_lib_research_export",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "src_lib_research_export_comparisoncsv",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "src_lib_research_export_comparisonexport",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "src_lib_research_portal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "src_lib_research_portal_participation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "src_lib_research_portal_pilotselection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "src_lib_research_portal_portalevent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "src_lib_research_portal_portalservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "src_server_research_dataset",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "src_server_research_dataset_researchdataset",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "src_server_research_policy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction",
+      "target": "src_server_research_policy_researchportaloptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L42",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction_main",
+      "target": "src_lib_research_export_comparisoncsv",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction_main",
+      "target": "src_lib_research_portal_portalservice_read"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/prepare-research-hugo-correction.ts",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_prepare_research_hugo_correction_main",
       "target": "src_lib_research_portal_portalservice_snapshot"
     },
     {
@@ -30991,6 +31276,18 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/research-hugo.test.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_research_hugo_test",
+      "target": "src_lib_research_api",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
@@ -31071,6 +31368,18 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "tests_research_api_test",
+      "target": "src_lib_research_api_handleresearchrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/research-hugo.test.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_research_hugo_test",
       "target": "src_lib_research_api_handleresearchrequest",
       "confidence_score": 1.0
     },
@@ -31475,7 +31784,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-export.ts",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_export",
@@ -31497,7 +31806,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-export.ts",
-      "source_location": "L13",
+      "source_location": "L14",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_export",
@@ -31508,7 +31817,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-export.ts",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_export",
@@ -31616,7 +31925,7 @@
       "context": "argument",
       "confidence": "INFERRED",
       "source_file": "src/lib/research-export.ts",
-      "source_location": "L21",
+      "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_export_comparisoncsv",
@@ -31661,6 +31970,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal",
+      "target": "src_lib_research_portal_correctedauthors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
       "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
@@ -31683,7 +32003,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L29",
+      "source_location": "L45",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal",
@@ -31705,7 +32025,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L27",
+      "source_location": "L43",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal",
@@ -31738,7 +32058,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L34",
+      "source_location": "L51",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal",
@@ -31782,7 +32102,18 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L37",
+      "source_location": "L49",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal",
+      "target": "src_lib_research_portal_portaloptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L54",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal",
@@ -31793,7 +32124,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L32",
+      "source_location": "L48",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal",
@@ -31826,7 +32157,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L30",
+      "source_location": "L46",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal",
@@ -31961,6 +32292,18 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "src/server/research-policy.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_server_research_policy",
+      "target": "src_lib_research_portal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "src/server/research-portal.ts",
       "source_location": "L8",
       "weight": 1.0,
@@ -32066,12 +32409,36 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/research-hugo.test.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_research_hugo_test",
+      "target": "src_lib_research_portal_reviewer",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "references",
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L46",
+      "source_location": "L32",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_correctedauthors",
+      "target": "src_lib_research_portal_reviewers"
+    },
+    {
+      "relation": "references",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L64",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_constructor",
@@ -32098,6 +32465,30 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "tests_research_hugo_test",
+      "target": "src_lib_research_portal_reviewer_names",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/research-hugo.test.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_research_hugo_test",
+      "target": "src_lib_research_portal_participation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/research-validation.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_research_validation_test",
       "target": "src_lib_research_portal_participation",
       "confidence_score": 1.0
     },
@@ -32106,7 +32497,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L60",
+      "source_location": "L78",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_events",
@@ -32118,7 +32509,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L186",
+      "source_location": "L205",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_write",
@@ -32416,7 +32807,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L50",
+      "source_location": "L68",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_events",
@@ -32428,7 +32819,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L68",
+      "source_location": "L86",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_append",
@@ -32440,7 +32831,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L102",
+      "source_location": "L120",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_lyric",
@@ -32510,7 +32901,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L88",
+      "source_location": "L106",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_reviewer",
@@ -32522,7 +32913,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L185",
+      "source_location": "L204",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_write",
@@ -32534,7 +32925,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L133",
+      "source_location": "L152",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_read",
@@ -32546,7 +32937,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L96",
+      "source_location": "L114",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_assigned",
@@ -32558,7 +32949,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L91",
+      "source_location": "L109",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_pool",
@@ -32570,7 +32961,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L126",
+      "source_location": "L144",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_read",
@@ -32582,7 +32973,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L226",
+      "source_location": "L245",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_write",
@@ -32594,7 +32985,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L30",
+      "source_location": "L46",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_reflectionfor",
@@ -32606,7 +32997,19 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L100",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_events",
+      "target": "src_lib_research_portal_correctedauthors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L118",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_completed",
@@ -32618,7 +33021,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L80",
+      "source_location": "L98",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_participation",
@@ -32630,7 +33033,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L124",
+      "source_location": "L142",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_read",
@@ -32642,7 +33045,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L213",
+      "source_location": "L232",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_write",
@@ -32654,7 +33057,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L165",
+      "source_location": "L184",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_read",
@@ -32666,7 +33069,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L222",
+      "source_location": "L241",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_write",
@@ -32678,11 +33081,35 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L126",
+      "source_location": "L144",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_read",
       "target": "src_lib_research_portal_reflectionfor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/research-policy.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_server_research_policy",
+      "target": "src_lib_research_portal_portaloptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/research-hugo.test.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_research_hugo_test",
+      "target": "src_lib_research_portal_portaloptions",
       "confidence_score": 1.0
     },
     {
@@ -32725,7 +33152,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L65",
+      "source_location": "L83",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32736,7 +33163,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L94",
+      "source_location": "L112",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32747,7 +33174,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L105",
+      "source_location": "L123",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32758,7 +33185,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L101",
+      "source_location": "L119",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32769,7 +33196,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L100",
+      "source_location": "L118",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32780,7 +33207,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L43",
+      "source_location": "L61",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32791,7 +33218,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L104",
+      "source_location": "L122",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32802,7 +33229,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L49",
+      "source_location": "L67",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32813,7 +33240,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L106",
+      "source_location": "L124",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32824,7 +33251,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L102",
+      "source_location": "L120",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32835,7 +33262,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L77",
+      "source_location": "L95",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32846,7 +33273,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L89",
+      "source_location": "L107",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32857,7 +33284,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L117",
+      "source_location": "L135",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32868,7 +33295,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L88",
+      "source_location": "L106",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32879,7 +33306,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L87",
+      "source_location": "L105",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32890,7 +33317,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L103",
+      "source_location": "L121",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32901,7 +33328,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L111",
+      "source_location": "L129",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32912,7 +33339,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L112",
+      "source_location": "L130",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -32923,7 +33350,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L179",
+      "source_location": "L198",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice",
@@ -33043,7 +33470,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L70",
+      "source_location": "L88",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_append",
@@ -33055,7 +33482,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L118",
+      "source_location": "L136",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_read",
@@ -33067,7 +33494,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L182",
+      "source_location": "L201",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_write",
@@ -33079,7 +33506,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L72",
+      "source_location": "L90",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_append",
@@ -33091,227 +33518,11 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L72",
+      "source_location": "L90",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_append",
       "target": "src_lib_research_portal_portalservice_fingerprint",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L210",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_write",
-      "target": "src_lib_research_portal_portalservice_append",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "indirect_call",
-      "context": "collection",
-      "confidence": "INFERRED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L79",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_participation",
-      "target": "src_lib_research_portal_portalservice_reviewer",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L78",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_participation",
-      "target": "src_lib_research_portal_portalservice_reviewers",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L133",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_read",
-      "target": "src_lib_research_portal_portalservice_participation",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L96",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_assigned",
-      "target": "src_lib_research_portal_portalservice_reviewers",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L123",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_read",
-      "target": "src_lib_research_portal_portalservice_reviewers",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L88",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_reviewer",
-      "target": "src_lib_research_portal_portalservice_reviewers",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L113",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_state",
-      "target": "src_lib_research_portal_portalservice_reviewers",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L118",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_read",
-      "target": "src_lib_research_portal_portalservice_reviewer",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L181",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_write",
-      "target": "src_lib_research_portal_portalservice_reviewer",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L95",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_assigned",
-      "target": "src_lib_research_portal_portalservice_pool",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L115",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_state",
-      "target": "src_lib_research_portal_portalservice_pool",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L207",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_write",
-      "target": "src_lib_research_portal_portalservice_pool",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L100",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_completed",
-      "target": "src_lib_research_portal_portalservice_assigned",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L140",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_read",
-      "target": "src_lib_research_portal_portalservice_assigned",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L114",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_state",
-      "target": "src_lib_research_portal_portalservice_assigned",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L205",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_write",
-      "target": "src_lib_research_portal_portalservice_assigned",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L140",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_read",
-      "target": "src_lib_research_portal_portalservice_completed",
       "confidence_score": 1.0
     },
     {
@@ -33323,7 +33534,31 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_write",
-      "target": "src_lib_research_portal_portalservice_completed",
+      "target": "src_lib_research_portal_portalservice_append",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "indirect_call",
+      "context": "collection",
+      "confidence": "INFERRED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L97",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_participation",
+      "target": "src_lib_research_portal_portalservice_reviewer",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L96",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_participation",
+      "target": "src_lib_research_portal_portalservice_reviewers",
       "confidence_score": 1.0
     },
     {
@@ -33331,11 +33566,11 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L126",
+      "source_location": "L152",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_read",
-      "target": "src_lib_research_portal_portalservice_comparison",
+      "target": "src_lib_research_portal_portalservice_participation",
       "confidence_score": 1.0
     },
     {
@@ -33343,107 +33578,11 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L217",
+      "source_location": "L114",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_write",
-      "target": "src_lib_research_portal_portalservice_comparison",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L163",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_read",
-      "target": "src_lib_research_portal_portalservice_lyric",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L240",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_write",
-      "target": "src_lib_research_portal_portalservice_lyric",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L107",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_fingerprint",
-      "target": "src_lib_research_portal_portalservice_rubricversion",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L140",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_read",
-      "target": "src_lib_research_portal_portalservice_rubricversion",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L115",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_state",
-      "target": "src_lib_research_portal_portalservice_rubricversion",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L202",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_write",
-      "target": "src_lib_research_portal_portalservice_rubricversion",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L105",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_assignmentfingerprint",
-      "target": "src_lib_research_portal_portalservice_digest",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/research-portal.ts",
-      "source_location": "L107",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_lib_research_portal_portalservice_fingerprint",
-      "target": "src_lib_research_portal_portalservice_digest",
+      "source": "src_lib_research_portal_portalservice_assigned",
+      "target": "src_lib_research_portal_portalservice_reviewers",
       "confidence_score": 1.0
     },
     {
@@ -33455,6 +33594,270 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_read",
+      "target": "src_lib_research_portal_portalservice_reviewers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L106",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_reviewer",
+      "target": "src_lib_research_portal_portalservice_reviewers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L131",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_state",
+      "target": "src_lib_research_portal_portalservice_reviewers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L136",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_read",
+      "target": "src_lib_research_portal_portalservice_reviewer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L200",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_write",
+      "target": "src_lib_research_portal_portalservice_reviewer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L113",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_assigned",
+      "target": "src_lib_research_portal_portalservice_pool",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L133",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_state",
+      "target": "src_lib_research_portal_portalservice_pool",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L226",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_write",
+      "target": "src_lib_research_portal_portalservice_pool",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L118",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_completed",
+      "target": "src_lib_research_portal_portalservice_assigned",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L159",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_read",
+      "target": "src_lib_research_portal_portalservice_assigned",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L132",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_state",
+      "target": "src_lib_research_portal_portalservice_assigned",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L224",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_write",
+      "target": "src_lib_research_portal_portalservice_assigned",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L159",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_read",
+      "target": "src_lib_research_portal_portalservice_completed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L248",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_write",
+      "target": "src_lib_research_portal_portalservice_completed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L144",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_read",
+      "target": "src_lib_research_portal_portalservice_comparison",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L236",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_write",
+      "target": "src_lib_research_portal_portalservice_comparison",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L182",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_read",
+      "target": "src_lib_research_portal_portalservice_lyric",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L259",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_write",
+      "target": "src_lib_research_portal_portalservice_lyric",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L125",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_fingerprint",
+      "target": "src_lib_research_portal_portalservice_rubricversion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L159",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_read",
+      "target": "src_lib_research_portal_portalservice_rubricversion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L133",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_state",
+      "target": "src_lib_research_portal_portalservice_rubricversion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L221",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_write",
+      "target": "src_lib_research_portal_portalservice_rubricversion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_assignmentfingerprint",
       "target": "src_lib_research_portal_portalservice_digest",
       "confidence_score": 1.0
     },
@@ -33463,7 +33866,31 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L194",
+      "source_location": "L125",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_fingerprint",
+      "target": "src_lib_research_portal_portalservice_digest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L160",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_lib_research_portal_portalservice_read",
+      "target": "src_lib_research_portal_portalservice_digest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/research-portal.ts",
+      "source_location": "L213",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_write",
@@ -33475,7 +33902,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L118",
+      "source_location": "L136",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_read",
@@ -33487,7 +33914,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L111",
+      "source_location": "L129",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_snapshot",
@@ -33499,7 +33926,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L182",
+      "source_location": "L201",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_write",
@@ -33511,7 +33938,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L118",
+      "source_location": "L136",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_read",
@@ -33523,7 +33950,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L111",
+      "source_location": "L129",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_snapshot",
@@ -33535,7 +33962,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L182",
+      "source_location": "L201",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_write",
@@ -33548,7 +33975,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "src/server/research-portal.ts",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_server_research_portal_researchportal",
@@ -33559,7 +33986,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L118",
+      "source_location": "L136",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_read",
@@ -33571,7 +33998,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/research-portal.ts",
-      "source_location": "L182",
+      "source_location": "L201",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_lib_research_portal_portalservice_write",
@@ -34215,7 +34642,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/server/research-portal.ts",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_server_research_portal_researchportal",
@@ -34321,7 +34748,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/server/research-portal.ts",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_server_research_portal_researchportal",
@@ -34330,8 +34757,67 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "src/server/research-policy.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_server_research_policy",
+      "target": "src_server_research_policy_researchportaloptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "src/server/research-portal.ts",
-      "source_location": "L11",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_server_research_portal",
+      "target": "src_server_research_policy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/research-hugo.test.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_research_hugo_test",
+      "target": "src_server_research_policy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/research-portal.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_server_research_portal",
+      "target": "src_server_research_policy_researchportaloptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/research-hugo.test.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_research_hugo_test",
+      "target": "src_server_research_policy_researchportaloptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/research-portal.ts",
+      "source_location": "L12",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_server_research_portal",
@@ -34408,7 +34894,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/research-hugo.test.ts",
-      "source_location": "L8",
+      "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast",
       "source": "tests_research_hugo_test",
@@ -35119,9 +35605,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_electronic_signature",
-      "target": "docs_electronic_signature_consulta_de_declara\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_electronic_signature_consulta_de_declara\u00e7\u00e3o"
     },
     {
       "relation": "contains",
@@ -35130,9 +35616,9 @@
       "source_location": "L14",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_electronic_signature_consulta_de_declara\u00e7\u00e3o",
-      "target": "docs_electronic_signature_crit\u00e9rios_de_aceita\u00e7\u00e3o_e_verifica\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_electronic_signature_crit\u00e9rios_de_aceita\u00e7\u00e3o_e_verifica\u00e7\u00e3o"
     },
     {
       "relation": "contains",
@@ -35141,9 +35627,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_electronic_signature_consulta_de_declara\u00e7\u00e3o",
-      "target": "docs_electronic_signature_escopo_acordado",
-      "confidence_score": 1.0
+      "target": "docs_electronic_signature_escopo_acordado"
     },
     {
       "relation": "contains",
@@ -35152,9 +35638,9 @@
       "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_electronic_signature_consulta_de_declara\u00e7\u00e3o",
-      "target": "docs_electronic_signature_fora_do_escopo",
-      "confidence_score": 1.0
+      "target": "docs_electronic_signature_fora_do_escopo"
     },
     {
       "relation": "contains",
@@ -35163,9 +35649,9 @@
       "source_location": "L26",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_electronic_signature_consulta_de_declara\u00e7\u00e3o",
-      "target": "docs_electronic_signature_valida\u00e7\u00e3o_realizada",
-      "confidence_score": 1.0
+      "target": "docs_electronic_signature_valida\u00e7\u00e3o_realizada"
     },
     {
       "relation": "contains",
@@ -35174,9 +35660,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_pricing_market",
-      "target": "docs_pricing_market_faixas_comerciais_do_simulador",
-      "confidence_score": 1.0
+      "target": "docs_pricing_market_faixas_comerciais_do_simulador"
     },
     {
       "relation": "contains",
@@ -35185,9 +35671,9 @@
       "source_location": "L14",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_pricing_market_faixas_comerciais_do_simulador",
-      "target": "docs_pricing_market_decis\u00f5es",
-      "confidence_score": 1.0
+      "target": "docs_pricing_market_decis\u00f5es"
     },
     {
       "relation": "contains",
@@ -35196,9 +35682,9 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_pricing_market_faixas_comerciais_do_simulador",
-      "target": "docs_pricing_market_refer\u00eancias_p\u00fablicas_consultadas",
-      "confidence_score": 1.0
+      "target": "docs_pricing_market_refer\u00eancias_p\u00fablicas_consultadas"
     },
     {
       "relation": "contains",
@@ -35207,9 +35693,9 @@
       "source_location": "L27",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_pricing_market_faixas_comerciais_do_simulador",
-      "target": "docs_pricing_market_verifica\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_pricing_market_verifica\u00e7\u00e3o"
     },
     {
       "relation": "contains",
@@ -35218,9 +35704,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_eight_reviewers",
-      "target": "docs_research_eight_reviewers_pesquisa_musical_inclus\u00e3o_de_elaine_vilela",
-      "confidence_score": 1.0
+      "target": "docs_research_eight_reviewers_pesquisa_musical_inclus\u00e3o_de_elaine_vilela"
     },
     {
       "relation": "contains",
@@ -35229,9 +35715,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_five_reviewers",
-      "target": "docs_research_five_reviewers_pesquisa_musical_cinco_percursos_exclusivos",
-      "confidence_score": 1.0
+      "target": "docs_research_five_reviewers_pesquisa_musical_cinco_percursos_exclusivos"
     },
     {
       "relation": "contains",
@@ -35240,9 +35726,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_five_reviewers_pesquisa_musical_cinco_percursos_exclusivos",
-      "target": "docs_research_five_reviewers_escopo_e_crit\u00e9rios_de_aceite",
-      "confidence_score": 1.0
+      "target": "docs_research_five_reviewers_escopo_e_crit\u00e9rios_de_aceite"
     },
     {
       "relation": "contains",
@@ -35251,9 +35737,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_five_reviewers_pesquisa_musical_cinco_percursos_exclusivos",
-      "target": "docs_research_five_reviewers_limites_dos_m\u00f3dulos",
-      "confidence_score": 1.0
+      "target": "docs_research_five_reviewers_limites_dos_m\u00f3dulos"
     },
     {
       "relation": "contains",
@@ -35262,9 +35748,9 @@
       "source_location": "L19",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_five_reviewers_pesquisa_musical_cinco_percursos_exclusivos",
-      "target": "docs_research_five_reviewers_resultado_e_valida\u00e7\u00e3o_30_10_2026",
-      "confidence_score": 1.0
+      "target": "docs_research_five_reviewers_resultado_e_valida\u00e7\u00e3o_30_10_2026"
     },
     {
       "relation": "contains",
@@ -35273,9 +35759,9 @@
       "source_location": "L16",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_five_reviewers_pesquisa_musical_cinco_percursos_exclusivos",
-      "target": "docs_research_five_reviewers_verifica\u00e7\u00e3o_acordada",
-      "confidence_score": 1.0
+      "target": "docs_research_five_reviewers_verifica\u00e7\u00e3o_acordada"
     },
     {
       "relation": "contains",
@@ -35284,9 +35770,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_nine_reviewers",
-      "target": "docs_research_nine_reviewers_hugo_e_ranking_por_avaliador_16_11_2026",
-      "confidence_score": 1.0
+      "target": "docs_research_nine_reviewers_hugo_e_ranking_por_avaliador_16_11_2026"
     },
     {
       "relation": "contains",
@@ -35295,9 +35781,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_pilot",
-      "target": "docs_research_pilot_piloto_de_avalia\u00e7\u00e3o_musical_12_grava\u00e7\u00f5es",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot_piloto_de_avalia\u00e7\u00e3o_musical_12_grava\u00e7\u00f5es"
     },
     {
       "relation": "references",
@@ -35306,9 +35792,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal",
-      "target": "docs_research_pilot",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot"
     },
     {
       "relation": "references",
@@ -35317,9 +35803,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_api",
-      "target": "docs_research_pilot",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot"
     },
     {
       "relation": "references",
@@ -35328,9 +35814,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations",
-      "target": "docs_research_pilot",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot"
     },
     {
       "relation": "contains",
@@ -35339,9 +35825,9 @@
       "source_location": "L24",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_pilot_piloto_de_avalia\u00e7\u00e3o_musical_12_grava\u00e7\u00f5es",
-      "target": "docs_research_pilot_chave_privada_de_edi\u00e7\u00e3o_e_congelamento_do_piloto",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot_chave_privada_de_edi\u00e7\u00e3o_e_congelamento_do_piloto"
     },
     {
       "relation": "contains",
@@ -35350,9 +35836,9 @@
       "source_location": "L60",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_pilot_piloto_de_avalia\u00e7\u00e3o_musical_12_grava\u00e7\u00f5es",
-      "target": "docs_research_pilot_consulta_opcional_antes_de_preencher_decis\u00e3o_posterior_de_22_10_2026",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot_consulta_opcional_antes_de_preencher_decis\u00e3o_posterior_de_22_10_2026"
     },
     {
       "relation": "contains",
@@ -35361,9 +35847,9 @@
       "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_pilot_piloto_de_avalia\u00e7\u00e3o_musical_12_grava\u00e7\u00f5es",
-      "target": "docs_research_pilot_crit\u00e9rios_de_aceite",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot_crit\u00e9rios_de_aceite"
     },
     {
       "relation": "contains",
@@ -35372,9 +35858,9 @@
       "source_location": "L74",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_pilot_piloto_de_avalia\u00e7\u00e3o_musical_12_grava\u00e7\u00f5es",
-      "target": "docs_research_pilot_download_comparativo_23_10_2026",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot_download_comparativo_23_10_2026"
     },
     {
       "relation": "contains",
@@ -35383,9 +35869,9 @@
       "source_location": "L33",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_pilot_piloto_de_avalia\u00e7\u00e3o_musical_12_grava\u00e7\u00f5es",
-      "target": "docs_research_pilot_fluxo_simplificado_das_avaliadoras_22_10_2026",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot_fluxo_simplificado_das_avaliadoras_22_10_2026"
     },
     {
       "relation": "contains",
@@ -35394,9 +35880,9 @@
       "source_location": "L20",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_pilot_piloto_de_avalia\u00e7\u00e3o_musical_12_grava\u00e7\u00f5es",
-      "target": "docs_research_pilot_limites",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot_limites"
     },
     {
       "relation": "contains",
@@ -35405,9 +35891,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_pilot_piloto_de_avalia\u00e7\u00e3o_musical_12_grava\u00e7\u00f5es",
-      "target": "docs_research_pilot_problema_e_decis\u00e3o_confirmada",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot_problema_e_decis\u00e3o_confirmada"
     },
     {
       "relation": "contains",
@@ -35416,9 +35902,9 @@
       "source_location": "L17",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_pilot_piloto_de_avalia\u00e7\u00e3o_musical_12_grava\u00e7\u00f5es",
-      "target": "docs_research_pilot_verifica\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot_verifica\u00e7\u00e3o"
     },
     {
       "relation": "contains",
@@ -35427,9 +35913,9 @@
       "source_location": "L50",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_pilot_fluxo_simplificado_das_avaliadoras_22_10_2026",
-      "target": "docs_research_pilot_evid\u00eancias_da_simplifica\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_research_pilot_evid\u00eancias_da_simplifica\u00e7\u00e3o"
     },
     {
       "relation": "contains",
@@ -35438,9 +35924,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_api",
-      "target": "docs_research_portal_api_api_de_leitura_e_avalia\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_api_api_de_leitura_e_avalia\u00e7\u00e3o"
     },
     {
       "relation": "references",
@@ -35449,9 +35935,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_api",
-      "target": "docs_research_reliability",
-      "confidence_score": 1.0
+      "target": "docs_research_reliability"
     },
     {
       "relation": "references",
@@ -35460,9 +35946,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_api",
-      "target": "docs_research_validation_method",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_method"
     },
     {
       "relation": "references",
@@ -35471,9 +35957,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_api",
-      "target": "docs_research_validation_phase",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_phase"
     },
     {
       "relation": "contains",
@@ -35482,9 +35968,9 @@
       "source_location": "L83",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_api_api_de_leitura_e_avalia\u00e7\u00e3o",
-      "target": "docs_research_portal_api_consulta_pr\u00e9via_opcional",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_api_consulta_pr\u00e9via_opcional"
     },
     {
       "relation": "contains",
@@ -35493,9 +35979,9 @@
       "source_location": "L63",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_api_api_de_leitura_e_avalia\u00e7\u00e3o",
-      "target": "docs_research_portal_api_contrato_atual_do_piloto",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_api_contrato_atual_do_piloto"
     },
     {
       "relation": "contains",
@@ -35504,9 +35990,9 @@
       "source_location": "L39",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_api_api_de_leitura_e_avalia\u00e7\u00e3o",
-      "target": "docs_research_portal_api_download_parcial_dos_pareceres",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_api_download_parcial_dos_pareceres"
     },
     {
       "relation": "contains",
@@ -35515,9 +36001,9 @@
       "source_location": "L92",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_api_api_de_leitura_e_avalia\u00e7\u00e3o",
-      "target": "docs_research_portal_api_exporta\u00e7\u00e3o_comparativa_durante_a_coleta",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_api_exporta\u00e7\u00e3o_comparativa_durante_a_coleta"
     },
     {
       "relation": "contains",
@@ -35526,9 +36012,9 @@
       "source_location": "L27",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_api_api_de_leitura_e_avalia\u00e7\u00e3o",
-      "target": "docs_research_portal_api_persist\u00eancia_e_implanta\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_api_persist\u00eancia_e_implanta\u00e7\u00e3o"
     },
     {
       "relation": "contains",
@@ -35537,9 +36023,9 @@
       "source_location": "L74",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_api_api_de_leitura_e_avalia\u00e7\u00e3o",
-      "target": "docs_research_portal_api_pondera\u00e7\u00e3o_sobre_a_ia",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_api_pondera\u00e7\u00e3o_sobre_a_ia"
     },
     {
       "relation": "contains",
@@ -35548,9 +36034,9 @@
       "source_location": "L58",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_api_download_parcial_dos_pareceres",
-      "target": "docs_research_portal_api_filtros_e_ordena\u00e7\u00e3o_da_lista",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_api_filtros_e_ordena\u00e7\u00e3o_da_lista"
     },
     {
       "relation": "contains",
@@ -35559,9 +36045,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations",
-      "target": "docs_research_portal_operations_opera\u00e7\u00e3o_do_portal",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_operations_opera\u00e7\u00e3o_do_portal"
     },
     {
       "relation": "references",
@@ -35570,9 +36056,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations",
-      "target": "docs_research_reliability",
-      "confidence_score": 1.0
+      "target": "docs_research_reliability"
     },
     {
       "relation": "references",
@@ -35581,9 +36067,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations",
-      "target": "docs_research_validation_method",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_method"
     },
     {
       "relation": "references",
@@ -35592,9 +36078,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations",
-      "target": "docs_research_validation_phase",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_phase"
     },
     {
       "relation": "contains",
@@ -35603,9 +36089,9 @@
       "source_location": "L110",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations_opera\u00e7\u00e3o_do_portal",
-      "target": "docs_research_portal_operations_atualiza\u00e7\u00e3o_de_30_10_2026_cinco_avaliadores",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_operations_atualiza\u00e7\u00e3o_de_30_10_2026_cinco_avaliadores"
     },
     {
       "relation": "contains",
@@ -35614,9 +36100,9 @@
       "source_location": "L90",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations_opera\u00e7\u00e3o_do_portal",
-      "target": "docs_research_portal_operations_chave_privada_de_edi\u00e7\u00e3o_e_congelamento_do_piloto",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_operations_chave_privada_de_edi\u00e7\u00e3o_e_congelamento_do_piloto"
     },
     {
       "relation": "contains",
@@ -35625,9 +36111,9 @@
       "source_location": "L45",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations_opera\u00e7\u00e3o_do_portal",
-      "target": "docs_research_portal_operations_download_parcial_dos_pareceres",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_operations_download_parcial_dos_pareceres"
     },
     {
       "relation": "contains",
@@ -35636,9 +36122,9 @@
       "source_location": "L118",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations_opera\u00e7\u00e3o_do_portal",
-      "target": "docs_research_portal_operations_oito_participantes_08_11_2026",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_operations_oito_participantes_08_11_2026"
     },
     {
       "relation": "contains",
@@ -35647,9 +36133,9 @@
       "source_location": "L71",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations_opera\u00e7\u00e3o_do_portal",
-      "target": "docs_research_portal_operations_piloto_e_prote\u00e7\u00e3o_dos_registros",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_operations_piloto_e_prote\u00e7\u00e3o_dos_registros"
     },
     {
       "relation": "contains",
@@ -35658,9 +36144,9 @@
       "source_location": "L124",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations_opera\u00e7\u00e3o_do_portal",
-      "target": "docs_research_portal_operations_sete_participantes_nomeados_07_11_2026_hist\u00f3rico",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_operations_sete_participantes_nomeados_07_11_2026_hist\u00f3rico"
     },
     {
       "relation": "contains",
@@ -35669,9 +36155,9 @@
       "source_location": "L99",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations_opera\u00e7\u00e3o_do_portal",
-      "target": "docs_research_portal_operations_verifica\u00e7\u00e3o_do_piloto_22_10_2026",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_operations_verifica\u00e7\u00e3o_do_piloto_22_10_2026"
     },
     {
       "relation": "contains",
@@ -35680,9 +36166,9 @@
       "source_location": "L32",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations_opera\u00e7\u00e3o_do_portal",
-      "target": "docs_research_portal_operations_verifica\u00e7\u00f5es_realizadas",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_operations_verifica\u00e7\u00f5es_realizadas"
     },
     {
       "relation": "contains",
@@ -35691,9 +36177,9 @@
       "source_location": "L79",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations_piloto_e_prote\u00e7\u00e3o_dos_registros",
-      "target": "docs_research_portal_operations_backup_e_recupera\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_operations_backup_e_recupera\u00e7\u00e3o"
     },
     {
       "relation": "contains",
@@ -35702,9 +36188,9 @@
       "source_location": "L136",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_operations_sete_participantes_nomeados_07_11_2026_hist\u00f3rico",
-      "target": "docs_research_portal_operations_valida\u00e7\u00e3o_local_da_atualiza\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_operations_valida\u00e7\u00e3o_local_da_atualiza\u00e7\u00e3o"
     },
     {
       "relation": "contains",
@@ -35713,9 +36199,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal",
-      "target": "docs_research_portal_portal_de_pesquisa_musical",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_portal_de_pesquisa_musical"
     },
     {
       "relation": "contains",
@@ -35724,9 +36210,9 @@
       "source_location": "L25",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_portal_de_pesquisa_musical",
-      "target": "docs_research_portal_fronteiras_e_aceite",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_fronteiras_e_aceite"
     },
     {
       "relation": "contains",
@@ -35735,9 +36221,9 @@
       "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_portal_portal_de_pesquisa_musical",
-      "target": "docs_research_portal_percurso_e_linguagem_visual",
-      "confidence_score": 1.0
+      "target": "docs_research_portal_percurso_e_linguagem_visual"
     },
     {
       "relation": "contains",
@@ -35746,9 +36232,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_reliability",
-      "target": "docs_research_reliability_corre\u00e7\u00e3o_de_disponibilidade_e_salvamento_15_11_2026",
-      "confidence_score": 1.0
+      "target": "docs_research_reliability_corre\u00e7\u00e3o_de_disponibilidade_e_salvamento_15_11_2026"
     },
     {
       "relation": "contains",
@@ -35757,9 +36243,9 @@
       "source_location": "L24",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_reliability_corre\u00e7\u00e3o_de_disponibilidade_e_salvamento_15_11_2026",
-      "target": "docs_research_reliability_resultado_publicado",
-      "confidence_score": 1.0
+      "target": "docs_research_reliability_resultado_publicado"
     },
     {
       "relation": "contains",
@@ -35768,9 +36254,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_selection_evidence",
-      "target": "docs_research_selection_evidence_sele\u00e7\u00e3o_musical_por_popularidade_30_10_2026",
-      "confidence_score": 1.0
+      "target": "docs_research_selection_evidence_sele\u00e7\u00e3o_musical_por_popularidade_30_10_2026"
     },
     {
       "relation": "contains",
@@ -35779,9 +36265,9 @@
       "source_location": "L120",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_selection_evidence_sele\u00e7\u00e3o_musical_por_popularidade_30_10_2026",
-      "target": "docs_research_selection_evidence_fontes_e_verifica\u00e7\u00e3o_externa",
-      "confidence_score": 1.0
+      "target": "docs_research_selection_evidence_fontes_e_verifica\u00e7\u00e3o_externa"
     },
     {
       "relation": "contains",
@@ -35790,9 +36276,9 @@
       "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_selection_evidence_sele\u00e7\u00e3o_musical_por_popularidade_30_10_2026",
-      "target": "docs_research_selection_evidence_primeiro_lote_de_cada_avaliador",
-      "confidence_score": 1.0
+      "target": "docs_research_selection_evidence_primeiro_lote_de_cada_avaliador"
     },
     {
       "relation": "contains",
@@ -35801,9 +36287,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_seven_reviewers",
-      "target": "docs_research_seven_reviewers_sele\u00e7\u00e3o_musical_sete_participantes",
-      "confidence_score": 1.0
+      "target": "docs_research_seven_reviewers_sele\u00e7\u00e3o_musical_sete_participantes"
     },
     {
       "relation": "contains",
@@ -35812,9 +36298,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_top10_expansion",
-      "target": "docs_research_top10_expansion_expans\u00e3o_aditiva_para_top_10_15_11_2026",
-      "confidence_score": 1.0
+      "target": "docs_research_top10_expansion_expans\u00e3o_aditiva_para_top_10_15_11_2026"
     },
     {
       "relation": "references",
@@ -35823,9 +36309,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_top10_expansion",
-      "target": "docs_research_validation_phase",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_phase"
     },
     {
       "relation": "contains",
@@ -35834,9 +36320,9 @@
       "source_location": "L27",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_top10_expansion_expans\u00e3o_aditiva_para_top_10_15_11_2026",
-      "target": "docs_research_top10_expansion_artefatos_preparados",
-      "confidence_score": 1.0
+      "target": "docs_research_top10_expansion_artefatos_preparados"
     },
     {
       "relation": "contains",
@@ -35845,9 +36331,9 @@
       "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_top10_expansion_expans\u00e3o_aditiva_para_top_10_15_11_2026",
-      "target": "docs_research_top10_expansion_fontes_e_crit\u00e9rio",
-      "confidence_score": 1.0
+      "target": "docs_research_top10_expansion_fontes_e_crit\u00e9rio"
     },
     {
       "relation": "contains",
@@ -35856,9 +36342,9 @@
       "source_location": "L43",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_top10_expansion_expans\u00e3o_aditiva_para_top_10_15_11_2026",
-      "target": "docs_research_top10_expansion_integra\u00e7\u00e3o_conclu\u00edda",
-      "confidence_score": 1.0
+      "target": "docs_research_top10_expansion_integra\u00e7\u00e3o_conclu\u00edda"
     },
     {
       "relation": "contains",
@@ -35867,9 +36353,9 @@
       "source_location": "L17",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_top10_expansion_expans\u00e3o_aditiva_para_top_10_15_11_2026",
-      "target": "docs_research_top10_expansion_invent\u00e1rio_verificado",
-      "confidence_score": 1.0
+      "target": "docs_research_top10_expansion_invent\u00e1rio_verificado"
     },
     {
       "relation": "contains",
@@ -35878,9 +36364,9 @@
       "source_location": "L36",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_top10_expansion_expans\u00e3o_aditiva_para_top_10_15_11_2026",
-      "target": "docs_research_top10_expansion_valida\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_research_top10_expansion_valida\u00e7\u00e3o"
     },
     {
       "relation": "contains",
@@ -35889,9 +36375,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_validation_method",
-      "target": "docs_research_validation_method_m\u00e9todo_da_rodada_comum_de_valida\u00e7\u00e3o_15_11_2026",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_method_m\u00e9todo_da_rodada_comum_de_valida\u00e7\u00e3o_15_11_2026"
     },
     {
       "relation": "contains",
@@ -35900,9 +36386,9 @@
       "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_validation_method_m\u00e9todo_da_rodada_comum_de_valida\u00e7\u00e3o_15_11_2026",
-      "target": "docs_research_validation_method_an\u00e1lise_planejada_e_limites",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_method_an\u00e1lise_planejada_e_limites"
     },
     {
       "relation": "contains",
@@ -35911,9 +36397,9 @@
       "source_location": "L12",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_validation_method_m\u00e9todo_da_rodada_comum_de_valida\u00e7\u00e3o_15_11_2026",
-      "target": "docs_research_validation_method_coleta_independente",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_method_coleta_independente"
     },
     {
       "relation": "contains",
@@ -35922,9 +36408,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_validation_method_m\u00e9todo_da_rodada_comum_de_valida\u00e7\u00e3o_15_11_2026",
-      "target": "docs_research_validation_method_desenho_definido_antes_da_coleta",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_method_desenho_definido_antes_da_coleta"
     },
     {
       "relation": "contains",
@@ -35933,9 +36419,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_validation_phase",
-      "target": "docs_research_validation_phase_fase_comum_de_calibra\u00e7\u00e3o_15_11_2026",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_phase_fase_comum_de_calibra\u00e7\u00e3o_15_11_2026"
     },
     {
       "relation": "contains",
@@ -35944,9 +36430,9 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_validation_phase_fase_comum_de_calibra\u00e7\u00e3o_15_11_2026",
-      "target": "docs_research_validation_phase_desenho_e_limites",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_phase_desenho_e_limites"
     },
     {
       "relation": "contains",
@@ -35955,9 +36441,9 @@
       "source_location": "L19",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_validation_phase_fase_comum_de_calibra\u00e7\u00e3o_15_11_2026",
-      "target": "docs_research_validation_phase_preserva\u00e7\u00e3o_e_atribui\u00e7\u00f5es",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_phase_preserva\u00e7\u00e3o_e_atribui\u00e7\u00f5es"
     },
     {
       "relation": "contains",
@@ -35966,9 +36452,9 @@
       "source_location": "L36",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_research_validation_phase_fase_comum_de_calibra\u00e7\u00e3o_15_11_2026",
-      "target": "docs_research_validation_phase_valida\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_research_validation_phase_valida\u00e7\u00e3o"
     },
     {
       "relation": "contains",
@@ -35977,9 +36463,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile",
-      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_criminalidade_facial_mobile_implementation_plan",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_criminalidade_facial_mobile_implementation_plan"
     },
     {
       "relation": "contains",
@@ -35988,9 +36474,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_criminalidade_facial_mobile_implementation_plan",
-      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_global_constraints",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_global_constraints"
     },
     {
       "relation": "contains",
@@ -35999,9 +36485,9 @@
       "source_location": "L24",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_criminalidade_facial_mobile_implementation_plan",
-      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_review_focus",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_review_focus"
     },
     {
       "relation": "contains",
@@ -36010,9 +36496,9 @@
       "source_location": "L34",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_review_focus",
-      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_1_fonte_server_only_e_proje\u00e7\u00e3o_de_perfis",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_1_fonte_server_only_e_proje\u00e7\u00e3o_de_perfis"
     },
     {
       "relation": "contains",
@@ -36021,9 +36507,9 @@
       "source_location": "L54",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_review_focus",
-      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_2_rotas_de_desafio_e_confirma\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_2_rotas_de_desafio_e_confirma\u00e7\u00e3o"
     },
     {
       "relation": "contains",
@@ -36032,9 +36518,9 @@
       "source_location": "L71",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_review_focus",
-      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_3_arcface_obrigat\u00f3rio_e_cont\u00eainer_inicializ\u00e1vel",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_3_arcface_obrigat\u00f3rio_e_cont\u00eainer_inicializ\u00e1vel"
     },
     {
       "relation": "contains",
@@ -36043,9 +36529,9 @@
       "source_location": "L92",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_review_focus",
-      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_4_fluxo_m\u00f3vel_galeria_e_pain\u00e9is_retr\u00e1teis",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_4_fluxo_m\u00f3vel_galeria_e_pain\u00e9is_retr\u00e1teis"
     },
     {
       "relation": "contains",
@@ -36054,9 +36540,9 @@
       "source_location": "L112",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_review_focus",
-      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_5_experi\u00eancia_pwa_fullscreen",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_5_experi\u00eancia_pwa_fullscreen"
     },
     {
       "relation": "contains",
@@ -36065,9 +36551,9 @@
       "source_location": "L132",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_review_focus",
-      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_6_verifica\u00e7\u00e3o_integrada_e_graphify",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_plans_2026_09_29_criminalidade_facial_mobile_task_6_verifica\u00e7\u00e3o_integrada_e_graphify"
     },
     {
       "relation": "contains",
@@ -36076,9 +36562,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design",
-      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o"
     },
     {
       "relation": "contains",
@@ -36087,9 +36573,9 @@
       "source_location": "L38",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o",
-      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_arquitetura",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_arquitetura"
     },
     {
       "relation": "contains",
@@ -36098,9 +36584,9 @@
       "source_location": "L25",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o",
-      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_dados_do_perfil",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_dados_do_perfil"
     },
     {
       "relation": "contains",
@@ -36109,9 +36595,9 @@
       "source_location": "L54",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o",
-      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_estados_de_erro",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_estados_de_erro"
     },
     {
       "relation": "contains",
@@ -36120,9 +36606,9 @@
       "source_location": "L46",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o",
-      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_experi\u00eancia_imersiva",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_experi\u00eancia_imersiva"
     },
     {
       "relation": "contains",
@@ -36131,9 +36617,9 @@
       "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o",
-      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_fluxo",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_fluxo"
     },
     {
       "relation": "contains",
@@ -36142,9 +36628,9 @@
       "source_location": "L76",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o",
-      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_fora_de_escopo",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_fora_de_escopo"
     },
     {
       "relation": "contains",
@@ -36153,9 +36639,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o",
-      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_objetivo",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_objetivo"
     },
     {
       "relation": "contains",
@@ -36164,9 +36650,9 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o",
-      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_premissas",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_premissas"
     },
     {
       "relation": "contains",
@@ -36175,11 +36661,11 @@
       "source_location": "L64",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_criminalidade_facial_mobile_especifica\u00e7\u00e3o",
-      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_verifica\u00e7\u00e3o",
-      "confidence_score": 1.0
+      "target": "docs_superpowers_specs_2026_09_29_criminalidade_facial_mobile_design_verifica\u00e7\u00e3o"
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "7cca23995eb4e1ba8405b2a0938de2c94271112e"
+  "built_at_commit": "b83a53b17b39143da285456339af47058cd579c2"
 }

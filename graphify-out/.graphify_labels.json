@@ -28,7 +28,7 @@
   "26": "prepare-research-top10.py",
   "27": "criminalidadefacial-profile.ts",
   "28": "not-found.tsx",
-  "29": "lib/research-portal.ts",
+  "29": "research-catalog.ts",
   "30": "server.mjs",
   "31": "app/page.tsx",
   "32": "cosine_similarity_groups",
@@ -88,6 +88,8 @@
   "86": "API de leitura e avaliação",
   "87": "Portal de pesquisa musical",
   "88": "Fase comum de calibração — 15/11/2026",
-  "89": "research-reliability.test.ts",
-  "90": "research-nine-reviewers.md"
+  "89": "PortalEvent",
+  "90": "research-nine-reviewers.md",
+  "91": "lib/research-portal.ts",
+  "92": "D1Statement"
 }

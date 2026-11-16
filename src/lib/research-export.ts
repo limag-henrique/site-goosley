@@ -3,6 +3,7 @@ import type { Dimension, PortalEvent } from './research-portal';
 export interface ComparisonExport {
   exportVersion:'research-comparison-export-v1'; exportedAt:string; campaignFingerprint:string;
   selectionVersion:string|null; comparisonRule:string; dimensions:Dimension[]; history:PortalEvent[];
+  authorshipCorrections?:PortalEvent[];
   evaluations:{
     recording:{id:string;title:string;artist:string;market:string;documentId:string;lyricsHash:string};
     review:PortalEvent; reflection:PortalEvent|null;

@@ -31,12 +31,12 @@ export function SharedReviews({ranking,reviews,recordings,dimensions,onExport,ex
   return <section className="panel"><h2>Pareceres e ponderações salvos</h2>
     <section className="participation" aria-label="Ranking de músicas avaliadas">
       <h3>Ranking por avaliador</h3>
-      <p>Considera todo o histórico. Cada música com escores completos conta uma vez por avaliador; revisar não aumenta a contagem. Ausência de letra, dúvida, abstenção e erro de identidade não somam músicas ao ranking.</p>
+      <p>Conta os pareceres exibidos nesta página, incluindo o histórico. Cada música com escores completos conta uma vez por avaliador; revisar não aumenta a contagem. {validationBlind&&'Pareceres ocultos da rodada atual entram no ranking após sua liberação. '}Ausência de letra, dúvida, abstenção e erro de identidade não somam músicas ao ranking.</p>
       <div className="table-wrap"><table><thead><tr><th>Posição</th><th>Avaliador</th><th>Músicas avaliadas</th></tr></thead><tbody>{ranking.map(person=><tr key={person.reviewer}><td>{person.position}º</td><th scope="row">{person.name}</th><td>{person.count}</td></tr>)}</tbody></table></div>
     </section>
     <p className="muted">{validationBlind?'Aqui estão os pareceres anteriores preservados. Os novos pareceres da rodada serão compartilhados depois que todos encerrarem, para reduzir a influência entre avaliações.':'Pareceres visíveis a todos. Atualização automática a cada minuto.'}</p>
     <div className="actions"><button disabled={validationBlind||exporting||!reviews.length} onClick={()=>onExport('csv')}>{exporting?'Preparando download…':'Baixar comparação com IA (CSV)'}</button><button disabled={validationBlind||exporting||!reviews.length} onClick={()=>onExport('json')}>Baixar dados completos (JSON)</button></div>
-    <p className="muted">O CSV abre em planilhas e coloca escores humanos e da IA lado a lado, com diferenças, fundamentos e ponderações. Usa o último parecer salvo de cada avaliadora; o JSON também preserva o histórico. Os arquivos da rodada são liberados após o encerramento de todos os participantes.</p>
+    <p className="muted">O CSV abre em planilhas e coloca escores humanos e da IA lado a lado, com diferenças, fundamentos e ponderações. Usa o último parecer salvo de cada avaliadora; o JSON também preserva o histórico. {validationBlind?'Os arquivos da rodada são liberados após o encerramento de todos os participantes.':'Os arquivos incluem os pareceres já salvos, sem exigir o encerramento dos demais participantes.'}</p>
     {!reviews.length&&<p>{validationBlind?'Os pareceres desta rodada aparecerão aqui após todos encerrarem.':'Ainda não há pareceres salvos.'}</p>}
     {reviews.map(review=>{
       const track=recordings.find(r=>r.id===review.recordingId);

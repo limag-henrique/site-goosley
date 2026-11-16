@@ -1,16 +1,16 @@
 # Graph Report - site-goosley  (2026-11-16)
 
 ## Corpus Check
-- 184 files · ~1,063,296 words
+- 167 files · ~1,044,280 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1147 nodes · 1985 edges · 91 communities (61 shown, 30 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 50 edges (avg confidence: 0.52)
+- 1153 nodes · 2020 edges · 93 communities (63 shown, 30 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 50 edges (avg confidence: 0.52)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7cca2399`
+- Built from commit: `b83a53b1`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -42,7 +42,7 @@
 - prepare-research-top10.py
 - criminalidadefacial-profile.ts
 - not-found.tsx
-- lib/research-portal.ts
+- research-catalog.ts
 - server.mjs
 - app/page.tsx
 - cosine_similarity_groups
@@ -92,19 +92,21 @@
 - API de leitura e avaliação
 - Portal de pesquisa musical
 - Fase comum de calibração — 15/11/2026
-- research-reliability.test.ts
+- PortalEvent
 - research-nine-reviewers.md
+- lib/research-portal.ts
+- D1Statement
 
 ## God Nodes (most connected - your core abstractions)
 1. `GallerySimilarityScorer` - 34 edges
-2. `PortalService` - 32 edges
+2. `PortalService` - 33 edges
 3. `ArtifactBundle` - 31 edges
 4. `scripts` - 20 edges
 5. `run_specifications()` - 17 edges
 6. `ArcFaceEmbedder` - 16 edges
 7. `FaceProfileModel` - 16 edges
-8. `compilerOptions` - 16 edges
-9. `PortalEvent` - 15 edges
+8. `PortalEvent` - 16 edges
+9. `compilerOptions` - 16 edges
 10. `FitSpec` - 14 edges
 
 ## Surprising Connections (you probably didn't know these)
@@ -122,7 +124,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (91 total, 30 thin omitted)
+## Communities (93 total, 30 thin omitted)
 
 ### Community 0 - "cloudflare-env.d.ts"
 Cohesion: 0.31
@@ -169,8 +171,8 @@ Cohesion: 0.07
 Nodes (27): @emnapi/core, @emnapi/runtime, eslint, eslint-config-next, devDependencies, @emnapi/core, @emnapi/runtime, eslint (+19 more)
 
 ### Community 11 - "portal.tsx"
-Cohesion: 0.10
-Nodes (28): metadata, Action, download(), downloadBlob(), marketNames, Mode, Reply, request() (+20 more)
+Cohesion: 0.12
+Nodes (25): metadata, Action, download(), downloadBlob(), marketNames, Mode, Reply, request() (+17 more)
 
 ### Community 12 - "Faixas comerciais do simulador"
 Cohesion: 0.40
@@ -232,9 +234,9 @@ Nodes (41): POST(), responseHeaders, runtime, POST(), responseHeaders, runtime, 
 Cohesion: 0.32
 Nodes (3): metadata, ErrorState(), ErrorStateProps
 
-### Community 29 - "lib/research-portal.ts"
-Cohesion: 0.11
-Nodes (20): worker, main(), composeResearchDataset(), HistoricalCampaign, ResearchAdditions, ResearchCandidate, ResearchCatalog, Top10Evidence (+12 more)
+### Community 29 - "research-catalog.ts"
+Cohesion: 0.29
+Nodes (8): composeResearchDataset(), HistoricalCampaign, ResearchAdditions, ResearchCandidate, ResearchCatalog, Top10Evidence, Recording, fixtures()
 
 ### Community 30 - "server.mjs"
 Cohesion: 0.33
@@ -293,16 +295,16 @@ Cohesion: 0.50
 Nodes (4): Análise planejada e limites, Coleta independente, Desenho definido antes da coleta, Método da rodada comum de validação — 15/11/2026
 
 ### Community 82 - "PortalService"
-Cohesion: 0.25
-Nodes (7): canonicalReviewerName(), hasAiExposure(), latest(), PortalService, publicEvent(), reflectionFor(), uniqueRecordings()
+Cohesion: 0.22
+Nodes (6): canonicalReviewerName(), EventStore, hasAiExposure(), latest(), PortalService, uniqueRecordings()
 
 ### Community 83 - "research-api.ts"
-Cohesion: 0.18
-Nodes (16): dynamic, GET(), POST, failure(), GET(), handleResearchRequest(), headers, POST() (+8 more)
+Cohesion: 0.29
+Nodes (9): dynamic, GET(), POST, failure(), GET(), handleResearchRequest(), headers, POST() (+1 more)
 
 ### Community 84 - "server/research-portal.ts"
-Cohesion: 0.16
-Nodes (7): EventStore, PortalError, D1Statement, databaseStore(), ResearchDatabase, localStore(), researchPortal()
+Cohesion: 0.14
+Nodes (14): worker, main(), PortalDataset, PortalError, PortalOptions, REVIEWER_NAMES, databaseStore(), ResearchDatabase (+6 more)
 
 ### Community 85 - "Piloto de avaliação musical — 12 gravações"
 Cohesion: 0.20
@@ -320,6 +322,14 @@ Nodes (3): Fronteiras e aceite, Percurso e linguagem visual, Portal de pesquisa 
 Cohesion: 0.50
 Nodes (4): Desenho e limites, Fase comum de calibração — 15/11/2026, Preservação e atribuições, Validação
 
+### Community 89 - "PortalEvent"
+Cohesion: 0.22
+Nodes (10): main(), comparisonCsv(), ComparisonExport, csvCell(), statusLabels, Dimension, Participation, PilotSelection (+2 more)
+
+### Community 91 - "lib/research-portal.ts"
+Cohesion: 0.14
+Nodes (11): blindRecording(), correctedAuthors(), nonempty(), PortalSnapshot, publicEvent(), reflectionFor(), reviewerOf(), REVIEWERS (+3 more)
+
 ## Knowledge Gaps
 - **283 isolated node(s):** `Cloudflare`, `GlobalProps`, `NodeJS`, `face-profile-ml`, `name` (+278 more)
   These have ≤1 connection - possible missing edges or undocumented components.
@@ -331,7 +341,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `GallerySimilarityScorer` connect `GallerySimilarityScorer` to `cli.py`, `container_api.py`?**
   _High betweenness centrality (0.025) - this node is a cross-community bridge._
 - **Why does `ArcFaceEmbedder` connect `cli.py` to `GallerySimilarityScorer`?**
-  _High betweenness centrality (0.022) - this node is a cross-community bridge._
+  _High betweenness centrality (0.021) - this node is a cross-community bridge._
 - **Why does `dependencies` connect `scripts` to `CostEstimator.tsx`?**
   _High betweenness centrality (0.019) - this node is a cross-community bridge._
 - **Are the 4 inferred relationships involving `GallerySimilarityScorer` (e.g. with `ImageScorer` and `ScoreCalibrator`) actually correct?**
