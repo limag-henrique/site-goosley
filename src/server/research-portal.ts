@@ -1,7 +1,7 @@
 import 'server-only';
 import { getCloudflareContext } from '@opennextjs/cloudflare';
 import { researchDataset as data } from './research-dataset';
-import pilot from '@/data/research-validation-selection.json';
+import pilot from '@/data/research-validation-nine.json';
 import snapshot from '@/data/research-snapshot.json';
 import { localStore } from './research-local-store';
 import { databaseStore, type ResearchDatabase } from './research-d1-store';

@@ -5,7 +5,7 @@ import nextWorker from './.open-next/worker.js';
 // @ts-ignore OpenNext generates these optional Durable Object exports.
 export { DOQueueHandler, DOShardedTagCache, BucketCachePurge } from './.open-next/worker.js';
 import { researchDataset as data } from './src/server/research-dataset';
-import selection from './src/data/research-validation-selection.json';
+import selection from './src/data/research-validation-nine.json';
 import snapshot from './src/data/research-snapshot.json';
 import { PortalError, PortalService, type PortalDataset } from './src/lib/research-portal';
 import { handleResearchRequest } from './src/lib/research-api';

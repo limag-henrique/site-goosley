@@ -10,14 +10,15 @@ async function read(params){
   const value=await response.json();requests++;return value;
 }
 for(let cycle=0;cycle<cycles;cycle++){
-  for(let reviewer=1;reviewer<=8;reviewer++){
+  const community=await read({mode:'community'});
+  assert.ok(Array.isArray(community.reviews),'Pareceres salvos precisam continuar disponíveis');
+  assert.ok(Array.isArray(community.state.reviewers)&&community.state.reviewers.length>0,'A lista de avaliadores precisa estar disponível');
+  for(const reviewer of community.state.reviewers){
     const list=await read({mode:'blind',reviewer:String(reviewer),pageSize:'100'});
     assert.ok(list.recordings.length>0,'O percurso precisa carregar músicas');
     const detail=await read({mode:'blind',reviewer:String(reviewer),id:list.recordings[0].id});
     assert.ok(detail.recording,'O detalhe precisa carregar a gravação');
     assert.equal('ai' in detail.recording,false,'A leitura cega não expõe escores da IA');
   }
-  const community=await read({mode:'community'});
-  assert.ok(Array.isArray(community.reviews),'Pareceres salvos precisam continuar disponíveis');
 }
 console.log(JSON.stringify({origin,cycles,requests,passed:true,writes:0}));

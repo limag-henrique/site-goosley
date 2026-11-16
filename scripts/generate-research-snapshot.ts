@@ -12,7 +12,7 @@ const corpus:PortalDataset=JSON.parse(original.toString('utf8'));
 const readOnly={read:async()=>[],append:async()=>{throw Error('Somente leitura');}};
 const historical=await new PortalService(corpus,readOnly).snapshot();
 if(historical.campaignFingerprint!==additions.historicalCampaignFingerprint)throw Error('Fingerprint histórico incompatível com a expansão.');
-const selection:PilotSelection=JSON.parse(await readFile('src/data/research-validation-selection.json','utf8'));
+const selection:PilotSelection=JSON.parse(await readFile('src/data/research-validation-nine.json','utf8'));
 const service=new PortalService(researchDataset,readOnly,selection,true);
 await writeFile('src/data/research-snapshot.json',JSON.stringify(await service.snapshot(),null,2)+'\n');
 console.log('Assinaturas do catálogo musical verificadas e geradas.');

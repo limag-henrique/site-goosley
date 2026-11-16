@@ -1,9 +1,9 @@
 import type { ComparisonExport } from './research-export';
 
-export type Reviewer = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8;
+export type Reviewer = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9;
 // Stable internal IDs preserve historical editing keys; display order is independent.
-export const REVIEWERS = [2,3,1,4,5,6,7,8] as const;
-export const REVIEWER_NAMES:Record<Reviewer,string> = {2:'Henrique Lima',3:'Miguel Offerman (Mosov)',1:'Grazi',4:'Gabriela',5:'Geovana',6:'Pedro Inácio',7:'Rafael Medeiros',8:'Elaine Vilela'};
+export const REVIEWERS = [2,3,1,4,5,6,7,8,9] as const;
+export const REVIEWER_NAMES:Record<Reviewer,string> = {2:'Henrique Lima',3:'Miguel Offerman (Mosov)',1:'Grazi',4:'Gabriela',5:'Geovana',6:'Pedro Inácio',7:'Rafael Medeiros',8:'Elaine Vilela',9:'Hugo'};
 export const IDENTITY_LABELS = {confirmed:'Música corresponde',uncertain:'Música corresponde parcialmente',mismatch:'Música não corresponde'};
 export interface Participation { reviewer:Reviewer; name:string; count:number; position:number; minimum:number }
 export function canonicalReviewerName(reviewer:Reviewer,name:string):string {
@@ -19,7 +19,7 @@ export interface EventStore { read():Promise<PortalEvent[]>; append(event:Portal
 export class PortalError extends Error { status:number; constructor(message:string,status=400){super(message);this.status=status;} }
 export const RUBRIC_VERSION='human-lyrics-review-v1';
 const statuses:ReviewStatus[]=['scored','missing-lyrics','doubt','abstain','identity-error'];
-function reviewerOf(value:unknown):Reviewer { const n=typeof value==='string'&&/^[1-8]$/.test(value)?Number(value):value;if(typeof n==='number'&&REVIEWERS.includes(n as Reviewer))return n as Reviewer;throw new PortalError('Selecione um avaliador disponível.'); }
+function reviewerOf(value:unknown):Reviewer { const n=typeof value==='string'&&/^[1-9]$/.test(value)?Number(value):value;if(typeof n==='number'&&REVIEWERS.includes(n as Reviewer))return n as Reviewer;throw new PortalError('Selecione um avaliador disponível.'); }
 function nonempty(value:unknown,label:string,max=6000):string {if(typeof value!=='string'||!value.trim()||value.length>max)throw new PortalError(`${label} é obrigatório (até ${max} caracteres).`);return value.trim();}
 function blindRecording(r:Recording){return {id:r.id,title:r.title,artist:r.artist,documentId:r.documentId,lyricsHash:r.lyricsHash,market:r.market,markets:r.markets,years:r.years,genre:r.genre,language:r.language,lyrics:r.lyrics};}
 function uniqueRecordings(recordings:Recording[]){return [...new Map(recordings.map(r=>[r.id,r])).values()];}
@@ -31,7 +31,7 @@ function reflectionFor(events:PortalEvent[],review:PortalEvent|undefined){if(!re
 
 export interface PortalSnapshot {campaignFingerprint:string;assignmentFingerprint:string}
 
-export interface PilotSelection {version:string; ranking:string; selection:string; reviewers?:number[]; initialBatchSize?:number; initialAssignedCounts?:Record<string,number>; validation?:{version:string;recordingIds:string[];blindUntilClosed:boolean;[key:string]:unknown}; previousSelectionFingerprints?:string[]; namedReviewers?:boolean; preservedSelectionFingerprints?:string[]; preservedReviewerIds?:Record<string,number[]>; recordings:{recordingId:string;market:string;rank:number;reviewer?:number;year?:number;annualChartRank?:number;streams?:number;chartDays?:number}[]}
+export interface PilotSelection {version:string; ranking:string; selection:string; reviewers?:number[]; initialBatchSize?:number; initialAssignedCounts?:Record<string,number>; validation?:{version:string;recordingIds:string[];blindUntilClosed:boolean;preservedSelectionFingerprints?:string[];[key:string]:unknown}; previousSelectionFingerprints?:string[]; namedReviewers?:boolean; preservedSelectionFingerprints?:string[]; preservedReviewerIds?:Record<string,number[]>; recordings:{recordingId:string;market:string;rank:number;reviewer?:number;year?:number;annualChartRank?:number;streams?:number;chartDays?:number}[]}
 
 /** Server-only service. Optional per-recording disclosure is recorded after a saved judgment. */
 export class PortalService {
@@ -43,7 +43,7 @@ export class PortalService {
   constructor(dataset:PortalDataset,store:EventStore,pilot?:PilotSelection,secureWrites=false,prepared?:PortalSnapshot){this.dataset=dataset;this.store=store;this.pilot=pilot;this.secureWrites=secureWrites;this.prepared=prepared;
     this.recordingsById=new Map(dataset.recordings.map(r=>[r.id,r]));
     this.selectionById=new Map();for(const item of pilot?.recordings??[])if(!this.selectionById.has(item.recordingId))this.selectionById.set(item.recordingId,item);
-    if(pilot?.reviewers&&(![5,7,8].includes(pilot.reviewers.length)||new Set(pilot.reviewers).size!==pilot.reviewers.length||pilot.reviewers.some(r=>!REVIEWERS.includes(r as Reviewer))||!Number.isInteger(pilot.initialBatchSize)||pilot.initialBatchSize!==20||pilot.recordings.some(r=>!pilot.reviewers!.includes(r.reviewer!))||pilot.reviewers.some(reviewer=>pilot.recordings.filter(r=>r.reviewer===reviewer).length<20)))throw new PortalError('Configuração dos avaliadores inválida.',503);
+    if(pilot?.reviewers&&(![5,7,8,9].includes(pilot.reviewers.length)||new Set(pilot.reviewers).size!==pilot.reviewers.length||pilot.reviewers.some(r=>!REVIEWERS.includes(r as Reviewer))||!Number.isInteger(pilot.initialBatchSize)||pilot.initialBatchSize!==20||pilot.recordings.some(r=>!pilot.reviewers!.includes(r.reviewer!))||pilot.reviewers.some(reviewer=>pilot.recordings.filter(r=>r.reviewer===reviewer).length<20)))throw new PortalError('Configuração dos avaliadores inválida.',503);
     if(pilot&&(new Set(pilot.recordings.map(r=>pilot.reviewers?`${r.reviewer}:${r.recordingId}`:r.recordingId)).size!==pilot.recordings.length||pilot.recordings.some(r=>!this.recordingsById.get(r.recordingId)?.markets.includes(r.market))))throw new PortalError('Seleção piloto inválida.',503);
   }
   private async events(){
@@ -110,7 +110,7 @@ export class PortalService {
   }
   async snapshot():Promise<PortalSnapshot>{return {campaignFingerprint:await this.fingerprint([]),assignmentFingerprint:await this.assignmentFingerprint([])};}
   private state(events:PortalEvent[],reviewer?:Reviewer){
-    const closed=this.reviewers().filter(r=>events.some(e=>e.action==='close'&&e.reviewer===r&&(!this.pilot?.reviewers||(!!e.assignmentFingerprint&&(!this.pilot.previousSelectionFingerprints?.includes(e.assignmentFingerprint)||(!this.pilot.validation&&!!this.pilot.preservedSelectionFingerprints?.includes(e.assignmentFingerprint)))))));
+    const closed=this.reviewers().filter(r=>events.some(e=>e.action==='close'&&e.reviewer===r&&(!this.pilot?.reviewers||(!!e.assignmentFingerprint&&(!this.pilot.previousSelectionFingerprints?.includes(e.assignmentFingerprint)||((!this.pilot.validation&&!!this.pilot.preservedSelectionFingerprints?.includes(e.assignmentFingerprint))||!!this.pilot.validation?.preservedSelectionFingerprints?.includes(e.assignmentFingerprint)))))));
     const assigned=this.assigned(reviewer,events).length;
     return {closedReviewers:closed,closed:closed.length===this.reviewers().length,validationBlind:!!this.pilot?.validation?.blindUntilClosed&&closed.length!==this.reviewers().length,reviewers:this.reviewers(),assigned,available:this.pool(reviewer).length,canLoadMore:!!reviewer&&!closed.includes(reviewer)&&assigned<this.pool(reviewer).length,pilot:this.pilot?.reviewers?{version:this.pilot.version,ranking:this.pilot.ranking,selection:this.pilot.selection}:this.pilot??null,rubricVersion:this.rubricVersion()};
   }
@@ -130,7 +130,7 @@ export class PortalService {
     if(mode==='community'){
       const id=params.get('id');
       const reviews=this.reviewers().flatMap(reviewer=>[...latest(events,reviewer).values()]).filter(e=>(!id||e.recordingId===id)&&(!state.validationBlind||!this.pilot?.validation?.recordingIds.includes(e.recordingId!))).map(e=>({...e,ownerKeyHash:undefined,reflectionEvent:reflectionFor(events,e),aiExposed:!!e.aiExposed||events.some(x=>x.action==='reveal'&&x.reviewer===e.reviewer&&x.recordingId===e.recordingId&&x.at<=e.at)}));
-      return {state,ranking:state.validationBlind?[]:this.participation(events),dimensions:this.dataset.dimensions,reviews,recordings:this.dataset.recordings.filter(r=>reviews.some(e=>e.recordingId===r.id)).map(r=>({...blindRecording(r),lyrics:undefined})),notice:'Pareceres compartilhados após salvar. Nomes declarados, justificativas e escores são visíveis a quem acessar esta página.'};
+      return {state,ranking:this.participation(events),dimensions:this.dataset.dimensions,reviews,recordings:this.dataset.recordings.filter(r=>reviews.some(e=>e.recordingId===r.id)).map(r=>({...blindRecording(r),lyrics:undefined})),notice:'Pareceres compartilhados após salvar. Nomes declarados, justificativas e escores são visíveis a quem acessar esta página.'};
     }
     if(mode==='review-export'){
       const reviewer=this.reviewer(params.get('reviewer'));
