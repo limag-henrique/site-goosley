@@ -16,6 +16,8 @@ COUNT = 14573
 CSV_SHA256 = "19662d98c54d854df4784431cea444648fe89feb98aa5aca051cfaed1f693584"
 ROUND = "research-qwen-v2"
 PER_BAND = 5
+FIRST_CAMPAIGN = "d3592a7215ef72f5412e3df7a6216c0d3137f11efe04397509e94dc264f49b3e"
+FIRST_ASSIGNMENT = "b311e9c00e5157c2362ea271e0bbd4e448b30483e15f7811253f69247ca29f33"
 
 
 def sha256(data):
@@ -106,67 +108,84 @@ def materialize(root, approved_csv, private):
 
         for band in bands.values():
             band.sort(key=lambda entry: (-entry[0], -entry[1], entry[2]))
-        chosen = {score: [] for score in bands}
+        batches = []
         seen_hashes = set()
         required = PER_BAND * len(reviewers)
-        for score in (0, 1, 2, 3):
-            for entry in bands[score]:
-                digest = entry[3]
-                if entry[2].removeprefix("SPOTIFY:") in previous_ids or digest in seen_hashes:
-                    continue
-                text = resolve_text(entry[6], staging, stack)
-                if not text or sha256(text.encode("utf-8")) != digest:
-                    continue
-                seen_hashes.add(digest)
-                chosen[score].append((*entry, text))
-                if len(chosen[score]) == required:
-                    break
-            if len(chosen[score]) != required:
-                raise ValueError(f"Faixas insuficientes com letra íntegra na faixa de notas {score}")
+        for _ in range(2):
+            chosen = {score: [] for score in bands}
+            for score in (0, 1, 2, 3):
+                for entry in bands[score]:
+                    digest = entry[3]
+                    if entry[2].removeprefix("SPOTIFY:") in previous_ids or digest in seen_hashes:
+                        continue
+                    text = resolve_text(entry[6], staging, stack)
+                    if not text or sha256(text.encode("utf-8")) != digest:
+                        continue
+                    seen_hashes.add(digest)
+                    chosen[score].append((*entry, text))
+                    if len(chosen[score]) == required:
+                        break
+                if len(chosen[score]) != required:
+                    raise ValueError(f"Faixas insuficientes com letra íntegra na faixa de notas {score}")
+            batches.append(chosen)
 
     recordings, assignments, lyrics = [], [], {}
-    for index, reviewer in enumerate(reviewers):
-        queue = []
-        for offset in range(PER_BAND):
-            for score in (3, 0, 2, 1):
-                _, _, song, digest, profile, metadata, _, response, scores, text = chosen[score][index + offset * len(reviewers)]
-                title, artist = metadata.get("title"), metadata.get("artist")
-                if not title or not artist:
-                    raise ValueError(f"Metadados ausentes para {song}")
-                charts = metadata.get("chart_bindings") or [metadata]
-                countries = sorted({row["country_code"] for row in charts if row.get("country_code")})
-                years = sorted({row["year"] for row in charts if type(row.get("year")) is int})
-                market = (countries or ["GLOBAL"])[0]
-                document = f"{ROUND}:{song}:{digest}"
-                recording_id = f"{ROUND}:{song}"
-                recordings.append({
-                    "id": recording_id, "title": title, "artist": artist, "documentId": document,
-                    "lyricsHash": digest, "market": market, "markets": countries or [market],
-                    "years": years, "genre": None, "language": None, "lyrics": None, "lyricAvailable": True,
-                    "ai": scores,
-                    "provenance": {
-                        "native_recording_id": song, "model_id": profiles[profile]["model_id"],
-                        "profile_id": profile, "request_id": response["request_id"],
-                        "prompt_version": DEFINITION["version"], "text_sha256": digest,
-                        "edition_match": "pending_reviewer_verification",
-                        "justifications": {topic: response["topics"][topic]["justification"] for topic in TOPICS},
-                    },
-                })
-                queue.append({"recordingId": recording_id, "reviewer": reviewer, "market": market})
-                lyrics[document] = text
-        queue.sort(key=lambda item: sha256(f"{reviewer}:{item['recordingId']}".encode("utf-8")))
-        assignments.extend({**item, "rank": rank} for rank, item in enumerate(queue, start=1))
+    batch_size = PER_BAND * 4
+    for batch_index, chosen in enumerate(batches):
+        for index, reviewer in enumerate(reviewers):
+            queue = []
+            for offset in range(PER_BAND):
+                for score in (3, 0, 2, 1):
+                    _, _, song, digest, profile, metadata, _, response, scores, text = chosen[score][index + offset * len(reviewers)]
+                    title, artist = metadata.get("title"), metadata.get("artist")
+                    if not title or not artist:
+                        raise ValueError(f"Metadados ausentes para {song}")
+                    charts = metadata.get("chart_bindings") or [metadata]
+                    countries = sorted({row["country_code"] for row in charts if row.get("country_code")})
+                    years = sorted({row["year"] for row in charts if type(row.get("year")) is int})
+                    market = (countries or ["GLOBAL"])[0]
+                    document = f"{ROUND}:{song}:{digest}"
+                    recording_id = f"{ROUND}:{song}"
+                    recordings.append({
+                        "id": recording_id, "title": title, "artist": artist, "documentId": document,
+                        "lyricsHash": digest, "market": market, "markets": countries or [market],
+                        "years": years, "genre": None, "language": None, "lyrics": None, "lyricAvailable": True,
+                        "ai": scores,
+                        "provenance": {
+                            "native_recording_id": song, "model_id": profiles[profile]["model_id"],
+                            "profile_id": profile, "request_id": response["request_id"],
+                            "prompt_version": DEFINITION["version"], "text_sha256": digest,
+                            "edition_match": "pending_reviewer_verification",
+                            "justifications": {topic: response["topics"][topic]["justification"] for topic in TOPICS},
+                        },
+                    })
+                    queue.append({"recordingId": recording_id, "reviewer": reviewer, "market": market})
+                    lyrics[document] = text
+            queue.sort(key=lambda item: sha256(f"{reviewer}:{item['recordingId']}".encode("utf-8")))
+            assignments.extend({**item, "rank": rank} for rank, item in enumerate(queue, start=batch_index * batch_size + 1))
+
+    original_count = batch_size * len(reviewers)
+    original_ids = [item["id"] for item in recordings[:original_count]]
+    previous_manifest = json.loads((SITE / "src/data/research-qwen-round.json").read_bytes())
+    if (previous_manifest["dataset"]["recordings"][:original_count] != recordings[:original_count] or
+            previous_manifest["selection"]["recordings"][:original_count] != assignments[:original_count]):
+        raise ValueError("As gravações ou a ordem inicial da rodada publicada mudaram.")
 
     bundle = {
+        "originalRecordingCount": original_count,
         "selection": {
             "version": ROUND, "ranking": "Estratos da maior nota Qwen (0 a 3)",
-            "selection": "Cinco faixas por estrato para cada participante", "reviewers": reviewers,
-            "initialBatchSize": PER_BAND * 4, "namedReviewers": True, "recordings": assignments,
+            "selection": "Dez faixas por estrato para cada participante", "reviewers": reviewers,
+            "initialBatchSize": batch_size,
+            "initialAssignedCounts": {str(reviewer): batch_size * 2 for reviewer in reviewers},
+            "previousSelectionFingerprints": [FIRST_ASSIGNMENT],
+            "preservedReviewerIds": {FIRST_ASSIGNMENT: reviewers}, "namedReviewers": True, "recordings": assignments,
             "validation": {"version": ROUND, "recordingIds": [item["id"] for item in recordings],
                            "blindUntilClosed": True},
         },
         "dataset": {
             "recordings": recordings, "annual": [], "sources": [],
+            "historicalCampaigns": [{"fingerprint": FIRST_CAMPAIGN, "recordingIds": original_ids}],
             "dimensions": [{"code": topic, "label": rubric["label"], "definition": rubric["definition"]}
                            for topic, rubric in RUBRIC["topics"].items()],
             "methodology": {"rubricVersion": RUBRIC["version"], "promptVersion": DEFINITION["version"],
@@ -185,11 +204,12 @@ def materialize(root, approved_csv, private):
     # Only metadata go into the Worker bundle. The SQL and local texts stay private.
     write_json(private / "lyrics.json", lyrics)
     sql = []
-    for recording in recordings:
+    for index, recording in enumerate(recordings):
+        table = "research_qwen_lyrics" if index < original_count else "research_qwen_extra_lyrics"
         document, digest = recording["documentId"], recording["lyricsHash"]
         values = ", ".join(map(sql_text, (document, digest, lyrics[document])))
         sql.append(
-            "INSERT INTO research_qwen_lyrics (document_id, lyrics_hash, text) "
+            f"INSERT INTO {table} (document_id, lyrics_hash, text) "
             f"VALUES ({values}) ON CONFLICT (document_id, lyrics_hash) DO UPDATE SET text=excluded.text;"
         )
     write_text(private / "lyrics.sql", "\n".join(sql) + "\n")

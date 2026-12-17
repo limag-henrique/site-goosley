@@ -57635,9 +57635,9 @@
     "semantic_hash": ""
   },
   "src/app/pesquisa-musical/portal.tsx": {
-    "mtime": 1797469805.225241,
-    "seen": 1797469897.4457915,
-    "ast_hash": "c16f6a36cf80b1cc49de038bdee879e1",
+    "mtime": 1797503412.4531653,
+    "seen": 1797503553.8137097,
+    "ast_hash": "c42e173d301690e84cb0579374675b45",
     "semantic_hash": ""
   },
   "src/data/research-portal.json": {
@@ -57868,9 +57868,9 @@
     "semantic_hash": ""
   },
   "src/server/research-d1-store.ts": {
-    "mtime": 1797469547.9825857,
-    "seen": 1797469897.4670835,
-    "ast_hash": "eea3b5d2a5f100df27ed9442844a9cbd",
+    "mtime": 1797503412.4341452,
+    "seen": 1797503553.83394,
+    "ast_hash": "d13ba2d9d3e9697c69e731617dfce8e6",
     "semantic_hash": ""
   },
   "src/server/research-dataset.ts": {
@@ -58024,9 +58024,9 @@
     "semantic_hash": ""
   },
   "docs/research-portal-operations.md": {
-    "mtime": 1797472106.1953106,
-    "seen": 1797472230.9895346,
-    "ast_hash": "5579d0f64b0fbd5b7d4387fb6948d69e",
+    "mtime": 1797503468.4927275,
+    "seen": 1797503553.8490121,
+    "ast_hash": "c2e1815c80fbc109aa86be6c33711cfe",
     "semantic_hash": ""
   },
   "docs/research-portal.md": {
@@ -58084,27 +58084,27 @@
     "semantic_hash": ""
   },
   "scripts/import-research-qwen-round.py": {
-    "mtime": 1797469805.1978235,
-    "seen": 1797469897.4300942,
-    "ast_hash": "090643e8bea9f40552bb67484350bce8",
+    "mtime": 1797503412.424757,
+    "seen": 1797503553.7990646,
+    "ast_hash": "e89172b31d8a4a0531fdf971b48cccab",
     "semantic_hash": ""
   },
   "src/data/research-qwen-round.json": {
     "mtime": 1797469812.9725876,
     "seen": 1797469897.4543724,
-    "ast_hash": "1eef9fe777078795de4522f6f0ddad6a",
+    "ast_hash": "",
     "semantic_hash": ""
   },
   "src/server/research-qwen-round.ts": {
-    "mtime": 1797469689.0893111,
-    "seen": 1797469897.4680297,
-    "ast_hash": "05c2ac1b862a295544ddd949fa2cff3e",
+    "mtime": 1797503412.4341452,
+    "seen": 1797503553.8359416,
+    "ast_hash": "3ae4309d3b62b64556bcc675cb80ced4",
     "semantic_hash": ""
   },
   ".github/workflows/deploy-qwen.yml": {
-    "mtime": 1797472105.9205208,
-    "seen": 1797472230.9142988,
-    "ast_hash": "f77bd4ac85c961a0c2e6a3a7cd2a7ddf",
+    "mtime": 1797503412.4669,
+    "seen": 1797503553.7807662,
+    "ast_hash": "0569b91e862d27b644f09030d06aac42",
     "semantic_hash": ""
   },
   "scripts/build-worker.mjs": {
@@ -58114,9 +58114,9 @@
     "semantic_hash": ""
   },
   "scripts/research-qwen-d1.mjs": {
-    "mtime": 1797472495.8305416,
-    "seen": 1797472589.8952591,
-    "ast_hash": "6a8740b2bea8a95f7ef912cd00d5eda7",
+    "mtime": 1797503412.432141,
+    "seen": 1797503553.8000655,
+    "ast_hash": "0c513d71079b9767b7da5a2de7dee4a4",
     "semantic_hash": ""
   },
   "criminalidadefacial-service/worker/package-lock.json": {

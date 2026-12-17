@@ -12,7 +12,7 @@ export async function verifiedLyrics(value:string|undefined, hash:string):Promis
 
 export function databaseStore(db:ResearchDatabase, round?:'qwen-v2'):EventStore {
   const events=round?'research_qwen_events':'research_portal_events';
-  const lyrics=round?'research_qwen_lyrics':'research_portal_lyrics';
+  const lyrics=round?'research_qwen_all_lyrics':'research_portal_lyrics';
   const authorization=round?'':" AND rights_status = 'RESEARCH_AUTHORIZED'";
   return {
     async read(){

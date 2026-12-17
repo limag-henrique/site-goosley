@@ -146,7 +146,7 @@ Antes de publicar, conferir o D1 real: nesta sessão não havia credencial Cloud
 
 ## Rodada Qwen · versão 2
 
-A coordenação aprovou as 14.573 classificações do snapshot fixado por SHA-256 no importador. Ele confere ID da faixa, hash atual da letra, perfil, ID da requisição e os 26 escores persistidos. As 180 letras selecionadas foram recuperadas e conferidas byte a byte. O hash demonstra qual versão do texto está vinculada à classificação. A confirmação de que o texto corresponde à edição da gravação é coletada no parecer humano.
+A coordenação aprovou as 14.573 classificações do snapshot fixado por SHA-256 no importador. Ele confere ID da faixa, hash atual da letra, perfil, ID da requisição e os 26 escores persistidos. As 360 letras selecionadas foram recuperadas e conferidas byte a byte. O hash demonstra qual versão do texto está vinculada à classificação. A confirmação de que o texto corresponde à edição da gravação é coletada no parecer humano.
 
 ```powershell
 & 'D:/Repositórios/PromiscuidadeMusical/.venv/Scripts/python.exe' scripts/import-research-qwen-round.py 'D:/Repositórios/PromiscuidadeMusical'
@@ -154,9 +154,9 @@ A coordenação aprovou as 14.573 classificações do snapshot fixado por SHA-25
 
 O importador grava o manifesto e os escores em `src/data/research-qwen-round.json`. O índice das 14.573 aprovações e os arquivos privados de letras permanecem em `.research-portal-local/qwen-v2/`. Se a exportação de origem tiver avançado, use `--approved-csv` com a cópia exata da exportação aprovada. O importador recusa versões de CSV com outro hash.
 
-Os nove participantes recebem 20 faixas exclusivas cada, sendo cinco por estrato de maior nota da faixa (0, 1, 2 e 3). O estrato zero exige zero nos 26 critérios. Em cada estrato, selecionam-se as faixas com maior frequência da nota máxima e, em seguida, maior soma de notas. A seleção exclui as faixas da fila ativa anterior e letras com hash já selecionado. As faixas são ordenadas por hash da atribuição para evitar que a posição revele o estrato aos avaliadores.
+Os nove participantes recebem 40 faixas exclusivas cada, em dois lotes de 20. Cada lote tem cinco faixas por estrato de maior nota da faixa (0, 1, 2 e 3). O estrato zero exige zero nos 26 critérios. Em cada estrato, selecionam-se as faixas com maior frequência da nota máxima e, em seguida, maior soma de notas. A seleção exclui as faixas da fila ativa anterior e letras com hash já selecionado. As faixas são ordenadas por hash da atribuição para evitar que a posição revele o estrato aos avaliadores.
 
-O portal mantém o formato de avaliação existente. A comunidade mostra as contagens da v1 e da rodada Qwen, cuja soma indica a ordem de participação para o artigo. A comparação com a Qwen, os pareceres comunitários e os downloads são liberados ao encerrar todas as filas. O JSON traz a última versão de cada parecer, as versões anteriores também comparadas e o histórico de pareceres e ponderações. O CSV traz todas as versões com escores, diferenças, vínculo com a letra, ID da requisição e a resposta sobre correspondência.
+As primeiras 20 posições e os pareceres anteriores foram preservados. A segunda lista reabre o percurso de quem já encerrou o primeiro lote. O portal mantém o formato de avaliação existente. A comunidade mostra as contagens da v1 e da rodada Qwen, cuja soma indica a ordem de participação para o artigo. A comparação com a Qwen, os pareceres comunitários e os downloads são liberados ao encerrar todas as filas. O JSON traz a última versão de cada parecer, as versões anteriores também comparadas e o histórico de pareceres e ponderações. O CSV traz todas as versões com escores, diferenças, vínculo com a letra, ID da requisição e a resposta sobre correspondência.
 
 ### Registro metodológico para o artigo
 
@@ -172,7 +172,7 @@ Com o Wrangler autenticado e o lote privado já gerado nesta estação, execute 
 npm run qwen:import -- --remote
 ```
 
-O importador confere as letras contra o manifesto, prepara o esquema e carrega as 180 letras. Ao fim, relê cada texto do D1 e confirma o SHA-256. A opção `--local` executa a mesma conferência no D1 local. A publicação via `npm run deploy` repete a conferência remota antes de enviar o Worker.
+O importador confere as letras contra o manifesto, prepara o esquema e carrega as 360 letras. Ao fim, relê cada texto do D1 e confirma o SHA-256. A opção `--local` executa a mesma conferência no D1 local. A publicação via `npm run deploy` repete a conferência remota antes de enviar o Worker.
 
 Para publicar pelo GitHub, configure `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` nos segredos do repositório. O workflow **Publicar rodada Qwen** é manual, roda na `main` e verifica a fila no domínio público após o deploy. As letras são carregadas a partir da estação que tem o lote privado. O workflow acessa o lote pelo D1 já carregado.
 

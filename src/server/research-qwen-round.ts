@@ -13,7 +13,7 @@ export function qwenRound(store:EventStore):PortalService {
 
 export async function qwenDatabaseRound(db:ResearchDatabase):Promise<PortalService> {
   try {
-    const {results:[{count}]}=await db.prepare('SELECT COUNT(*) AS count FROM research_qwen_lyrics').all<{count:number}>();
+    const {results:[{count}]}=await db.prepare('SELECT COUNT(*) AS count FROM research_qwen_all_lyrics').all<{count:number}>();
     if(count!==round.dataset.recordings.length)throw new Error('Lote incompleto');
     await db.prepare('SELECT id FROM research_qwen_events LIMIT 1').all();
   } catch {

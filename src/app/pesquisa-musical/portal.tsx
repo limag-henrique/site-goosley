@@ -191,7 +191,7 @@ export default function ResearchPortal() {
         <div className="identity-fields">
           <label>Avaliador<select aria-label="Avaliador" value={reviewer} disabled={!!busy} onChange={e=>{if(leave()){clearSelection();setData(null);setReviewer(Number(e.target.value) as Reviewer);try{localStorage.setItem('research-reviewer',e.target.value);}catch{}}}}>{REVIEWERS.map(id=><option key={id} value={id}>{REVIEWER_NAMES[id]}</option>)}</select></label>
         </div>
-        <p className="muted">Esta rodada inclui as mesmas 20 músicas para todos, em ordens diferentes, além das músicas anteriores preservadas. Selecione apenas seu nome, sem senha ou chave, e registre sua interpretação sem consultar respostas de outros participantes.</p>
+        <p className="muted">Cada participante tem 40 músicas em seu percurso. Selecione apenas seu nome, sem senha ou chave, e registre sua interpretação sem consultar respostas de outros participantes.</p>
         <details><summary>Cópias dos pareceres e encerramento</summary>
           <p>O acesso é livre. Selecione seu nome para avaliar. Os pareceres são enviados ao servidor; rascunhos ainda não enviados ficam apenas neste navegador.</p>
           <div className="actions"><button disabled={!!busy||dirty||data?.state.validationBlind} onClick={exportReviews}>Baixar pareceres e ponderações</button><button disabled={!!busy||dirty||data?.state.validationBlind||!data?.completed} onClick={()=>exportComparison('csv',true)}>Baixar minha comparação com IA (CSV)</button></div>

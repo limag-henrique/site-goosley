@@ -31,10 +31,10 @@ jobs:
       - name: Conferir rodada ativa
         run: |
           node --input-type=module <<'JS'
-          const response = await fetch('https://goosley.com.br/api/pesquisa-musical?mode=blind&reviewer=2');
+          const response = await fetch('https://goosley.com.br/api/pesquisa-musical?mode=blind&reviewer=2&pageSize=40');
           if (!response.ok) throw new Error(`A API retornou HTTP ${response.status}`);
           const data = await response.json();
-          if (data.state?.pilot?.version !== 'research-qwen-v2' || data.recordings?.length !== 20) {
+          if (data.state?.pilot?.version !== 'research-qwen-v2' || data.state?.assigned !== 40 || data.recordings?.length !== 40) {
             throw new Error('A API ainda não está servindo a fila esperada da rodada Qwen.');
           }
           JS
