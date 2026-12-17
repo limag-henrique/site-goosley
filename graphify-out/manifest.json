@@ -198,9 +198,9 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1797468884.9137194,
-    "seen": 1797469169.2705011,
-    "ast_hash": "872c36957c773524cc5b710224a7b809",
+    "mtime": 1797472043.5618467,
+    "seen": 1797472230.9336152,
+    "ast_hash": "2149ab86c15c6258e17d46693e5f92e4",
     "semantic_hash": ""
   },
   "postcss.config.mjs": {
@@ -534,9 +534,9 @@
     "semantic_hash": ""
   },
   "scripts/generate-people-data.mjs": {
-    "mtime": 1790692628.1986015,
-    "seen": 1797469169.2705011,
-    "ast_hash": "6889b1915ffcca0892699e02e0785d61",
+    "mtime": 1797472367.3052661,
+    "seen": 1797472449.8944676,
+    "ast_hash": "6fcf90ca8fb719a525e3a0a9f9dfe789",
     "semantic_hash": ""
   },
   "src/app/api/criminalidadefacial/profile/challenge/route.ts": {
@@ -642,8 +642,8 @@
     "semantic_hash": ""
   },
   "src/server/criminalidadefacial/pessoas.generated.ts": {
-    "mtime": 1797469854.3468528,
-    "seen": 1797469897.4662528,
+    "mtime": 1797472348.7388656,
+    "seen": 1797472449.9274297,
     "ast_hash": "934aabe54099c9227c6e0433aed513a0",
     "semantic_hash": ""
   },
@@ -57820,9 +57820,9 @@
     "semantic_hash": ""
   },
   "scripts/generate-research-snapshot.ts": {
-    "mtime": 1797468884.9165015,
-    "seen": 1797469169.2705011,
-    "ast_hash": "abe00c5083d2bfa5e2d70ace87f418f5",
+    "mtime": 1797472367.3052661,
+    "seen": 1797472449.8944676,
+    "ast_hash": "abec93b2fe466d096dd0920c43162eab",
     "semantic_hash": ""
   },
   "scripts/prepare-research-top10.py": {
@@ -57844,9 +57844,9 @@
     "semantic_hash": ""
   },
   "src/data/research-snapshot.json": {
-    "mtime": 1797469855.576962,
-    "seen": 1797469897.4567697,
-    "ast_hash": "4abc68e495e5666210b556d7895b5453",
+    "mtime": 1797472367.5460055,
+    "seen": 1797472449.920493,
+    "ast_hash": "7bbcf2fac1df7a8701dbb808dbbc6ed2",
     "semantic_hash": ""
   },
   "src/lib/research-api.ts": {
@@ -58024,9 +58024,9 @@
     "semantic_hash": ""
   },
   "docs/research-portal-operations.md": {
-    "mtime": 1797469805.2843206,
-    "seen": 1797469897.483474,
-    "ast_hash": "fcbb60e2abf81ba10b5ddd3fef68a75c",
+    "mtime": 1797472106.1953106,
+    "seen": 1797472230.9895346,
+    "ast_hash": "5579d0f64b0fbd5b7d4387fb6948d69e",
     "semantic_hash": ""
   },
   "docs/research-portal.md": {
@@ -58099,6 +58099,24 @@
     "mtime": 1797469689.0893111,
     "seen": 1797469897.4680297,
     "ast_hash": "05c2ac1b862a295544ddd949fa2cff3e",
+    "semantic_hash": ""
+  },
+  ".github/workflows/deploy-qwen.yml": {
+    "mtime": 1797472105.9205208,
+    "seen": 1797472230.9142988,
+    "ast_hash": "f77bd4ac85c961a0c2e6a3a7cd2a7ddf",
+    "semantic_hash": ""
+  },
+  "scripts/build-worker.mjs": {
+    "mtime": 1797471992.6995184,
+    "seen": 1797472230.9336152,
+    "ast_hash": "21210702236a62ae8aefcd8d1a0620b3",
+    "semantic_hash": ""
+  },
+  "scripts/research-qwen-d1.mjs": {
+    "mtime": 1797472495.8305416,
+    "seen": 1797472589.8952591,
+    "ast_hash": "6a8740b2bea8a95f7ef912cd00d5eda7",
     "semantic_hash": ""
   },
   "criminalidadefacial-service/worker/package-lock.json": {

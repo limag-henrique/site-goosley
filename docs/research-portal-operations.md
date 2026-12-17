@@ -162,11 +162,18 @@ O portal mantém o formato de avaliação existente. A comunidade mostra as cont
 
 A rodada 2 usa Qwen3.5-4B em llama.cpp local, com a rubrica de 26 tópicos e amostragem intencional de extremos e notas intermediárias. Reportar os resultados por estrato e condição de correspondência da gravação. A proporção de concordância desta amostra descreve as faixas selecionadas. Na comparação direta com a rodada Vertex, cruzar o ID nativo, o SHA-256 da letra e os critérios equivalentes. O arquivo da v1 identifica a letra exibida aos avaliadores. A extensão exata da entrada original do Gemini não foi comprovada.
 
-### Ativação no D1
+### Ativação no D1 e publicação
 
-Carregue primeiro o esquema e os textos privados do novo lote. Após o deploy confirme o teste de leitura e a contagem de 180 letras. Os eventos da rodada Qwen ficam em tabelas próprias. Confira os registros de produção da v1 com o arquivo já baixado antes de removê-los do D1.
+O build do Worker usa `npm run build`. No Windows, o script de build passa um filtro explícito às cópias recursivas do Node usadas pelo OpenNext, pois a chamada sem filtro podia retornar sem copiar os arquivos. O mesmo comando está configurado no Wrangler.
+
+Com o Wrangler autenticado e o lote privado já gerado nesta estação, execute uma vez:
 
 ```powershell
-npx wrangler d1 execute goosley-prod --remote --file scripts/research-qwen-schema.sql
-npx wrangler d1 execute goosley-prod --remote --file .research-portal-local/qwen-v2/lyrics.sql
+npm run qwen:import -- --remote
 ```
+
+O importador confere as letras contra o manifesto, prepara o esquema e carrega as 180 letras. Ao fim, relê cada texto do D1 e confirma o SHA-256. A opção `--local` executa a mesma conferência no D1 local. A publicação via `npm run deploy` repete a conferência remota antes de enviar o Worker.
+
+Para publicar pelo GitHub, configure `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` nos segredos do repositório. O workflow **Publicar rodada Qwen** é manual, roda na `main` e verifica a fila no domínio público após o deploy. As letras são carregadas a partir da estação que tem o lote privado. O workflow acessa o lote pelo D1 já carregado.
+
+Os pareceres Qwen usam tabelas próprias. Antes de remover os dados da v1 do D1, confira os registros de produção com o arquivo histórico já baixado.

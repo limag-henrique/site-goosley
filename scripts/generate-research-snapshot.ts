@@ -14,7 +14,13 @@ const historical=await new PortalService(corpus,readOnly).snapshot();
 if(historical.campaignFingerprint!==additions.historicalCampaignFingerprint)throw Error('Fingerprint histórico incompatível com a expansão.');
 const selection:PilotSelection=JSON.parse(await readFile('src/data/research-validation-nine.json','utf8'));
 const service=new PortalService(researchDataset,readOnly,selection,true);
-await writeFile('src/data/research-snapshot.json',JSON.stringify(await service.snapshot(),null,2)+'\n');
+const target='src/data/research-snapshot.json';
+const content=JSON.stringify(await service.snapshot(),null,2)+'\n';
+const previous=await readFile(target,'utf8').catch((error:NodeJS.ErrnoException)=>{
+  if(error.code==='ENOENT')return '';
+  throw error;
+});
+if(previous.replaceAll('\r\n','\n')!==content)await writeFile(target,content);
 console.log('Assinaturas do catálogo musical verificadas e geradas.');
 
 }

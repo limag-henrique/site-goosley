@@ -30,5 +30,11 @@ const records = source.split(/\r?\n/u).filter((line) => line.trim()).map(parseLi
 const output = `/* Arquivo gerado por scripts/generate-people-data.mjs. Não edite manualmente. */\n` +
   `export const GENERATED_PEOPLE = ${JSON.stringify(records, null, 2)} as const;\n`;
 
-await writeFile(targetPath, output, "utf8");
+const previous = await readFile(targetPath, "utf8").catch((error) => {
+  if (error.code === "ENOENT") return "";
+  throw error;
+});
+if (previous.replaceAll("\r\n", "\n") !== output) {
+  await writeFile(targetPath, output, "utf8");
+}
 console.log(`Gerados ${records.length} perfis fictícios em ${targetPath}.`);
