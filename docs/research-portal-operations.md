@@ -144,18 +144,29 @@ Antes de publicar, conferir o D1 real: nesta sessão não havia credencial Cloud
 - ESLint dos arquivos alterados encontra os mesmos quatro erros `react-hooks/set-state-in-effect` presentes no `portal.tsx` do HEAD; comparação com o arquivo original confirmou a preexistência. Demais arquivos alterados sem novos erros.
 - `graphify update .` foi tentado, mas o executável não está instalado nesta sessão. Sem commit, publicação ou escrita no D1/PostgreSQL.
 
-## Preparação da rodada Qwen
+## Rodada Qwen · versão 2
 
-A checagem de prontidão cruza o catálogo e o checkpoint do Qwen em modo somente leitura. Confere os dois arquivos da v1 pelos SHA-256 arquivados e calcula o total histórico de músicas com escore por participante. O relatório contém contagens e identificadores, sem letras, pareceres ou chaves.
+A coordenação aprovou as 14.573 classificações do snapshot fixado por SHA-256 no importador. Ele confere ID da faixa, hash atual da letra, perfil, ID da requisição e os 26 escores persistidos. As 180 letras selecionadas foram recuperadas e conferidas byte a byte. O hash demonstra qual versão do texto está vinculada à classificação. A confirmação de que o texto corresponde à edição da gravação é coletada no parecer humano.
 
 ```powershell
-& 'D:/Repositórios/PromiscuidadeMusical/.venv/Scripts/python.exe' scripts/audit-research-qwen-round.py 'D:/Repositórios/PromiscuidadeMusical'
+& 'D:/Repositórios/PromiscuidadeMusical/.venv/Scripts/python.exe' scripts/import-research-qwen-round.py 'D:/Repositórios/PromiscuidadeMusical'
 ```
 
-Em 16/12/2026, o checkpoint tinha 14.573 classificações estruturadas vinculadas ao hash atual da letra. O maior escore da faixa era 0 em 597 casos, 1 em 1.043, 2 em 9.493 e 3 em 3.440. A auditoria de edição exata examinou 25.197 pares faixa/letra e aprovou zero. Os 78 pareceres históricos conferem com os arquivos arquivados. O verificador retornou código 2, que sinaliza lote insuficiente.
+O importador grava o manifesto e os escores em `src/data/research-qwen-round.json`. O índice das 14.573 aprovações e os arquivos privados de letras permanecem em `.research-portal-local/qwen-v2/`. Se a exportação de origem tiver avançado, use `--approved-csv` com a cópia exata da exportação aprovada. O importador recusa versões de CSV com outro hash.
 
-Para um novo lote, indique a auditoria de edição via `--edition-audit` (JSONL produzido pela revisão de origem). Passe também via `--approvals` um JSON com registros de aprovação que contenham `song_id`, `text_sha256`, `profile_id`, `request_id` e os booleanos `assessment_approved` e `research_display_authorized`. A aprovação precisa corresponder à resposta exata da Qwen para a letra atual. As notas do checkpoint são insumos para o cruzamento. A aprovação da letra, a conferência do parecer e a autorização de exibição vêm dos respectivos recibos.
+Os nove participantes recebem 20 faixas exclusivas cada, sendo cinco por estrato de maior nota da faixa (0, 1, 2 e 3). O estrato zero exige zero nos 26 critérios. Em cada estrato, selecionam-se as faixas com maior frequência da nota máxima e, em seguida, maior soma de notas. A seleção exclui as faixas da fila ativa anterior e letras com hash já selecionado. As faixas são ordenadas por hash da atribuição para evitar que a posição revele o estrato aos avaliadores.
 
-A fila proposta usa os nove participantes do manifesto ativo. Cada pessoa recebe 20 faixas distintas, cinco por estrato de maior nota da faixa (3, todos os critérios em 0, 2 e 1). Dentro do estrato, a prioridade é pela frequência da maior nota, seguida da soma das notas e do ID. Com um estrato insuficiente, a checagem retorna código 2 e deixa as atribuições vazias.
+O portal mantém o formato de avaliação existente. A comunidade mostra as contagens da v1 e da rodada Qwen, cuja soma indica a ordem de participação para o artigo. A comparação com a Qwen, os pareceres comunitários e os downloads são liberados ao encerrar todas as filas. O JSON traz a última versão de cada parecer, as versões anteriores também comparadas e o histórico de pareceres e ponderações. O CSV traz todas as versões com escores, diferenças, vínculo com a letra, ID da requisição e a resposta sobre correspondência.
 
-A troca de rodada depende de um lote aprovado e acesso autenticado ao D1. Antes da limpeza, confira os eventos do D1 contra o arquivo histórico e preserve as contagens. O portal atual disponibiliza o último parecer por música e participante em JSON e CSV. O JSON também inclui o histórico de revisões. A rodada Qwen ainda precisa vincular as faixas elegíveis ao portal e validar os downloads antes de distribuir convites.
+### Registro metodológico para o artigo
+
+A rodada 2 usa Qwen3.5-4B em llama.cpp local, com a rubrica de 26 tópicos e amostragem intencional de extremos e notas intermediárias. Reportar os resultados por estrato e condição de correspondência da gravação. A proporção de concordância desta amostra descreve as faixas selecionadas. Na comparação direta com a rodada Vertex, cruzar o ID nativo, o SHA-256 da letra e os critérios equivalentes. O arquivo da v1 identifica a letra exibida aos avaliadores. A extensão exata da entrada original do Gemini não foi comprovada.
+
+### Ativação no D1
+
+Carregue primeiro o esquema e os textos privados do novo lote. Após o deploy confirme o teste de leitura e a contagem de 180 letras. Os eventos da rodada Qwen ficam em tabelas próprias. Confira os registros de produção da v1 com o arquivo já baixado antes de removê-los do D1.
+
+```powershell
+npx wrangler d1 execute goosley-prod --remote --file scripts/research-qwen-schema.sql
+npx wrangler d1 execute goosley-prod --remote --file .research-portal-local/qwen-v2/lyrics.sql
+```

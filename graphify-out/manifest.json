@@ -642,8 +642,8 @@
     "semantic_hash": ""
   },
   "src/server/criminalidadefacial/pessoas.generated.ts": {
-    "mtime": 1797469149.6982338,
-    "seen": 1797469169.2705011,
+    "mtime": 1797469854.3468528,
+    "seen": 1797469897.4662528,
     "ast_hash": "934aabe54099c9227c6e0433aed513a0",
     "semantic_hash": ""
   },
@@ -57635,9 +57635,9 @@
     "semantic_hash": ""
   },
   "src/app/pesquisa-musical/portal.tsx": {
-    "mtime": 1797468884.9240234,
-    "seen": 1797469169.2705011,
-    "ast_hash": "490bd89ed6aa7535e58fd0f19047ae42",
+    "mtime": 1797469805.225241,
+    "seen": 1797469897.4457915,
+    "ast_hash": "c16f6a36cf80b1cc49de038bdee879e1",
     "semantic_hash": ""
   },
   "src/data/research-portal.json": {
@@ -57646,15 +57646,15 @@
     "semantic_hash": ""
   },
   "src/lib/research-portal.ts": {
-    "mtime": 1797468884.94235,
-    "seen": 1797469169.2705011,
-    "ast_hash": "f46913ca7c77bc5f5c45148400d2ceaf",
+    "mtime": 1797469625.9543414,
+    "seen": 1797469897.4634905,
+    "ast_hash": "18f1d79626fe2452c8d99030821b9271",
     "semantic_hash": ""
   },
   "src/server/research-portal.ts": {
-    "mtime": 1797468884.9448538,
-    "seen": 1797469169.2705011,
-    "ast_hash": "4456ae1852662d7d494c3c50df295cc6",
+    "mtime": 1797469689.0923138,
+    "seen": 1797469897.4680297,
+    "ast_hash": "c417feb0c95b024fb8c063eeab152ae7",
     "semantic_hash": ""
   },
   "tests/research-portal.test.ts": {
@@ -57688,9 +57688,9 @@
     "semantic_hash": ""
   },
   "src/app/pesquisa-musical/review-results.tsx": {
-    "mtime": 1797468884.9250271,
-    "seen": 1797469169.2705011,
-    "ast_hash": "03a82e9a00e1be7184ee32428a580e09",
+    "mtime": 1797469625.9563484,
+    "seen": 1797469897.446313,
+    "ast_hash": "160c660dc97ccb7f42b7c781860915e6",
     "semantic_hash": ""
   },
   "src/data/research-pilot.json": {
@@ -57700,15 +57700,15 @@
     "semantic_hash": ""
   },
   "src/server/research-local-store.ts": {
-    "mtime": 1792670280.711094,
-    "seen": 1797469169.2705011,
-    "ast_hash": "0d5ded7de368a0259a40e668fff6973b",
+    "mtime": 1797469548.1401718,
+    "seen": 1797469897.4674563,
+    "ast_hash": "e63e8a843b4380364794b7756a158a21",
     "semantic_hash": ""
   },
   "src/lib/research-export.ts": {
-    "mtime": 1797468884.9412022,
-    "seen": 1797469169.2705011,
-    "ast_hash": "acf83a6793f8d30f7f81df85d2a2a092",
+    "mtime": 1797469584.286923,
+    "seen": 1797469897.4634905,
+    "ast_hash": "ac5eb1eee733fe0db8af3601086f4e17",
     "semantic_hash": ""
   },
   "tests/research-export.test.ts": {
@@ -57814,9 +57814,9 @@
     "semantic_hash": ""
   },
   "custom-worker.ts": {
-    "mtime": 1797468884.8799841,
-    "seen": 1797469169.2705011,
-    "ast_hash": "29697bcb1b04e86f55deaa0038108309",
+    "mtime": 1797469689.2151985,
+    "seen": 1797469897.4226735,
+    "ast_hash": "a7434e1952bc378c497c6f2ae4a5af2c",
     "semantic_hash": ""
   },
   "scripts/generate-research-snapshot.ts": {
@@ -57844,8 +57844,8 @@
     "semantic_hash": ""
   },
   "src/data/research-snapshot.json": {
-    "mtime": 1797469151.2009516,
-    "seen": 1797469169.2705011,
+    "mtime": 1797469855.576962,
+    "seen": 1797469897.4567697,
     "ast_hash": "4abc68e495e5666210b556d7895b5453",
     "semantic_hash": ""
   },
@@ -57868,9 +57868,9 @@
     "semantic_hash": ""
   },
   "src/server/research-d1-store.ts": {
-    "mtime": 1797468884.94235,
-    "seen": 1797469169.2705011,
-    "ast_hash": "f62a35767512a4af292f8b2ac7aea8c1",
+    "mtime": 1797469547.9825857,
+    "seen": 1797469897.4670835,
+    "ast_hash": "eea3b5d2a5f100df27ed9442844a9cbd",
     "semantic_hash": ""
   },
   "src/server/research-dataset.ts": {
@@ -57987,12 +57987,6 @@
     "ast_hash": "4a7a775a36d2c5286d119cf17bc29a7b",
     "semantic_hash": ""
   },
-  "scripts/audit-research-qwen-round.py": {
-    "mtime": 1797469074.259145,
-    "seen": 1797469169.2705011,
-    "ast_hash": "ff4e7663fa2c232e77cd86d42dc2003f",
-    "semantic_hash": ""
-  },
   "docs/electronic-signature.md": {
     "mtime": 1794078527.7612183,
     "seen": 1797469169.2705011,
@@ -58030,9 +58024,9 @@
     "semantic_hash": ""
   },
   "docs/research-portal-operations.md": {
-    "mtime": 1797469135.1791513,
-    "seen": 1797469169.2705011,
-    "ast_hash": "1dd2f752f8e61a50b4ad9444e44360c4",
+    "mtime": 1797469805.2843206,
+    "seen": 1797469897.483474,
+    "ast_hash": "fcbb60e2abf81ba10b5ddd3fef68a75c",
     "semantic_hash": ""
   },
   "docs/research-portal.md": {
@@ -58087,6 +58081,24 @@
     "mtime": 1790692449.390234,
     "seen": 1797469169.2705011,
     "ast_hash": "a0ff0e74e8703f5e21060437d1bfc28f",
+    "semantic_hash": ""
+  },
+  "scripts/import-research-qwen-round.py": {
+    "mtime": 1797469805.1978235,
+    "seen": 1797469897.4300942,
+    "ast_hash": "090643e8bea9f40552bb67484350bce8",
+    "semantic_hash": ""
+  },
+  "src/data/research-qwen-round.json": {
+    "mtime": 1797469812.9725876,
+    "seen": 1797469897.4543724,
+    "ast_hash": "1eef9fe777078795de4522f6f0ddad6a",
+    "semantic_hash": ""
+  },
+  "src/server/research-qwen-round.ts": {
+    "mtime": 1797469689.0893111,
+    "seen": 1797469897.4680297,
+    "ast_hash": "05c2ac1b862a295544ddd949fa2cff3e",
     "semantic_hash": ""
   },
   "criminalidadefacial-service/worker/package-lock.json": {
