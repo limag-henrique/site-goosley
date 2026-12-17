@@ -143,3 +143,19 @@ Antes de publicar, conferir o D1 real: nesta sessão não havia credencial Cloud
 - `npm run build`: Next.js compilou, validou tipos e gerou as páginas; OpenNext falhou no empacotamento em Windows com ENOENT ao copiar `.open-next/.build/open-next.config.edge.mjs`. A tentativa sem reconstruir Next reproduziu a mesma falha. Nenhuma dependência ou configuração de deploy foi alterada para contornar o problema.
 - ESLint dos arquivos alterados encontra os mesmos quatro erros `react-hooks/set-state-in-effect` presentes no `portal.tsx` do HEAD; comparação com o arquivo original confirmou a preexistência. Demais arquivos alterados sem novos erros.
 - `graphify update .` foi tentado, mas o executável não está instalado nesta sessão. Sem commit, publicação ou escrita no D1/PostgreSQL.
+
+## Preparação da rodada Qwen
+
+A checagem de prontidão cruza o catálogo e o checkpoint do Qwen em modo somente leitura. Confere os dois arquivos da v1 pelos SHA-256 arquivados e calcula o total histórico de músicas com escore por participante. O relatório contém contagens e identificadores, sem letras, pareceres ou chaves.
+
+```powershell
+& 'D:/Repositórios/PromiscuidadeMusical/.venv/Scripts/python.exe' scripts/audit-research-qwen-round.py 'D:/Repositórios/PromiscuidadeMusical'
+```
+
+Em 16/12/2026, o checkpoint tinha 14.573 classificações estruturadas vinculadas ao hash atual da letra. O maior escore da faixa era 0 em 597 casos, 1 em 1.043, 2 em 9.493 e 3 em 3.440. A auditoria de edição exata examinou 25.197 pares faixa/letra e aprovou zero. Os 78 pareceres históricos conferem com os arquivos arquivados. O verificador retornou código 2, que sinaliza lote insuficiente.
+
+Para um novo lote, indique a auditoria de edição via `--edition-audit` (JSONL produzido pela revisão de origem). Passe também via `--approvals` um JSON com registros de aprovação que contenham `song_id`, `text_sha256`, `profile_id`, `request_id` e os booleanos `assessment_approved` e `research_display_authorized`. A aprovação precisa corresponder à resposta exata da Qwen para a letra atual. As notas do checkpoint são insumos para o cruzamento. A aprovação da letra, a conferência do parecer e a autorização de exibição vêm dos respectivos recibos.
+
+A fila proposta usa os nove participantes do manifesto ativo. Cada pessoa recebe 20 faixas distintas, cinco por estrato de maior nota da faixa (3, todos os critérios em 0, 2 e 1). Dentro do estrato, a prioridade é pela frequência da maior nota, seguida da soma das notas e do ID. Com um estrato insuficiente, a checagem retorna código 2 e deixa as atribuições vazias.
+
+A troca de rodada depende de um lote aprovado e acesso autenticado ao D1. Antes da limpeza, confira os eventos do D1 contra o arquivo histórico e preserve as contagens. O portal atual disponibiliza o último parecer por música e participante em JSON e CSV. O JSON também inclui o histórico de revisões. A rodada Qwen ainda precisa vincular as faixas elegíveis ao portal e validar os downloads antes de distribuir convites.
