@@ -9,7 +9,7 @@ import './portal.css';
 
 type Track = { id:string; title:string; artist:string; displayMarket?:string; market:string; years?:number[]; lyrics?:string|null; recordingUrl?:string; reviewStatus?:string; selectionEvidence?:{year:number;annualChartRank:number;streams:number;chartDays:number} };
 type Reply = {
-  state:{ closedReviewers:number[]; assigned:number; available:number; canLoadMore:boolean; validationBlind?:boolean };
+  state:{ closedReviewers:number[]; assigned:number; available:number; canLoadMore:boolean; validationBlind?:boolean; downloadsBlocked?:boolean };
   ranking?:Participation[]; total?:number;
   dimensions:Dimension[]; completed?:number; recordings?:Track[]; recording?:Track;
   comparisonBlocked?:boolean; review?:PortalEvent|null; reflection?:PortalEvent|null; comparison?:Comparison; reviews?:SharedReview[];
@@ -194,11 +194,11 @@ export default function ResearchPortal() {
         <p className="muted">Cada participante tem 40 músicas em seu percurso. Selecione apenas seu nome, sem senha ou chave, e registre sua interpretação sem consultar respostas de outros participantes.</p>
         <details><summary>Cópias dos pareceres e encerramento</summary>
           <p>O acesso é livre. Selecione seu nome para avaliar. Os pareceres são enviados ao servidor; rascunhos ainda não enviados ficam apenas neste navegador.</p>
-          <div className="actions"><button disabled={!!busy||dirty||data?.state.validationBlind} onClick={exportReviews}>Baixar pareceres e ponderações</button><button disabled={!!busy||dirty||data?.state.validationBlind||!data?.completed} onClick={()=>exportComparison('csv',true)}>Baixar minha comparação com IA (CSV)</button></div>
+          <div className="actions"><button disabled={!!busy||dirty||data?.state.downloadsBlocked} onClick={exportReviews}>Baixar pareceres e ponderações</button><button disabled={!!busy||dirty||data?.state.downloadsBlocked||!data?.completed} onClick={()=>exportComparison('csv',true)}>Baixar minha comparação com IA (CSV)</button></div>
 
         </details>
         {data&&data.completed===data.state.assigned&&<section aria-label="Encerramento da rodada"><h3>Concluir minha participação</h3><p>Todos os seus pareceres estão salvos. Confirme o encerramento para concluir sua participação. {data.state.validationBlind?'Seus escores e fundamentos ficam preservados; a comparação com a IA será liberada quando todos terminarem.':'Seus escores, fundamentos e downloads continuam disponíveis após o encerramento.'}</p><label className="confirmation"><input type="checkbox" checked={confirmClose} disabled={!!busy} onChange={e=>setConfirmClose(e.target.checked)}/> Concluí minha avaliação de todas as músicas carregadas.</label><button disabled={!confirmClose||!!busy||closed||dirty||!evaluator.trim()||data?.completed!==data?.state.assigned} onClick={()=>act('close')}>Encerrar avaliação</button></section>}
-        {data?.state.validationBlind&&<p className="muted">Os novos pareceres e os arquivos da rodada serão liberados após o encerramento de todos os participantes. Os pareceres anteriores continuam disponíveis em Pareceres salvos.</p>}
+        {data?.state.validationBlind&&<p className="muted">A exibição dos pareceres fica disponível após o encerramento de todos os participantes. Os arquivos podem ser baixados em Pareceres salvos.</p>}
       </section>
       <div className="split">
         <section className="panel"><h2>Músicas para avaliar</h2>
@@ -242,7 +242,7 @@ export default function ResearchPortal() {
         </section>
       </div>
     </>}
-    {mode==='community'&&data&&<SharedReviews ranking={data.ranking??[]} reviews={data.reviews??[]} recordings={data.recordings??[]} dimensions={dimensions} onExport={exportComparison} exporting={!!busy} validationBlind={data.state.validationBlind}/>}
+    {mode==='community'&&data&&<SharedReviews ranking={data.ranking??[]} reviews={data.reviews??[]} recordings={data.recordings??[]} dimensions={dimensions} onExport={exportComparison} exporting={!!busy} validationBlind={data.state.validationBlind} downloadsBlocked={data.state.downloadsBlocked}/>}
     <footer>Pesquisa musical · O país de cada música indica circulação nas paradas, não a nacionalidade do artista. Pareceres e ponderações salvos ficam no servidor; o acesso é livre e a identificação é declarada pelo participante.</footer>
   </main>;
 }

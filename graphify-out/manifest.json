@@ -57635,9 +57635,9 @@
     "semantic_hash": ""
   },
   "src/app/pesquisa-musical/portal.tsx": {
-    "mtime": 1797503412.4531653,
-    "seen": 1797503553.8137097,
-    "ast_hash": "c42e173d301690e84cb0579374675b45",
+    "mtime": 1797627566.0741465,
+    "seen": 1797627720.2783902,
+    "ast_hash": "ac9d4f3271cc177b956adb199508ff32",
     "semantic_hash": ""
   },
   "src/data/research-portal.json": {
@@ -57646,9 +57646,9 @@
     "semantic_hash": ""
   },
   "src/lib/research-portal.ts": {
-    "mtime": 1797469625.9543414,
-    "seen": 1797469897.4634905,
-    "ast_hash": "18f1d79626fe2452c8d99030821b9271",
+    "mtime": 1797627566.0572276,
+    "seen": 1797627720.296166,
+    "ast_hash": "37de87df545a74bba09d6f6de03391f2",
     "semantic_hash": ""
   },
   "src/server/research-portal.ts": {
@@ -57688,9 +57688,9 @@
     "semantic_hash": ""
   },
   "src/app/pesquisa-musical/review-results.tsx": {
-    "mtime": 1797469625.9563484,
-    "seen": 1797469897.446313,
-    "ast_hash": "160c660dc97ccb7f42b7c781860915e6",
+    "mtime": 1797627566.0951145,
+    "seen": 1797627720.2783902,
+    "ast_hash": "c55212d729cd2cbf24557600ab0a6fce",
     "semantic_hash": ""
   },
   "src/data/research-pilot.json": {
@@ -57934,9 +57934,9 @@
     "semantic_hash": ""
   },
   "tests/research-validation.test.ts": {
-    "mtime": 1797468884.9494066,
-    "seen": 1797469169.2705011,
-    "ast_hash": "beb90679cf3e686a50ae807b3be165bd",
+    "mtime": 1797627582.69504,
+    "seen": 1797627720.3122377,
+    "ast_hash": "9d5ab8b373448c4d9f5b02d8fe901a55",
     "semantic_hash": ""
   },
   "tests/test_research_validation.py": {
@@ -58024,9 +58024,9 @@
     "semantic_hash": ""
   },
   "docs/research-portal-operations.md": {
-    "mtime": 1797503468.4927275,
-    "seen": 1797503553.8490121,
-    "ast_hash": "c2e1815c80fbc109aa86be6c33711cfe",
+    "mtime": 1797627582.707598,
+    "seen": 1797627720.3202531,
+    "ast_hash": "7cd785e06e06d90759b8c7858223e750",
     "semantic_hash": ""
   },
   "docs/research-portal.md": {
@@ -58096,9 +58096,9 @@
     "semantic_hash": ""
   },
   "src/server/research-qwen-round.ts": {
-    "mtime": 1797503412.4341452,
-    "seen": 1797503553.8359416,
-    "ast_hash": "3ae4309d3b62b64556bcc675cb80ced4",
+    "mtime": 1797627566.058228,
+    "seen": 1797627720.3026824,
+    "ast_hash": "4b4e18119b84e7edc6298df485635b4c",
     "semantic_hash": ""
   },
   ".github/workflows/deploy-qwen.yml": {

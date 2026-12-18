@@ -5,6 +5,7 @@ import { databaseStore, type ResearchDatabase } from './research-d1-store';
 const options:PortalOptions = {
   historicalCounts:round.historicalCounts,
   exportRevisions:true,
+  releaseDownloads:true,
 };
 
 export function qwenRound(store:EventStore):PortalService {

@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { handleResearchRequest } from '../src/lib/research-api';
 import { PortalService, type Participation, type PortalDataset, type PortalEvent, type PilotSelection } from '../src/lib/research-portal';
 
 test('a new independent round withholds AI, shared judgments and exports until every participant closes',async()=>{
@@ -15,6 +16,20 @@ test('a new independent round withholds AI, shared judgments and exports until e
    assert.ok((shared.ranking as Participation[]).every(row=>row.count===0));
    await assert.rejects(()=>service.write({action:'reveal',reviewer:1,evaluator:'Pessoa 1',recordingId:'song-0'}),/rodada/);
    for(const mode of ['comparison-export','review-export'])await assert.rejects(()=>service.read(new URLSearchParams(`mode=${mode}&reviewer=1`)),/rodada/);
+   const downloads=new PortalService(data,service.store,selection,false,undefined,{releaseDownloads:true});
+   const community=await downloads.read(new URLSearchParams('mode=community'));
+   assert.equal((community.state as {downloadsBlocked:boolean}).downloadsBlocked,false);
+   assert.deepEqual(community.reviews,[]);
+   for(const format of ['json','csv']){
+    const response=await handleResearchRequest(new Request(`https://example.test/api/pesquisa-musical?mode=comparison-export&format=${format}`),async()=>downloads);
+    assert.equal(response.status,200);
+    assert.match(response.headers.get('content-disposition')??'',new RegExp(`[.]${format}"$`));
+    if(format==='json'){
+     const payload=await response.json();
+     assert.equal(payload.evaluations.length,20);
+     assert.equal(payload.evaluations[0].comparison.metrics[0].delta,-3);
+    }else assert.match(await response.text(),/Fundamento independente/);
+   }
   }
   await service.write({action:'close',reviewer,evaluator:`Pessoa ${reviewer}`});
  }

@@ -49,6 +49,7 @@ function reflectionFor(events:PortalEvent[],review:PortalEvent|undefined){if(!re
 export interface PortalSnapshot {campaignFingerprint:string;assignmentFingerprint:string}
 export interface PortalOptions {
   releaseSavedReviews?:boolean;
+  releaseDownloads?:boolean;
   historicalCounts?:Partial<Record<Reviewer,number>>;
   exportRevisions?:boolean;
 }
@@ -137,12 +138,13 @@ export class PortalService {
   private state(events:PortalEvent[],reviewer?:Reviewer){
     const closed=this.reviewers().filter(r=>events.some(e=>e.action==='close'&&e.reviewer===r&&(!this.pilot?.reviewers||(!!e.assignmentFingerprint&&(!this.pilot.previousSelectionFingerprints?.includes(e.assignmentFingerprint)||((!this.pilot.validation&&!!this.pilot.preservedSelectionFingerprints?.includes(e.assignmentFingerprint))||!!this.pilot.validation?.preservedSelectionFingerprints?.includes(e.assignmentFingerprint)))))));
     const assigned=this.assigned(reviewer,events).length;
-    return {closedReviewers:closed,closed:closed.length===this.reviewers().length,validationBlind:!this.options.releaseSavedReviews&&!!this.pilot?.validation?.blindUntilClosed&&closed.length!==this.reviewers().length,reviewers:this.reviewers(),assigned,available:this.pool(reviewer).length,canLoadMore:!!reviewer&&!closed.includes(reviewer)&&assigned<this.pool(reviewer).length,pilot:this.pilot?.reviewers?{version:this.pilot.version,ranking:this.pilot.ranking,selection:this.pilot.selection}:this.pilot??null,rubricVersion:this.rubricVersion()};
+    const validationBlind=!this.options.releaseSavedReviews&&!!this.pilot?.validation?.blindUntilClosed&&closed.length!==this.reviewers().length;
+    return {closedReviewers:closed,closed:closed.length===this.reviewers().length,validationBlind,downloadsBlocked:validationBlind&&!this.options.releaseDownloads,reviewers:this.reviewers(),assigned,available:this.pool(reviewer).length,canLoadMore:!!reviewer&&!closed.includes(reviewer)&&assigned<this.pool(reviewer).length,pilot:this.pilot?.reviewers?{version:this.pilot.version,ranking:this.pilot.ranking,selection:this.pilot.selection}:this.pilot??null,rubricVersion:this.rubricVersion()};
   }
   async read(params:URLSearchParams):Promise<Record<string,unknown>> {
     const events=await this.events();const campaignFingerprint=await this.fingerprint(events);await this.assignmentFingerprint(events);const state=this.state(events,params.has('reviewer')?this.reviewer(params.get('reviewer')):undefined);const mode=params.get('mode')||'exploration';
     if(!['blind','exploration','compare','export','review-export','community','comparison-export'].includes(mode))throw new PortalError('Percurso inválido.');
-    if(state.validationBlind&&['comparison-export','review-export','export','compare'].includes(mode))throw new PortalError('Os downloads desta rodada serão liberados após todos os participantes encerrarem suas avaliações independentes. Os registros anteriores continuam preservados.',409);
+    if((state.downloadsBlocked&&['comparison-export','review-export'].includes(mode))||(state.validationBlind&&['export','compare'].includes(mode)))throw new PortalError('Os downloads desta rodada serão liberados após todos os participantes encerrarem suas avaliações independentes. Os registros anteriores continuam preservados.',409);
     if(mode==='comparison-export'){
       const reviewer=params.has('reviewer')?this.reviewer(params.get('reviewer')):null;
       const reviewers=reviewer?[reviewer]:this.reviewers();

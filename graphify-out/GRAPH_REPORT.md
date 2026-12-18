@@ -1,17 +1,17 @@
-# Graph Report - site-goosley  (2026-12-17)
+# Graph Report - site-goosley  (2026-12-18)
 
 ## Corpus Check
-- 192 files · ~509,275 words
+- 192 files · ~509,324 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 12 file(s) not represented in the graph (top: (none) 5, .jsonc 2, .css 2)
 
 ## Summary
-- 1304 nodes · 2709 edges · 74 communities (61 shown, 13 thin omitted)
+- 1304 nodes · 2711 edges · 71 communities (58 shown, 13 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 72 edges (avg confidence: 0.89)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `71f64f2b`
+- Built from commit: `2e5d9279`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -42,7 +42,7 @@
 - decompose_variance
 - email.ts
 - criminalidadefacial-pwa.test.ts
-- people.ts
+- criminalidadefacial-profile-api.test.ts
 - next
 - server.mjs
 - framer-motion
@@ -53,7 +53,7 @@
 - Serviço de similaridade facial do Goosley
 - Portal de pesquisa musical
 - extractor.py
-- lib/research-portal.ts
+- research-hugo.test.ts
 - FaceProfileModel
 - eslint.config.mjs
 - CostEstimator.tsx
@@ -61,8 +61,8 @@
 - README.md
 - dependencies
 - reference-handler.ts
-- criminalidadefacial-profile-api.test.ts
-- D1Statement
+- criminalidadefacial.ts
+- verify-research-availability.mjs
 - Pesquisa musical: cinco percursos exclusivos
 - 1. Company Overview
 - json
@@ -70,8 +70,6 @@
 - Seleção musical por popularidade — 30/10/2026
 - face-profile-ml
 - Expansão aditiva para top 10 — 15/11/2026
-- Criminalidade Facial Mobile — Especificação
-- Review Focus
 - ConsultaForm.tsx
 - Consulta de declaração
 - research-qwen-d1.mjs
@@ -81,8 +79,7 @@
 - research-portal-api.md
 - Método da rodada comum de validação — 15/11/2026
 - PortalService
-- ref_node_assert
-- ref_node_fs
+- lib/research-portal.ts
 - Piloto de avaliação musical — 12 gravações
 - API de leitura e avaliação
 - server/research-portal.ts
@@ -104,17 +101,17 @@
   docs/research-validation-phase.md → src/lib/research-portal.ts
 - `Engineering conventions` --references--> `cn()`  [INFERRED]
   AGENTS.md → src/lib/utils.ts
-- `Arquitetura` --references--> `getPeopleIndex()`  [INFERRED]
-  docs/superpowers/specs/2026-09-29-criminalidade-facial-mobile-design.md → src/server/criminalidadefacial/people.ts
-- `Operação do portal` --references--> `ResearchPortalEnv`  [INFERRED]
-  docs/research-portal-operations.md → cloudflare-env.d.ts
 - `Pesquisa musical — inclusão de Elaine Vilela` --references--> `PortalService`  [INFERRED]
   docs/research-eight-reviewers.md → src/lib/research-portal.ts
+- `Correção de disponibilidade e salvamento — 15/11/2026` --references--> `PortalService`  [INFERRED]
+  docs/research-reliability.md → src/lib/research-portal.ts
+- `Operação do portal` --references--> `ResearchPortalEnv`  [INFERRED]
+  docs/research-portal-operations.md → cloudflare-env.d.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (74 total, 13 thin omitted)
+## Communities (71 total, 13 thin omitted)
 
 ### Community 0 - "cloudflare-env.d.ts"
 Cohesion: 0.25
@@ -141,8 +138,8 @@ Cohesion: 0.09
 Nodes (22): scripts, build, build:next, cf-typegen, deploy, dev, facial:worker:test, facial:worker:typecheck (+14 more)
 
 ### Community 6 - "CriminalidadeFacialClient.tsx"
-Cohesion: 0.13
-Nodes (17): AppStep, CriminalidadeFacialClient(), applyPhoto(), capturePhoto(), chooseFile(), handleNameSubmit(), handleSelectPerson(), LOADING_STAGES (+9 more)
+Cohesion: 0.14
+Nodes (16): AppStep, CriminalidadeFacialClient(), applyPhoto(), capturePhoto(), chooseFile(), handleNameSubmit(), handleSelectPerson(), LOADING_STAGES (+8 more)
 
 ### Community 7 - "target_rules.py"
 Cohesion: 0.10
@@ -162,7 +159,7 @@ Nodes (26): devDependencies, @emnapi/core@^1.11.2, @emnapi/runtime@^1.11.2, tail
 
 ### Community 11 - "portal.tsx"
 Cohesion: 0.10
-Nodes (32): metadata, Page(), Action, download(), downloadBlob(), marketNames, Mode, Reply (+24 more)
+Nodes (33): metadata, Page(), Action, download(), downloadBlob(), marketNames, Mode, Reply (+25 more)
 
 ### Community 12 - "Faixas comerciais do simulador"
 Cohesion: 0.40
@@ -177,15 +174,15 @@ Cohesion: 0.05
 Nodes (27): AgglomerativeBackend, build_backend(), ClusteringBackend, FittedClustering, GMMBackend, KMeansBackend, MiniBatchKMeansBackend, run_grouped_cluster_cv() (+19 more)
 
 ### Community 15 - "CriminalidadeFacialExperience.tsx"
-Cohesion: 0.14
-Nodes (26): analyze(), Ambient(), CriminalidadeFacialDeactivated(), CriminalidadeFacialExperience(), analyze(), choosePhoto(), confirmYear(), selectPerson() (+18 more)
+Cohesion: 0.19
+Nodes (17): CriminalidadeFacialPage(), metadata, Ambient(), CriminalidadeFacialDeactivated(), CriminalidadeFacialExperience(), analyze(), choosePhoto(), ErrorMessage() (+9 more)
 
 ### Community 16 - "app/layout.tsx"
 Cohesion: 0.18
 Nodes (11): dancingScript, inter, metadata, RootLayout(), CustomCursor(), Footer(), Navbar(), PublicChrome() (+3 more)
 
 ### Community 17 - "PortalError"
-Cohesion: 0.15
+Cohesion: 0.16
 Nodes (12): worker, dynamic, GET(), POST, failure(), GET(), handleResearchRequest(), headers (+4 more)
 
 ### Community 19 - "write_json"
@@ -216,9 +213,9 @@ Nodes (9): nodemailer@^9.0.3, nodemailer, POST(), EmailInput, getCloudflareEmail
 Cohesion: 0.45
 Nodes (7): manifest(), useImmersiveMode(), exitImmersiveFullscreen(), FullscreenDocument, isImmersiveFullscreen(), isImmersiveFullscreenSupported(), requestImmersiveFullscreen()
 
-### Community 27 - "people.ts"
-Cohesion: 0.15
-Nodes (18): POST(), responseHeaders, runtime, CriminalidadeFacialPage(), metadata, getBirthYear(), PublicScoreResponse, CRIMINALIDADE_FACIAL_DEACTIVATION_AT (+10 more)
+### Community 27 - "criminalidadefacial-profile-api.test.ts"
+Cohesion: 0.24
+Nodes (8): POST(), responseHeaders, runtime, POST(), responseHeaders, runtime, CRIMINALIDADE_FACIAL_DEACTIVATION_AT, isCriminalidadeFacialDeactivated()
 
 ### Community 28 - "next"
 Cohesion: 0.08
@@ -241,8 +238,8 @@ Cohesion: 0.33
 Nodes (3): csp, facialApiOrigin, nextConfig
 
 ### Community 34 - "criminalidadefacial-profile.ts"
-Cohesion: 0.18
-Nodes (16): Task 1: Fonte server-only e projeção de perfis, buildProfileSections(), cleanLabel(), cleanValue(), familyStartIndex(), maskLastTwoDigits(), parseChunkItems(), ParsedPersonSource (+8 more)
+Cohesion: 0.06
+Nodes (43): Criminalidade Facial Mobile Implementation Plan, Global Constraints, Review Focus, Task 1: Fonte server-only e projeção de perfis, Task 2: Rotas de desafio e confirmação, Task 3: ArcFace obrigatório e contêiner inicializável, Task 4: Fluxo móvel, galeria e painéis retráteis, Task 5: Experiência PWA fullscreen (+35 more)
 
 ### Community 35 - "AntiScreenshotShield.tsx"
 Cohesion: 0.39
@@ -256,9 +253,9 @@ Nodes (3): Fronteiras e aceite, Percurso e linguagem visual, Portal de pesquisa 
 Cohesion: 0.22
 Nodes (5): ArcFaceEmbedder, _bbox_area(), FaceEmbedding, read_bgr_image(), select_available_providers()
 
-### Community 39 - "lib/research-portal.ts"
-Cohesion: 0.18
-Nodes (15): ComparisonExport, statusLabels, blindRecording(), Dimension, Participation, PilotSelection, PortalEvent, PortalOptions (+7 more)
+### Community 39 - "research-hugo.test.ts"
+Cohesion: 0.17
+Nodes (6): PilotSelection, PortalOptions, REVIEWER_NAMES, researchDataset, researchPortalOptions, setup()
 
 ### Community 40 - "FaceProfileModel"
 Cohesion: 0.26
@@ -277,12 +274,12 @@ Cohesion: 0.12
 Nodes (16): config, dependencies, clsx@^2.1.1, framer-motion@^12.40.0, lenis@^1.3.23, lucide-react@^1.17.0, next@16.2.6, @opennextjs/cloudflare@^1.20.1 (+8 more)
 
 ### Community 47 - "reference-handler.ts"
-Cohesion: 0.27
-Nodes (7): GET, runtime, FetchLike, createReferenceHandler(), jsonError(), ReferenceContext, ReferenceHandlerOptions
+Cohesion: 0.31
+Nodes (6): GET, runtime, createReferenceHandler(), jsonError(), ReferenceContext, ReferenceHandlerOptions
 
-### Community 48 - "criminalidadefacial-profile-api.test.ts"
-Cohesion: 0.40
-Nodes (3): POST(), responseHeaders, runtime
+### Community 48 - "criminalidadefacial.ts"
+Cohesion: 0.22
+Nodes (13): analyze(), confirmYear(), selectPerson(), acceptedPhotoTypes, actionableErrors, errorMessage(), localRequestUrl(), PersonProfileResult (+5 more)
 
 ### Community 50 - "Pesquisa musical: cinco percursos exclusivos"
 Cohesion: 0.33
@@ -308,14 +305,6 @@ Nodes (3): Fontes e verificação externa, Primeiro lote de cada avaliador, Sele
 Cohesion: 0.17
 Nodes (10): Artefatos preparados, Expansão aditiva para top 10 — 15/11/2026, Fontes e critério, Integração concluída, Inventário verificado, Validação, Desenho e limites, Fase comum de calibração — 15/11/2026 (+2 more)
 
-### Community 63 - "Criminalidade Facial Mobile — Especificação"
-Cohesion: 0.18
-Nodes (10): Arquitetura, Criminalidade Facial Mobile — Especificação, Dados do perfil, Estados de erro, Experiência imersiva, Fluxo, Fora de escopo, Objetivo (+2 more)
-
-### Community 64 - "Review Focus"
-Cohesion: 0.22
-Nodes (8): Criminalidade Facial Mobile Implementation Plan, Global Constraints, Review Focus, Task 2: Rotas de desafio e confirmação, Task 3: ArcFace obrigatório e contêiner inicializável, Task 4: Fluxo móvel, galeria e painéis retráteis, Task 5: Experiência PWA fullscreen, Task 6: Verificação integrada e Graphify
-
 ### Community 65 - "ConsultaForm.tsx"
 Cohesion: 0.48
 Nodes (3): ConsultaForm(), DeclarationNotFound(), SignatureConsultationPage()
@@ -325,12 +314,12 @@ Cohesion: 0.33
 Nodes (5): Consulta de declaração, Critérios de aceitação e verificação, Escopo acordado, Fora do escopo, Validação realizada
 
 ### Community 67 - "research-qwen-d1.mjs"
-Cohesion: 0.13
+Cohesion: 0.14
 Nodes (16): parseLine(), records, root, slugify(), sourcePath, targetPath, [action,scope='--remote',...extra], execute() (+8 more)
 
 ### Community 72 - "score-handler.ts"
-Cohesion: 0.18
-Nodes (12): POST, runtime, PublicMatch, createLocalFallbackScore(), fallbackMatches(), hashBytes(), ALLOWED_CONTENT_TYPES, createScoreHandler() (+4 more)
+Cohesion: 0.16
+Nodes (14): POST, runtime, FetchLike, PublicMatch, PublicScoreResponse, createLocalFallbackScore(), fallbackMatches(), hashBytes() (+6 more)
 
 ### Community 80 - "Método da rodada comum de validação — 15/11/2026"
 Cohesion: 0.50
@@ -340,13 +329,9 @@ Nodes (4): Análise planejada e limites, Coleta independente, Desenho definido a
 Cohesion: 0.20
 Nodes (10): Pesquisa musical — inclusão de Elaine Vilela, main(), main(), canonicalReviewerName(), hasAiExposure(), latest(), PortalService, publicEvent() (+2 more)
 
-### Community 83 - "ref_node_assert"
-Cohesion: 0.15
-Nodes (7): release, cycles, workspaceRoot, setup(), value, dataset, setup()
-
-### Community 84 - "ref_node_fs"
-Cohesion: 0.14
-Nodes (12): composeResearchDataset(), HistoricalCampaign, ResearchAdditions, ResearchCandidate, ResearchCatalog, Top10Evidence, PortalDataset, Recording (+4 more)
+### Community 83 - "lib/research-portal.ts"
+Cohesion: 0.09
+Nodes (26): release, composeResearchDataset(), HistoricalCampaign, ResearchAdditions, ResearchCandidate, ResearchCatalog, Top10Evidence, ComparisonExport (+18 more)
 
 ### Community 85 - "Piloto de avaliação musical — 12 gravações"
 Cohesion: 0.20
@@ -357,8 +342,8 @@ Cohesion: 0.25
 Nodes (8): API de leitura e avaliação, Consulta prévia opcional, Contrato atual do piloto, Download parcial dos pareceres, Exportação comparativa durante a coleta, Filtros e ordenação da lista, Persistência e implantação, Ponderação sobre a IA
 
 ### Community 92 - "server/research-portal.ts"
-Cohesion: 0.13
-Nodes (14): correctedAuthors(), EventStore, nonempty(), PortalError, reviewerOf(), databaseStore(), ResearchDatabase, verifiedLyrics() (+6 more)
+Cohesion: 0.11
+Nodes (15): correctedAuthors(), EventStore, nonempty(), PortalError, reviewerOf(), D1Statement, databaseStore(), ResearchDatabase (+7 more)
 
 ## Knowledge Gaps
 - **1 isolated node(s):** `face-profile-ml`
@@ -368,17 +353,17 @@ Nodes (14): correctedAuthors(), EventStore, nonempty(), PortalError, reviewerOf(
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `PortalService` connect `PortalService` to `lib/research-portal.ts`, `research-portal-api.md`, `PortalError`, `ref_node_assert`, `ref_node_fs`, `server/research-portal.ts`, `Expansão aditiva para top 10 — 15/11/2026`?**
-  _High betweenness centrality (0.077) - this node is a cross-community bridge._
+- **Why does `PortalService` connect `PortalService` to `research-hugo.test.ts`, `research-portal-api.md`, `PortalError`, `lib/research-portal.ts`, `server/research-portal.ts`, `Expansão aditiva para top 10 — 15/11/2026`?**
+  _High betweenness centrality (0.068) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `PortalService` (e.g. with `Pesquisa musical — inclusão de Elaine Vilela` and `Correção de disponibilidade e salvamento — 15/11/2026`) actually correct?**
   _`PortalService` has 3 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `face-profile-ml` to the rest of the system?**
   _1 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `cli.py` be split into smaller, more focused modules?**
   _Cohesion score 0.14204545454545456 - nodes in this community are weakly interconnected._
-- **Why does `next` connect `next` to `next.config.ts`, `ConsultaForm.tsx`, `score-handler.ts`, `package.json`, `portal.tsx`, `CostEstimator.tsx`, `dependencies`, `criminalidadefacial-profile-api.test.ts`, `app/layout.tsx`, `electronic-signature.test.ts`, `email.ts`, `criminalidadefacial-pwa.test.ts`, `people.ts`, `server.mjs`, `framer-motion`?**
-  _High betweenness centrality (0.068) - this node is a cross-community bridge._
-- **Should `steps` be split into smaller, more focused modules?**
-  _Cohesion score 0.08 - nodes in this community are weakly interconnected._
 - **Why does `react` connect `framer-motion` to `ConsultaForm.tsx`, `AntiScreenshotShield.tsx`, `CriminalidadeFacialClient.tsx`, `package.json`, `portal.tsx`, `CostEstimator.tsx`, `dependencies`, `CriminalidadeFacialExperience.tsx`, `app/layout.tsx`, `criminalidadefacial-pwa.test.ts`, `next`?**
   _High betweenness centrality (0.054) - this node is a cross-community bridge._
+- **Should `steps` be split into smaller, more focused modules?**
+  _Cohesion score 0.08 - nodes in this community are weakly interconnected._
+- **Why does `next` connect `next` to `next.config.ts`, `ConsultaForm.tsx`, `score-handler.ts`, `package.json`, `portal.tsx`, `CostEstimator.tsx`, `dependencies`, `CriminalidadeFacialExperience.tsx`, `app/layout.tsx`, `electronic-signature.test.ts`, `email.ts`, `criminalidadefacial-pwa.test.ts`, `criminalidadefacial-profile-api.test.ts`, `server.mjs`, `framer-motion`?**
+  _High betweenness centrality (0.049) - this node is a cross-community bridge._

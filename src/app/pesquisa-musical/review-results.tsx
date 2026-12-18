@@ -28,7 +28,7 @@ export function AiComparison({comparison,dimensions,hasReview=true}:{comparison:
   </section>;
 }
 
-export function SharedReviews({ranking,reviews,recordings,dimensions,onExport,exporting,validationBlind=false}:{ranking:Participation[];reviews:SharedReview[];recordings:{id:string;title:string;artist:string}[];dimensions:Dimension[];onExport:(format:'csv'|'json')=>void;exporting:boolean;validationBlind?:boolean}) {
+export function SharedReviews({ranking,reviews,recordings,dimensions,onExport,exporting,validationBlind=false,downloadsBlocked=validationBlind}:{ranking:Participation[];reviews:SharedReview[];recordings:{id:string;title:string;artist:string}[];dimensions:Dimension[];onExport:(format:'csv'|'json')=>void;exporting:boolean;validationBlind?:boolean;downloadsBlocked?:boolean}) {
   const acrossRounds=ranking.some(person=>person.historicalCount!==undefined);
   return <section className="panel"><h2>Pareceres e ponderações salvos</h2>
     <section className="participation" aria-label="Ranking de músicas avaliadas">
@@ -37,8 +37,8 @@ export function SharedReviews({ranking,reviews,recordings,dimensions,onExport,ex
       <div className="table-wrap"><table><thead><tr><th>Posição</th><th>Avaliador</th>{acrossRounds&&<><th>Versão 1</th><th>Qwen</th></>}<th>Músicas avaliadas</th></tr></thead><tbody>{ranking.map(person=><tr key={person.reviewer}><td>{person.position}º</td><th scope="row">{person.name}</th>{acrossRounds&&<><td>{person.historicalCount}</td><td>{person.currentCount}</td></>}<td>{person.count}</td></tr>)}</tbody></table></div>
     </section>
     <p className="muted">{validationBlind?'Os pareceres da rodada Qwen serão compartilhados depois que todos encerrarem suas avaliações independentes.':'Pareceres visíveis a todos. Atualização automática a cada minuto.'}</p>
-    <div className="actions"><button disabled={validationBlind||exporting||!reviews.length} onClick={()=>onExport('csv')}>{exporting?'Preparando download…':'Baixar comparação com IA (CSV)'}</button><button disabled={validationBlind||exporting||!reviews.length} onClick={()=>onExport('json')}>Baixar dados completos (JSON)</button></div>
-    <p className="muted">O CSV abre em planilhas e coloca escores humanos e da IA lado a lado, com diferenças, fundamentos e ponderações. As versões do parecer ficam identificadas. O JSON inclui também o histórico de ponderações. {validationBlind?'Os arquivos da rodada são liberados após o encerramento de todos os participantes.':'Os arquivos incluem os pareceres já salvos, sem exigir o encerramento dos demais participantes.'}</p>
+    <div className="actions"><button disabled={downloadsBlocked||exporting} onClick={()=>onExport('csv')}>{exporting?'Preparando download…':'Baixar comparação com IA (CSV)'}</button><button disabled={downloadsBlocked||exporting} onClick={()=>onExport('json')}>Baixar dados completos (JSON)</button></div>
+    <p className="muted">O CSV abre em planilhas e coloca escores humanos e da IA lado a lado, com diferenças, fundamentos e ponderações. As versões do parecer ficam identificadas. O JSON inclui também o histórico de ponderações. {downloadsBlocked?'Os arquivos da rodada são liberados após o encerramento de todos os participantes.':'Os arquivos incluem os pareceres já salvos, sem exigir o encerramento dos demais participantes.'}</p>
     {!reviews.length&&<p>{validationBlind?'Os pareceres desta rodada aparecerão aqui após todos encerrarem.':'Ainda não há pareceres salvos.'}</p>}
     {reviews.map(review=>{
       const track=recordings.find(r=>r.id===review.recordingId);
